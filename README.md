@@ -1,7 +1,7 @@
 # N.I.N.G. Beat
 
 一款 K-pop 风格的移动端音游。安卓壳应用（WebView 前端 + 自研桥接层）内嵌
-[Phira](https://github.com/TeamFlos/phira) 内核（prpr 引擎）进行打歌，
+[Phira](https://github.com/TeamFlos/phira) 内核（prpr 引擎，本仓库 `kernel/` 目录）进行打歌，
 并自带一套基于音频分析的 AI 写谱管线（人声/伴奏分轨 → 节拍网格 → 可打性规则 → 谱面生成）。
 
 > 本仓库为**开源版**：不内置任何音乐平台的接入代码。README 中涉及的
@@ -13,10 +13,11 @@
 |---|---|
 | `android-app/` | 安卓壳工程（Java，Gradle）：MainActivity（WebView 宿主）、NbBridge（JS↔原生桥）、PhiraActivity（内嵌内核对局页） |
 | `mobile-www/` | 前端单页应用（原生 JS/CSS，无框架）：首页、AI 写谱（mineradio）、调拍面板、结算界面、在线曲库 |
+| `kernel/` | 打歌内核 —— Phira（prpr 引擎）的修改版 fork，Rust，GPL-3.0（改动见 `kernel/FORK-NOTES.md`） |
 | `docs/` | 构建说明、架构说明 |
 
-打歌内核（Rust，含全部修改）在独立仓库 **`ningbeat-prpr`**，以 GPL-3.0 同步开源，
-本仓库构建时通过 `NINGBEAT_KERNEL_DIR` 引用其 assets 与产物。
+`jniLibs` 中的 `libphira.so` 为 `kernel/` 的预编译产物（arm64-v8a），开箱即可构建壳应用；
+修改内核后按 `docs/BUILD.md` 重新编译。
 
 ## 功能
 
@@ -44,20 +45,18 @@
 见 [docs/BUILD.md](docs/BUILD.md)。快速路径：
 
 ```powershell
-# 1. clone 本仓库与内核仓库（同级目录）
-git clone https://github.com/<you>/ningbeat.git
-git clone https://github.com/<you>/ningbeat-prpr.git
+git clone https://github.com/liuxun1323/NINGBeat.git
 
-# 2. 构建（需要 JDK 21 与 Android SDK）
+# 构建（需要 JDK 21 与 Android SDK）
 $env:JAVA_HOME = "<JDK21>"
 $env:ANDROID_HOME = "<AndroidSDK>"
-pwsh -NoProfile -File android-app\build.ps1
+pwsh -NoProfile -File NINGBeat\android-app\build.ps1
 ```
 
 ## 许可证
 
-- 本仓库与内核仓库均以 **GPL-3.0** 发布（内核基于 Phira/prpr，见 NOTICE）
-- `jniLibs` 中的 `libphira.so` 为内核仓库的构建产物；修改内核后请以相同许可重新分发源码
+- 本仓库以 **GPL-3.0** 发布（内核基于 Phira/prpr，见 NOTICE.md）
+- `jniLibs` 中的 `libphira.so` 为 `kernel/` 的构建产物；修改内核后请以相同许可重新分发源码
 - 第三方依赖：inputbox-android（Phira 项目组件）、AndroidX
 
 ## 免责声明
