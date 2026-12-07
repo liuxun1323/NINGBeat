@@ -1,0 +1,28 @@
+id: null
+uploader: null
+name: "E2E Offline"
+difficulty: 9
+level: "HD Lv.9"
+charter: "NING AI"
+composer: "E2E"
+illustrator: "E2E"
+chart: "chart.json"
+format: rpe
+music: "song.mp3"
+illustration: "cover.jpg"
+unlockVideo: null
+previewStart: 0.0
+previewEnd: null
+aspectRatio: 1.7777778
+backgroundDim: 0.55
+lineLength: 6.0
+offset: 0.0
+tip: null
+tags:
+- ai-generated
+- ning-beat
+intro: "NING Beat AI 生成谱面"
+holdPartialCover: false
+created: null
+updated: null
+chartUpdated: null

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>N.I.N.G. BEAT</title>
+<link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <!-- ============ 共享背景层 ============ -->
+  <canvas id="bg-particles"></canvas>
+  <div class="bg-vignette"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- ============ L1 入口 ============ -->
+  <section class="scr is-active" id="scr-home">
+    <div class="home-top">
+      <p class="home-eyebrow">选择你的入口</p>
+      <button class="gear-btn" id="btn-settings" aria-label="设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3.2"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.03-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1.03 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.56 1.03Z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="home-cards">
+      <button class="entry-card card-phira" data-goto="phira" type="button">
+        <span class="ec-icon">
+          <!-- 钢琴键盘 + 音符 -->
+          <svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="12" y="26" width="64" height="34" rx="4"/>
+            <path d="M28 26v18M44 26v18M60 26v18"/>
+            <path d="M24 26v12M36 26v12M52 26v12M64 26v12" stroke-width="1.2"/>
+            <path d="M62 14v18M62 32a6 6 0 1 1-6-6"/>
+          </svg>
+        </span>
+        <span class="ec-title">PHIRA 曲库</span>
+        <span class="ec-sub">直接搜索 · 即刻开打</span>
+        <span class="ec-bar"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M7 3l3 3-3 3"/></svg></span>
+      </button>
+
+      <button class="entry-card card-mineradio" data-goto="mineradio" type="button">
+        <span class="ec-icon">
+          <!-- 波形 + 星光 -->
+          <svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 44h6M20 32v24M30 22v44M40 36v16M50 28v32M60 38v12M68 34v20M76 44h2"/>
+            <path d="M64 12l1.6 3.4L69 17l-3.4 1.6L64 22l-1.6-3.4L59 17l3.4-1.6Z" stroke-width="1.2"/>
+          </svg>
+        </span>
+        <span class="ec-title">MINERADIO PLAY</span>
+        <span class="ec-sub">搜索歌曲 · AI 写谱</span>
+        <span class="ec-bar"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M7 3l3 3-3 3"/></svg></span>
+      </button>
+    </div>
+
+    <p class="home-foot">N.I.N.G. BEAT · 横屏模式</p>
+  </section>
+
+  <!-- ============ L2A PHIRA 曲库 ============ -->
+  <section class="scr" id="scr-phira">
+    <header class="topbar">
+      <button class="back-btn" data-back type="button" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+        <input id="phira-search" type="text" placeholder="搜索歌曲、曲师…" autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="diff-chips" id="phira-diff">
+        <button class="active" data-diff="all" type="button">全部</button>
+        <button data-diff="EZ" type="button">EZ</button>
+        <button data-diff="HD" type="button">HD</button>
+        <button data-diff="IN" type="button">IN</button>
+        <button data-diff="DL" type="button" id="phira-dl-chip">已下载</button>
+      </div>
+    </header>
+    <div class="phira-status" id="phira-status"></div>
+    <div class="phira-grid" id="phira-grid"></div>
+  </section>
+
+  <!-- ============ L2B MINERADIO（QQ 音乐） ============ -->
+  <section class="scr" id="scr-mineradio">
+    <header class="topbar">
+      <button class="back-btn" data-back type="button" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+        <input id="mineradio-search" type="text" placeholder="搜索歌曲、歌手…" autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="mr-user">
+        <button class="ai-chip" id="btn-ai-write" type="button">AI 写谱</button>
+        <button class="login-chip" id="btn-qq-login" type="button">登录 QQ 音乐</button>
+        <div class="profile" id="mr-profile" style="display:none">
+          <span class="pf-nick" id="mr-nick"></span>
+          <button class="pf-logout" id="btn-qq-logout" type="button">退出</button>
+        </div>
+      </div>
+    </header>
+    <div class="mr-note" id="mr-note"></div>
+    <div class="mr-list" id="mr-list"></div>
+  </section>
+
+  <!-- ============ 极简设置浮层 ============ -->
+  <div class="popover" id="ov-settings">
+    <div class="pop-card">
+      <button class="pop-close" data-close="ov-settings" type="button" aria-label="关闭">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 3l8 8M11 3l-8 8"/></svg>
+      </button>
+      <h3>设置</h3>
+      <div class="pop-row"><span>版本</span><b>v0.1.0 测试版</b></div>
+      <div class="pop-row"><span>写谱后调拍</span><em>显示 BPM / 相位与试听</em><button class="tp-switch" id="sw-tempo-panel" type="button" role="switch" aria-label="写谱后调拍"><i></i></button></div>
+      <div class="pop-row"><span>横屏提示</span><em>请保持设备横屏游玩</em></div>
+    </div>
+  </div>
+
+  <!-- ============ 对局结算 ============ -->
+  <div class="result" id="ov-result">
+    <div class="rs-card">
+      <div class="rs-grade-wrap">
+        <div class="rs-grade" id="rs-grade">S</div>
+        <div class="rs-tag" id="rs-tag"></div>
+      </div>
+      <div class="rs-main">
+        <p class="rs-title" id="rs-title"></p>
+        <p class="rs-sub" id="rs-sub"></p>
+        <div class="rs-score" id="rs-score">0</div>
+        <p class="rs-best" id="rs-best"></p>
+        <div class="rs-stats">
+          <span>准确率 <b id="rs-acc">0%</b></span>
+          <span>最大连击 <b id="rs-combo">0</b></span>
+          <span>音符 <b id="rs-notes">0</b></span>
+        </div>
+        <div class="rs-counts" id="rs-counts">
+          <div><span class="rs-label">PERFECT</span><b id="rs-c0">0</b></div>
+          <div><span class="rs-label">GOOD</span><b id="rs-c1">0</b></div>
+          <div><span class="rs-label">BAD</span><b id="rs-c2">0</b></div>
+          <div><span class="rs-label">MISS</span><b id="rs-c3">0</b></div>
+        </div>
+      </div>
+      <div class="rs-actions">
+        <button class="rs-btn primary" id="rs-retry" type="button">再来一局</button>
+        <button class="rs-btn" id="rs-close" type="button">返回</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 调拍（AI 写谱后） ============ -->
+  <div class="result" id="ov-tempo">
+    <div class="tp-card">
+      <div class="tp-head">
+        <div class="tp-title" id="tp-title">未知曲目</div>
+        <div class="tp-sub">听着拍子对不上再调，对得上就直接开打</div>
+      </div>
+      <div class="tp-body">
+        <div class="tp-bpm-box">
+          <div class="tp-label">BPM</div>
+          <div class="tp-bpm" id="tp-bpm">120.0</div>
+          <div class="tp-oct">
+            <button class="rs-btn sm" id="tp-div2" type="button">÷2</button>
+            <button class="rs-btn sm" id="tp-mul2" type="button">×2</button>
+          </div>
+        </div>
+        <div class="tp-ctrl">
+          <div class="tp-row">
+            <span class="tp-label">难度</span>
+            <button class="rs-btn sm" id="tp-diff-normal" type="button">普通</button>
+            <button class="rs-btn sm on" id="tp-diff-hard" type="button">困难</button>
+            <span class="tp-hint" id="tp-count"></span>
+          </div>
+          <div class="tp-row">
+            <span class="tp-label">节奏型</span>
+            <span class="tp-hint" id="tp-section"></span>
+          </div>
+          <div class="tp-row">
+            <span class="tp-label">相位</span>
+            <button class="rs-btn sm" id="tp-early" type="button">提前 10ms</button>
+            <button class="rs-btn sm" id="tp-late" type="button">延后 10ms</button>
+            <button class="rs-btn sm" id="tp-shift-half" type="button">移半拍</button>
+            <span class="tp-val" id="tp-phase">0 ms</span>
+          </div>
+          <div class="tp-row">
+            <span class="tp-label">对拍率</span>
+            <span class="tp-val big" id="tp-score">0%</span>
+            <span class="tp-hint" id="tp-score-hint"></span>
+          </div>
+        </div>
+      </div>
+      <div class="rs-actions tp-actions">
+        <button class="rs-btn" id="tp-autoplay" type="button" aria-pressed="false">自动演示</button>
+        <button class="rs-btn" id="tp-close" type="button">取消</button>
+        <button class="rs-btn" id="tp-reset" type="button">恢复自动</button>
+        <button class="rs-btn" id="tp-audition" type="button">试听节拍</button>
+        <button class="rs-btn primary" id="tp-launch" type="button">开始对局</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ V37 开局加载遮罩：点击后挡住所有输入，对局结束/失败才放开 ============ -->
+  <div class="nb-loading" id="ov-loading">
+    <div class="nb-loading-box">
+      <div class="nb-spin"></div>
+      <div class="nb-loading-text" id="ov-loading-text">加载中…</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/particles.js"></script>
+  <script src="js/music-source.js"></script>
+  <script src="js/pez-build.js"></script>
+  <script src="js/analysis-core.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

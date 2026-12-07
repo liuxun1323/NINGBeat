@@ -1,0 +1,16 @@
+# Android / Gradle
+android-app/.gradle/
+android-app/app/build/
+android-app/build/
+android-app/local.properties
+android-app/build.log
+android-app/app/src/main/assets/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
