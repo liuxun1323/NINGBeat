@@ -1,0 +1,39 @@
+﻿--- mtimes
+2026-12-02 15:12:51  E:\NINGBeat\.phira-ref\phira-main\phira\src\lib.rs
+2026-12-02 12:54:47  E:\NINGBeat\.phira-ref\phira-main\prpr\src\scene\game.rs
+2026-12-02 12:41:55  E:\NINGBeat\.phira-ref\phira-main\prpr\src\judge.rs
+2026-12-02 15:14:19  E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\libphira.so
+--- libs dir
+libc++_shared.so  1794776 bytes  md5=ed7aeec92bf60fd9880890040cf5e129  sha256=46b51d661454b9cfaf42c1dc90893b5ad601b7a7ffc2e09d44bb3cc9d20e7ae2
+libphira.so  28432760 bytes  md5=d1f9079f77c276556b1ab3ede48c65a5  sha256=bbc50e1fd29f94dccd0d0dc8b58f83edc7d5e97ccd29ecaa5d4940a69e0c7905
+--- build log tail (last 30)
+00000000017811c8 T Java_quad_1native_QuadNative_releaseContext
+0000000000bbf04c T Java_quad_1native_QuadNative_setChosenFile
+0000000000bbf240 T Java_quad_1native_QuadNative_setDataPath
+0000000000bbf444 T Java_quad_1native_QuadNative_setDeepLink
+0000000000bbf4e8 T Java_quad_1native_QuadNative_setDpi
+0000000000bbf4f8 T Java_quad_1native_QuadNative_setInputText
+0000000000bbf6ec T Java_quad_1native_QuadNative_setNingEnv
+0000000000bbf80c T Java_quad_1native_QuadNative_setTempDir
+00000000017811e0 T Java_quad_1native_QuadNative_surfaceOnCharacter
+00000000017812a0 T Java_quad_1native_QuadNative_surfaceOnKeyDown
+000000000178136c T Java_quad_1native_QuadNative_surfaceOnKeyUp
+0000000001781438 T Java_quad_1native_QuadNative_surfaceOnSurfaceChanged
+000000000178156c T Java_quad_1native_QuadNative_surfaceOnSurfaceCreated
+0000000001781690 T Java_quad_1native_QuadNative_surfaceOnSurfaceDestroyed
+000000000178174c T Java_quad_1native_QuadNative_surfaceOnTouch
+0000000000c1588c T quad_main
+== zip
+== zipalign
+
+== debug keystore
+
+== apksigner
+
+
+== final E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk 59880393 bytes
+== BUILD_OK
+**********************
+PowerShell transcript end
+End time: 20261202151422
+**********************

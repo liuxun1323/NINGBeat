@@ -1,0 +1,10 @@
+﻿Performing Streamed Install
+adb.exe : adb.exe: failed to install E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk: Fa
+ilure [INSTALL_FAILED_ABORTED: User rejected permissions]
+所在位置 行:1 字符: 162
++ ... ebug\NINGBeat-android-debug.apk'; & $adb install -r $apk 2>&1 | Out-F ...
++                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (adb.exe: failed...ed permissions]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

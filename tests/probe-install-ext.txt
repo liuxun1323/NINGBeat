@@ -1,0 +1,8 @@
+== uninstall old test package ==
+Success
+== install external apk ==
+Performing Streamed Install
+Success
+== verify ==
+lastUpdateTime=2026-12-03 18:35:52
+firstInstallTime=2026-12-03 18:35:52

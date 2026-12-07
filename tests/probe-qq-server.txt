@@ -1,0 +1,128 @@
+== qq-related functions
+L382: function getQQCookieFile() {
+L432: function saveQQCookie(c) {
+L454: function refreshQQConfiguredCookieStore(force) {
+L1124: function qqCookieObject() {
+L1127: function normalizeQQUin(raw) {
+L1131: function qqCookieUin(obj) {
+L1137: function qqCookieMusicKey(obj) {
+L1142: function qqCookiePlaybackKey(obj) {
+L1146: function decodeQQCookieValue(value) {
+L1204: function qqCookieNickname(obj, uin) {
+L1225: function qqCookieAvatar(obj, uin) {
+L1232: function normalizeQQCookieInput(cookieText) {
+L1277: function classifyQQPlaybackRestriction(info, session) {
+L1399: function qqLikedPlaylistUserKey(info) {
+L1403: function getCachedQQLikedPlaylistCover(info) {
+L1408: function rememberQQLikedPlaylistCover(info, cover) {
+L1416: function clearQQLikedPlaylistCoverCache() {
+L1420: function isQQLikedPlaylistId(id) {
+L1425: function isQQFavoritePlaylist(pl) {
+L2619: async function qqMusicRequest(payload, opts) {
+L2636: function qqVipObjectLooksExpired(obj) {
+L2640: function normalizeQQVipPayload(payload, fallback) {
+L2644: function withQQVipSyncState(info, probeAvailable) {
+L2669: function mergeQQVipStatus(info, vip, source) {
+L2732: async function fetchQQVipStatus(cookieObj, opts) {
+L2817: function normalizeQQProfile(body, cookieObj) {
+L2853: async function getQQLoginInfo(options) {
+L2897: async function qqGetJSON(targetUrl, params, opts) {
+L3013: function mapQQPlaylist(pl, kind) {
+L3036: function mapQQPlaylistTrack(raw) {
+L3069: async function fetchQQCreatedPlaylists(uin) {
+L3094: async function fetchQQCollectedPlaylists(uin) {
+L3113: async function fetchQQLikedPlaylistPage(opts) {
+L3162: function buildQQLikedPlaylistCard(info, likedPage, warning) {
+L3187: async function getQQLikedPlaylistCard(info) {
+L3199: async function handleQQLikedPlaylistTracks(info, opts) {
+L3246: async function handleQQUserPlaylists() {
+L3271: async function handleQQPlaylistTracks(id, opts) {
+L3325: function qqAlbumCover(albumMid, size) {
+L3331: function qqSingerAvatar(singerMid, size) {
+L3337: function mapQQArtists(raw) {
+L3347: function mapQQSmartSong(item) {
+L3369: function mapQQTrack(track, fallback) {
+L3399: async function qqSmartboxSearch(keywords, limit) {
+L3417: function qqSearchSign(text) {
+L3427: async function qqFullSongSearch(keywords, limit, offset) {
+L3480: async function qqSongDetail(mid, fallback) {
+L3494: async function handleQQArtistDetail(mid, limit) {
+L3538: async function handleQQAlbumDetail(mid, limit) {
+L3587: async function handleQQSearch(keywords, limit, offset) {
+L3616: function truthyQQPlaybackHint(value) {
+L3621: function qqPlaybackMemberHints(hints) {
+L3701: async function probeQQAudioUrl(audioUrl, timeoutMs) {
+L3705: async function handleQQSongUrl(mid, mediaMid, qualityPreference, playbackHints) {
+L3813: function mapQQComment(raw) {
+L3832: async function handleQQSongComments(id, mid, limit, offset) {
+L3884: function decodeQQLyricText(text) {
+L3900: function normalizeQQSongId(id, mid) {
+L3909: async function handleQQLyric(mid, id) {
+== sign / musicu / vkey / guid
+L1127: function normalizeQQUin(raw) {
+L1131: function qqCookieUin(obj) {
+L1134: const raw = isWechat ? (obj.wxuin || obj.uin || obj.p_uin) : (obj.uin || obj.qqmusic_uin || obj.wxuin || obj.p_uin);
+L1135: return normalizeQQUin(raw);
+L1139: return obj.qm_keyst || obj.qqmusic_key || obj.music_key || obj.p_skey || obj.skey ||
+L1140: obj.psrf_qqaccess_token || obj.psrf_qqrefresh_token || obj.wxrefresh_token || obj.wxskey || '';
+L1144: return obj.qm_keyst || obj.qqmusic_key || obj.music_key || obj.wxskey || '';
+L1204: function qqCookieNickname(obj, uin) {
+L1206: uin = normalizeQQUin(uin || qqCookieUin(obj));
+L1207: const padded = uin ? '0' + uin : '';
+L1209: uin && ('ptnick_' + uin),
+L1225: function qqCookieAvatar(obj, uin) {
+L1229: uin = normalizeQQUin(uin || qqCookieUin(obj));
+L1230: return uin ? `https://q1.qlogo.cn/g?b=qq&nk=${encodeURIComponent(uin)}&s=100` : '';
+L1234: if ((obj.wxopenid || Number(obj.login_type) === 2) && obj.wxuin) obj.uin = obj.wxuin;
+L1235: if (!obj.uin && (obj.qqmusic_uin || obj.p_uin)) obj.uin = obj.qqmusic_uin || obj.p_uin;
+L1236: if (obj.uin) obj.uin = normalizeQQUin(obj.uin);
+L1400: return String(info && (info.userId || info.uin) || '').trim();
+L1840: const QQ_MUSICU_URL = 'https://u.y.qq.com/cgi-bin/musicu.fcg';
+L2628: const text = await requestText(QQ_MUSICU_URL, {
+L2735: const uin = qqCookieUin(cookieObj);
+L2737: if (!uin || !musicKey) return null;
+L2738: const cacheKey = qqVipSessionCacheKey(uin, musicKey, cookieObj);
+L2741: const comm = { uin, format: 'json', ct: 24, cv: 0 };
+L2747: uin: String(uin),
+L2753: param: { uin_list: [String(uin)] },
+L2760: uin: String(uin),
+L2766: param: { uin_list: [String(uin)] },
+L2773: uin: String(uin),
+L2779: param: { uin: String(uin), uin_list: [String(uin)] },
+L2819: const uin = qqCookieUin(cookieObj);
+L2825: const cookieNick = qqCookieNickname(cookieObj, uin);
+L2827: const avatar = profileAvatar || qqCookieAvatar(cookieObj, uin);
+L2833: loggedIn: !!(uin && qqCookieMusicKey(cookieObj)),
+L2835: userId: uin,
+L2836: nickname: nick || (uin ? ('QQ ' + uin) : 'QQ 音乐'),
+L2857: const uin = qqCookieUin(cookieObj);
+L2859: if (!uin || !musicKey) return { provider: 'qq', loggedIn: false, hasCookie: !!qqCookie };
+L2868: u.searchParams.set('userid', uin);
+L2871: u.searchParams.set('loginUin', uin);
+L2872: u.searchParams.set('hostUin', '0');
+L3069: async function fetchQQCreatedPlaylists(uin) {
+L3074: hostUin: 0,
+L3075: hostuin: uin,
+L3079: loginUin: uin,
+L3094: async function fetchQQCollectedPlaylists(uin) {
+L3101: userid: uin,
+L3249: const uin = info.userId;
+L3250: const createdReq = fetchQQCreatedPlaylists(uin);
+L3251: const collectReq = fetchQQCollectedPlaylists(uin);
+L3268: return { loggedIn: true, provider: 'qq', userId: uin, playlists };
+L3286: loginUin: info.userId,
+L3404: u.searchParams.set('loginUin', '0');
+L3405: u.searchParams.set('hostUin', '0');
+L3460: 'https://u.y.qq.com/cgi-bin/musics.fcg?sign=' + qqSearchSign(bodyText),
+L3545: loginUin: '0',
+L3546: hostUin: '0',
+L3635: // Keep the complete vkey + media verification path below the renderer's
+L3637: const QQ_VKEY_REQUEST_TIMEOUT_MS = 6000;
+L3708: const guid = String(10000000 + Math.floor(Math.random() * 90000000));
+== crypto usage
+L62: const crypto = require('crypto');
+L262: return String(provider || '') + ':' + crypto.createHash('sha256').update(String(credential || '')).digest('hex').slice(0, 16);
+L820: const hash = crypto.createHash('sha1').update(raw).digest('hex');
+L2933: return crypto.createHash('sha1').update(String(cleanUrl || '') + '\n' + String(auth || '')).digest('hex');
+L3418: const hash = crypto.createHash('sha1').update(text).digest('hex');
+L4779: id: 'job_' + crypto.randomBytes(6).toString('hex'),

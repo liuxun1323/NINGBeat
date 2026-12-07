@@ -1,0 +1,7 @@
+{
+  "toggle": "on",
+  "savedFile": true,
+  "afterReload": "on",
+  "shot": "E:\\NINGBeat\\tests\\shots\\autoplay-running.png 1440x900",
+  "proc": "[2026-12-02T02:18:25.689Z] window loaded on port 10496\r\n[2026-12-02T02:18:26.802Z] [cuda] probe E:\\NINGBeat\\gpu-runtime\\python\\python.exe 鈫?{\"ok\": true, \"python\": \"E:\\\\NINGBeat\\\\gpu-runtime\\\\python\\\\python.exe\", \"version\": \"3.13.7\", \"dll_dirs\": 8, \"ort\": \"1.22.0\", \"providers\": [\"TensorrtExecutionProvider\", \"CUDAExecutionProvider\", \"CPUExecutionProvider\"], \"active\": [\"CUDAExecutionProvider\", \"CPUExecutionProvider\"]}\r\n[2026-12-02T02:18:35.772Z] phira launched pid=23644 notes=64 dir=C:\\Users\\Administrator\\AppData\\Local\\Temp\\ningbeat-phira\\chart-mx5hydtg"
+}

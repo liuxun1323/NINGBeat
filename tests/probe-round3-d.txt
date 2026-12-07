@@ -1,0 +1,48 @@
+===== Rust 工程 =====
+E:\NINGBeat\.phira-ref\phira-main\Cargo.toml = True
+E:\NINGBeat\.phira-ref\phira-main\Cargo.lock = True
+  dir: .github
+  dir: assets
+  dir: data
+  dir: phira
+  dir: phira-main
+  dir: phira-monitor
+  dir: phira.xcodeproj
+  dir: prpr
+  dir: prpr-auto-offset
+  dir: prpr-avc
+  dir: prpr-l10n
+  dir: prpr-pbc
+  dir: scripts
+  dir: target
+  dir: tools
+  dir: xcode
+-- 已有 libphira.so:
+   E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\libphira.so  28,432,760 B
+   E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps\libphira.so  28,432,760 B
+   E:\NINGBeat\android\apk-base\ext\lib\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\android\libs\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\android-app\app\build\intermediates\merged_jni_libs\debug\mergeDebugJniLibFolders\out\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\android-app\app\build\intermediates\merged_native_libs\debug\mergeDebugNativeLibs\out\lib\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\android-app\app\build\intermediates\stripped_native_libs\debug\stripDebugDebugSymbols\out\lib\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\android-app\app\src\main\jniLibs\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\tests\apk-inspect\lib\arm64-v8a\libphira.so  28,432,760 B
+   E:\NINGBeat\tests\apk-inspect2\lib\arm64-v8a\libphira.so  28,432,760 B
+
+===== MSVC / 构建工具 =====
+C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe = False
+C:\Program Files\Microsoft Visual Studio = False
+  link.exe: none found
+
+===== jadx 可获取性 =====
+https://mirrors.tuna.tsinghua.edu.cn/github-release/skylot/jadx/       FAIL Response status code does not indicate success: 404 (Not Found).
+https://repo1.maven.org/maven2/io/github/skylot/jadx-cli/              200  len=1861
+https://repo1.maven.org/maven2/io/github/skylot/jadx-core/             200  len=3529
+
+===== 官方 APK 是否存在 =====
+E:\NINGBeat\android\apk-base\Phira-android-arm64-v8a-v0.8.3.apk = True
+E:\NINGBeat\android\Phira-android-arm64-v8a-v0.8.3.apk = False
+   E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk  60,482,878 B
+   E:\NINGBeat\android\Phira-ningbeat-arm64-aligned.apk  60,394,991 B
+   E:\NINGBeat\android\Phira-ningbeat-arm64-unsigned.apk  60,394,311 B
+   E:\NINGBeat\android\apk-base\Phira-android-arm64-v8a-v0.8.3.apk  43,835,616 B

@@ -1,0 +1,25 @@
+﻿lines=290
+----- context around line 251
+248:        Dirty jobserver v0.1.34: the dependency getrandom was rebuilt
+249:    Compiling jobserver v0.1.34
+250:    Compiling encoding_rs v0.8.35
+251: error: error calling dlltool 'dlltool.exe': program not found
+252: 
+253:      Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+254: name encoding_rs --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs
+255: -0.8.35\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emi
+256: t=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"alloc\"" --cfg "feature=\"default\"" --che
+257: ck-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"alloc\", \"any_all_workaround\", \"default\", \"fast-big5-ha
+----- tail
+d, values(\"custom\", \"efi_rng\", \"rdrand\", \"rndr\", \"linux_getrandom\", \"linux_raw\", \"wasm_js\", \"windows_leg
+acy\", \"unsupported\"))" --check-cfg cfg(getrandom_msan) --check-cfg cfg(getrandom_test_linux_fallback) --check-cfg cf
+g(getrandom_test_linux_without_fallback) --check-cfg cfg(getrandom_test_netbsd_fallback) --check-cfg "cfg(target_os, va
+lues(\"cygwin\"))" -C debug-assertions=off --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(featur
+e, values(\"std\", \"wasm_js\"))" -C metadata=0cc38ecdd126b81f -C extra-filename=-7945908434738e28 --out-dir E:\NINGBea
+t\.phira-ref\phira-main\target\release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\rel
+ease\deps --extern cfg_if=E:\NINGBeat\.phira-ref\phira-main\target\release\deps\libcfg_if-bb12d12a17ce7b8f.rmeta --cap-
+lints allow` (exit code: 1)
+warning: build failed, waiting for other jobs to finish...
+note: If the build failed due to a missing target, you can run this command:
+note: 
+note:     rustup target install aarch64-linux-android

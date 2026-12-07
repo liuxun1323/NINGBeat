@@ -1,0 +1,8 @@
+﻿[5.5s] home player state before game: PLAYING | playing class: true
+[12.6s] stage ready; home player state after start: PAUSED | playing class: false
+[12.6s] approach: 1.6538461538461537 s (speed 1.3 )
+SHOT feedback-01-lineflash
+[37.9s] samples=400 maxLineFlash=0.85 maxShake=0.70 lyricHitfxFrames=119 coverHitfxFrames=135
+[37.9s] stats: {"perfect":38,"great":0,"good":0,"miss":0,"combo":38,"maxCombo":38,"weight":38,"total":565,"acc":100,"score":1000000,"failed":false}
+SHOT feedback-02-game
+ERRORS: 0 

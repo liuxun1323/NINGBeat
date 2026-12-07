@@ -1,0 +1,5 @@
+﻿status: {"loggedIn":false,"vipType":0,"vipLevel":"none","isVip":false,"isSvip":false,"vipLabel":"无VIP"}
+key: {"key":"bef34ceb-db82-47dd-bd4d-e056cf114143"}
+create keys: [ 'img', 'url' ]
+qrimg: (none)
+check: {"code":801,"message":"等待扫码"}

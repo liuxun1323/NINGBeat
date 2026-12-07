@@ -1,0 +1,9 @@
+== devices ==
+List of devices attached
+10AE3M03EZ005KZ	device
+
+== uninstall external-signed package ==
+Success
+== install our v2 ==
+Performing Streamed Install
+Success

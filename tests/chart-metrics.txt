@@ -1,0 +1,28 @@
+﻿{
+ "version": 3.1,
+ "ms": 141,
+ "bpm": 133,
+ "beat": 0.451,
+ "duration": 40,
+ "notes": 161,
+ "nps": 4.03,
+ "onGridPct": 100,
+ "sub16": [
+  85,
+  0,
+  76,
+  0
+ ],
+ "holds": 3,
+ "accents": 35,
+ "medianGap": 0.226,
+ "gapsUnder90ms": 0,
+ "stats": {
+  "total": 161,
+  "tap": 158,
+  "hold": 3,
+  "accent": 35,
+  "lyric": 0,
+  "nps": 4.03
+ }
+}

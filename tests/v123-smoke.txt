@@ -1,0 +1,4 @@
+﻿[3.5s] settings: {"aiRefine":true,"aiGpu":true,"coverFx":false,"mig12":1}
+[8.4s] badge: {"badge":"AI 精修谱面","desc":"分轨已缓存，开始时约 5–10 秒完成对齐后进谱"}
+[11.4s] skip test: skipped=false after 3.1 s; chart: {"notes":326,"refined":true} ; an-step: 326 个音符 · 133.91 BPM · AI 精修
+ERRORS: 0 

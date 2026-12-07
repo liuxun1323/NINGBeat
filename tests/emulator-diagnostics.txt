@@ -1,0 +1,31 @@
+=== adb devices (raw) ===
+List of devices attached
+emulator-5554	device
+
+=== ro.product.cpu.abi ===
+error: closed
+
+=== ro.product.cpu.abilist ===
+adb.exe: device offline
+
+=== ro.product.model ===
+adb.exe: device offline
+
+=== ro.build.version.release ===
+adb.exe: device offline
+
+=== ro.opengles.version ===
+adb.exe: device offline
+
+=== wm size ===
+adb.exe: device offline
+
+=== wm density ===
+adb.exe: device offline
+
+=== SurfaceFlinger GLES ===
+adb.exe: no devices/emulators found
+
+=== meminfo head ===
+adb.exe: no devices/emulators found
+

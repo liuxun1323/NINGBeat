@@ -1,0 +1,28 @@
+id: null
+uploader: null
+name: "Whiplash"
+difficulty: 11
+level: "IN Lv.11"
+charter: "NING Beat AI"
+composer: "aespa"
+illustrator: "aespa"
+chart: "chart.json"
+format: rpe
+music: "audio-mx5uc4ud.wav"
+illustration: "cover-default.jpg"
+unlockVideo: null
+previewStart: 0.0
+previewEnd: null
+aspectRatio: 1.7777778
+backgroundDim: 0.55
+lineLength: 6.0
+offset: 0.0
+tip: null
+tags:
+- ai-generated
+- ning-beat
+intro: "NING Beat AI 生成谱面"
+holdPartialCover: false
+created: null
+updated: null
+chartUpdated: null

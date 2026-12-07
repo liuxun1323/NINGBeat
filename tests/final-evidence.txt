@@ -1,0 +1,15 @@
+﻿1128313	E:\NINGBeat\tests\shots\android-reinstall-home6.png
+619283	E:\NINGBeat\tests\shots\phira-contr-game2.png
+946255	E:\NINGBeat\tests\shots\android-flow-4-result.png
+946344	E:\NINGBeat\tests\shots\android-flow-4-game.png
+827494	E:\NINGBeat\tests\shots\android-phira-reinstall.png
+1165962	E:\NINGBeat\tests\android-flow-4-final.txt
+543224	E:\NINGBeat\tests\android-phira-contr-logcat.txt
+552245	E:\NINGBeat\tests\android-phira-reinstall-logcat.txt
+10196	E:\NINGBeat\tests\handoff-report.md
+--- contr logcat SAPP FPS lines
+12-02 17:52:22.788 I/SAPP    (17234): phira: FPS 394 (capped at 90)
+12-02 17:52:23.785 I/SAPP    (17234): phira: FPS 483 (capped at 90)
+12-02 17:52:24.793 I/SAPP    (17234): phira: FPS 925 (capped at 90)
+12-02 17:52:25.791 I/SAPP    (17234): phira: FPS 546 (capped at 90)
+12-02 17:52:26.789 I/SAPP    (17234): phira: FPS 495 (capped at 90)

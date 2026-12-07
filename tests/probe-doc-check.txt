@@ -1,0 +1,12 @@
+E:\NINGBeat\tests\diag-hooks.md = False
+E:\NINGBeat\android-app\tests\diag-hooks.md = True
+   found: E:\NINGBeat\android-app\tests\diag-hooks.md
+
+-- 校验两份文档里的可疑串 --
+ANDROID-HANDOFF.md:22: **当前最重要的一句话**：C 线的三个页面、AI 写谱、pex 打包、QQ 音乐接入**都已完成并验证**；**唯一没通的是「壳内嵌 PhiraActivity 真正进对局」**。
+ANDROID-HANDOFF.md:206: .qq-cookie                     947 B    ← 真实 QQ Cookie
+ANDROID-HANDOFF.md:245: Rust 侧早期可能失败的位置（读源码得出，未验证）：`phira/src/lib.rs` 的 `:405 dir::root()?`（需 `DATA_PATH/data`）、`:411 data.init().await?`、`:432 load_file("phiggs.ttf")`、`:435 load_file("font.ttf")`、`:439 direct_game_scene(&path).await?`。
+ANDROID-HANDOFF.md:289: 4. 仍无 surface → 按 `tests\diag-hooks.md` 插 5 处 `DiagLog.mark`，从诊断页导出日志看断在哪。
+ANDROID-HANDOFF.md:343: - 诊断接线说明：`tests\diag-hooks.md`（注意实际落在 `android-app\tests\`）
+handoff-report.md:173: | 8 | 隐藏诊断页（内核日志 200 行、the_main 返回码、Surface 时间线、so 哈希、一键导出） | ✅ 编译 EXIT=0 | `DiagActivity.java`、`DiagLog.java`、`tests\diag-hooks.md` |
+handoff-report.md:260: 3. 若仍无 surface：用 `DiagLog` 把 5 个接线点（onCreate 入口 / surfaceCreated / surfaceChanged / surfaceDestroyed / the_main 前后）插进 `PhiraActivity`（照 `tests\diag-hooks.md` 一行一处），从诊断页导出日志看断在哪。

@@ -1,0 +1,31 @@
+﻿=== 合成节拍 ===
+-- 真实 120→120 BPM, 分析耗时 162ms, notes=191
+   track: bpm=120.03 beats=100 meanErr=6.8ms worstErr=14.0ms
+   fixed-grid(旧法): bpm=120.03 beats=100 meanErr=5.1ms worstErr=11.0ms
+   notes on true 16th grid: 190/191 (99.5%)  accents=50 holds=0
+-- 真实 128→128 BPM, 分析耗时 148ms, notes=205
+   track: bpm=128.1 beats=107 meanErr=7.3ms worstErr=13.5ms
+   fixed-grid(旧法): bpm=128.1 beats=104 meanErr=16.2ms worstErr=34.5ms
+   notes on true 16th grid: 203/204 (99.5%)  accents=54 holds=0
+-- 真实 96→96 BPM, 分析耗时 165ms, notes=154
+   track: bpm=95.95 beats=79 meanErr=9.0ms worstErr=24.0ms
+   fixed-grid(旧法): bpm=95.95 beats=77 meanErr=7.2ms worstErr=17.1ms
+   notes on true 16th grid: 152/153 (99.3%)  accents=46 holds=0
+-- 真实 118→126 BPM, 分析耗时 137ms, notes=193
+   track: bpm=121.15 beats=101 meanErr=6.6ms worstErr=14.1ms
+   fixed-grid(旧法): bpm=121.15 beats=100 meanErr=164.7ms worstErr=246.1ms
+   notes on true 16th grid: 192/193 (99.5%)  accents=39 holds=0
+-- 真实 150→150 BPM, 分析耗时 145ms, notes=241
+   track: bpm=150.06 beats=125 meanErr=6.7ms worstErr=13.0ms
+   fixed-grid(旧法): bpm=150.06 beats=124 meanErr=5.0ms worstErr=11.0ms
+   notes on true 16th grid: 239/240 (99.6%)  accents=30 holds=0
+
+=== 真实歌曲 ===
+song: Ditto (Areia Remix) NewJeans fee 0 trial false
+lyrics lines: 69 3.75 Woo woo woo woo ooh | 10.65 Woo woo woo woo | 16.49 Stay in the middle
+decoded 8666112 sr 44100 dur 196.5s
+[easy] bpm=133.96 beatIv=448±6.8ms notes=407 nps=2.07 acc=122 holds=8 lanes=112/93/92/110/0/0 medianGap=452ms minGap=429ms lyricCov=23/69 loose=69 medOff=14ms cost=772ms
+[normal] bpm=133.96 beatIv=448±6.8ms notes=717 nps=3.65 acc=195 holds=22 lanes=158/188/160/211/0/0 medianGap=226ms minGap=0ms lyricCov=37/69 loose=69 medOff=-21ms cost=741ms
+[hard] bpm=133.96 beatIv=448±6.8ms notes=897 nps=4.56 acc=197 holds=20 lanes=216/226/197/258/0/0 medianGap=221ms minGap=0ms lyricCov=44/69 loose=69 medOff=-14ms cost=740ms
+[expert] bpm=133.96 beatIv=448±6.8ms notes=919 nps=4.68 acc=198 holds=15 lanes=222/66/187/174/80/190 medianGap=221ms minGap=0ms lyricCov=44/69 loose=69 medOff=-14ms cost=742ms
+

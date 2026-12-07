@@ -1,0 +1,40 @@
+﻿[2026-12-02T03:17:52.947Z] phira-window show code=0 SHOWN
+[2026-12-02T03:19:13.303Z] app start v1.4.0 packaged=false dir=E:\NINGBeat
+[2026-12-02T03:19:13.613Z] server ready port 13625
+[2026-12-02T03:19:15.197Z] window loaded on port 13625
+[2026-12-02T03:19:16.347Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T03:19:28.579Z] phira launched pid=23748 notes=64 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5k4ocb
+[2026-12-02T03:19:37.083Z] phira-window show code=0 SHOWN
+[2026-12-02T03:24:48.110Z] app start v1.4.1 packaged=true dir=E:\NINGBeat\dist\win-unpacked\resources\app
+[2026-12-02T03:24:48.497Z] server ready port 13896
+[2026-12-02T03:24:48.693Z] window loaded on port 13896
+[2026-12-02T03:24:50.655Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n  File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T03:24:56.111Z] phira seeded to C:\Users\Administrator\AppData\Roaming\PULSE\phira
+[2026-12-02T03:24:56.140Z] phira launched pid=5116 notes=64 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5kbp2w
+[2026-12-02T03:25:05.313Z] phira-window show code=0 SHOWN
+[2026-12-02T03:27:32.405Z] app start v1.4.1 packaged=true dir=E:\NINGBeat\dist\NINGBeat-1.4.1-win64\win-unpacked\resources\app
+[2026-12-02T03:27:32.748Z] server ready port 13994
+[2026-12-02T03:27:32.916Z] window loaded on port 13994
+[2026-12-02T03:27:34.956Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.4.1-win64\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": false, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.4.1-win64\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n  File \"E:\\NINGBeat\\dist\\NINGB
+[2026-12-02T03:27:44.760Z] qq login ok uin=3596481961
+[2026-12-02T03:27:59.900Z] phira launched pid=24216 notes=1010 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5kfmvp
+[2026-12-02T03:28:06.736Z] phira-window show code=0 SHOWN
+[2026-12-02T03:28:15.722Z] [demucs] demucs process ready pid=15708 cpus=16
+[2026-12-02T03:28:21.961Z] [demucs] CPU session ready in 6020ms threads=8
+[2026-12-02T03:28:28.385Z] phira launched pid=24156 notes=646 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5kg8uz
+[2026-12-02T03:28:34.615Z] phira-window show code=0 SHOWN
+[2026-12-02T03:28:48.004Z] phira launched pid=24176 notes=570 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5kgnzq
+[2026-12-02T03:29:08.472Z] phira-window show code=0 SHOWN
+[2026-12-02T03:29:22.139Z] phira launched pid=31476 notes=716 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5khebw
+[2026-12-02T03:29:43.985Z] phira-window show code=0 SHOWN
+[2026-12-02T03:29:59.062Z] phira launched pid=24244 notes=749 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5ki6tp
+[2026-12-02T03:30:55.836Z] phira-window show code=0 SHOWN
+[2026-12-02T03:55:02.150Z] app start v1.4.1 packaged=false dir=E:\NINGBeat
+[2026-12-02T03:55:02.528Z] server ready port 1315
+[2026-12-02T03:55:04.146Z] window loaded on port 1315
+[2026-12-02T03:55:05.390Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T03:55:10.036Z] phira launched pid=10656 notes=575 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5lekos
+[2026-12-02T03:55:23.240Z] phira-window show code=0 SHOWN
+[2026-12-02T03:55:27.031Z] phira launched pid=24864 notes=38 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5lextd
+[2026-12-02T03:55:45.395Z] phira-window show code=0 SHOWN
+[2026-12-02T03:57:56.208Z] demucs process exit code=0

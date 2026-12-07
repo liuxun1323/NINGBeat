@@ -1,0 +1,8 @@
+List of devices attached
+10AE3M03EZ005KZ	device
+
+
+    versionCode=5 minSdk=26 targetSdk=35
+    versionName=1.4
+    lastUpdateTime=2026-12-03 21:07:43
+

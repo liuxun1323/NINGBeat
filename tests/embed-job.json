@@ -1,0 +1,10 @@
+{
+    "model":  "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx",
+    "cuda":  true,
+    "sr":  44100,
+    "samples":  1764000,
+    "gpuMemMB":  8188,
+    "overlap":  0.35,
+    "pcm":  "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\tests\\synthetic.pcm",
+    "out":  "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\tests\\embed-out.bin"
+}

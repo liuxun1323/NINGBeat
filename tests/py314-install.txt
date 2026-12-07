@@ -1,0 +1,8 @@
+﻿[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: C:\Users\Administrator\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pip install --upg
+rade pip
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> nvidia-cuda-runtime-cu13, nvidia-cublas-cu13, nvidia-cufft-cu13, nvidia-curand-cu13, nvidia-cuda-nvrtc-cu13, nvidia
+-nvjitlink-cu13

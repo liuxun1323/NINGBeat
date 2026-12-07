@@ -1,0 +1,46 @@
+﻿
+  * Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen sz=1 U=0 visible=true vi
+sibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{98399926 u0 com.ningbeat.beat/com.ningbeat.phira.PhiraActivity t-1 d-1 f}}
+    topResumedActivity=ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+    * Hist  #0: ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+      packageName=com.ningbeat.beat processName=com.ningbeat.beat
+      app=ProcessRecord{50563f8 10752:com.ningbeat.beat/u0a444}
+      Intent { flg=0x10000000 xflg=0x5 cmp=com.ningbeat.beat/.MainActivity }
+      rootOfTask=true task=Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen s
+z=1}
+      taskAffinity=10444:com.ningbeat.beat
+      mActivityComponent=com.ningbeat.beat/.MainActivity
+      baseDir=/data/app/~~xu2n5s5i9dD5kWaPEQMYqQ==/com.ningbeat.beat-PemHmjZL3r0YcxCK0_m2ig==/base.apk
+      dataDir=/data/user/0/com.ningbeat.beat
+      windows=[Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }]
+    Resumed: ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+  ResumedActivity: ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+  topDisplayFocusedRootTask=Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen 
+sz=1}
+  deepestLastOrientationSource=ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+  mCurrentFocus=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+  mFocusedApp=ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+  mObscuringWindow=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+  mLastWakeLockObscuringWindow=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+      mPreferredTopFocusableRootTask=Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fu
+llscreen sz=1}
+      mLastFocusedRootTask=Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen s
+z=1}
+      * Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen sz=1 U=0 visible=tru
+e visibleRequested=true mode=fullscreen translucent=false sz=1}
+        * ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}
+    mFocusedWindow=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+    mTopFullscreenOpaqueWindowState=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+    mSystemBarColorApps={ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0}}
+      Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+        source=ActivityRecord{76318817 u0 com.ningbeat.beat/.MainActivity t15751 d0} SCREEN_ORIENTATION_PORTRAIT
+        source=ActivityRecord{4490635 u0 com.ningbeat.beat/.MainActivity t15754 d0} SCREEN_ORIENTATION_PORTRAIT
+      Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }:
+        mControlTarget=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+        mControlTarget=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+        mControlTarget=Window{b7dde42 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1 }
+        (fullscreen) Task{427a81 #15754 type=standard A=10444:com.ningbeat.beat U=0 displayId=0 mode=fullscreen sz=1}
+  VisibleActivityProcess:[ ProcessRecord{50563f8 10752:com.ningbeat.beat/u0a444}]
+
+

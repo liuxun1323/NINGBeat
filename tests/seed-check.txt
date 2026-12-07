@@ -1,0 +1,14 @@
+﻿Now 11:54:51
+E:\NINGBeat\phira-dist\phira-main.exe 11:51:12 31976960
+C:\Users\Administrator\AppData\Roaming\PULSE\phira\phira-main.exe 11:24:56 31969792
+--- respack
+click.png=6820
+click_mh.png=30935
+drag.png=3905
+drag_mh.png=22295
+flick.png=5769
+flick_mh.png=24977
+hit_fx.png=122861
+hold.png=19623
+hold_mh.png=36678
+info.yml=255

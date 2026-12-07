@@ -1,0 +1,18 @@
+﻿model: C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\models\htdemucs_fp16weights.onnx 157.9MB threads 10
+EP: cpu
+session ready in 5433 ms
+inputs ["mix"] outputs ["stems"]
+audio 8666112 samples 196.5s
+segments: 35 hop 257985
+output dims [1,4,2,343980] type float32 len 2751840
+seg 1/35 2261ms  progress=3%  eta=75s
+seg 6/35 2113ms  progress=17%  eta=62s
+seg 11/35 2240ms  progress=31%  eta=52s
+seg 16/35 2231ms  progress=46%  eta=42s
+seg 21/35 2233ms  progress=60%  eta=31s
+seg 26/35 2349ms  progress=74%  eta=20s
+seg 31/35 2220ms  progress=89%  eta=9s
+seg 35/35 2229ms  progress=100%  eta=0s
+DONE run=78.0s total=78.5s audio=196.5s RTF=0.399
+wrote ..\tests\stems-ditto-25\drums.wav peak 1.240
+wrote ..\tests\stems-ditto-25\vocals.wav peak 0.920

@@ -1,0 +1,15 @@
+﻿NINGBeat-Phira-android-arm64-debug.apk resources.arsc size=0 comp= stored=False
+--- original apk candidates
+E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk 59880393
+E:\NINGBeat\android\Phira-ningbeat-arm64-aligned.apk 59846983
+E:\NINGBeat\android\Phira-ningbeat-arm64-unsigned.apk 59840274
+E:\NINGBeat\android\apk-base\Phira-android-arm64-v8a-v0.8.3.apk 43835616
+--- ext dir listing (top)
+assets
+kotlin
+lib
+res
+AndroidManifest.xml
+classes.dex
+DebugProbesKt.bin
+kotlin-tooling-metadata.json

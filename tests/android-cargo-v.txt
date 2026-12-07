@@ -1,0 +1,290 @@
+﻿cargo.exe :        Using cargo-ndk v4.1.2
+所在位置 行:1 字符: 345
++ ... hira-main'; & cargo ndk -t arm64-v8a --platform 35 build -p phira --r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (       Using cargo-ndk v4.1.2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Detected NDK v27.2.12479018 (E:\NINGBeat\.android-sdk\ndk\android-ndk-r27c) [ANDROID_NDK_HOME]
+     Setting Android SDK platform level to 35
+    Building targets (arm64-v8a)
+    Building arm64-v8a (aarch64-linux-android)
+       Fresh unicode-ident v1.0.24
+       Dirty cfg-if v1.0.4: the config settings changed
+   Compiling cfg-if v1.0.4
+       Fresh shlex v1.3.0
+       Fresh find-msvc-tools v0.1.9
+       Fresh autocfg v1.5.0
+       Fresh critical-section v1.2.0
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name cfg_if --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cfg-if-1.0.4\src
+\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,
+metadata,link -C opt-level=2 -C embed-bitcode=no --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"core\"
+, \"rustc-dep-of-std\"))" -C metadata=86130bc064be1407 -C extra-filename=-b0f188db6f8f17ed --out-dir E:\NINGBeat\.phira
+-ref\phira-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrat
+or\.cargo\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\r
+elease\deps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow`
+       Fresh proc-macro2 v1.0.106
+       Fresh bytes v1.11.1
+       Fresh pin-project-lite v0.2.17
+       Fresh stable_deref_trait v1.2.1
+       Fresh bytemuck v1.25.0
+       Dirty quote v1.0.45: the config settings changed
+   Compiling quote v1.0.45
+       Dirty libc v0.2.183: the config settings changed
+   Compiling libc v0.2.183
+       Dirty getrandom v0.3.4: the config settings changed
+   Compiling getrandom v0.3.4
+       Fresh libm v0.2.16
+   Compiling num-traits v0.2.19
+   Compiling portable-atomic v1.13.1
+       Fresh arrayvec v0.7.6
+       Fresh futures-core v0.3.32
+       Fresh lazy_static v1.5.0
+       Fresh equivalent v1.0.2
+       Fresh itoa v1.0.18
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name quote --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\quote-1.0.45\src\
+lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,m
+etadata,link -C embed-bitcode=no -C debug-assertions=off --cfg "feature=\"default\"" --cfg "feature=\"proc-macro\"" --c
+heck-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"default\", \"proc-macro\"))" -C metadata=9005570789f48816 
+-C extra-filename=-73796705d4275cf1 --out-dir E:\NINGBeat\.phira-ref\phira-main\target\release\deps -C strip=symbols -L
+ dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --extern proc_macro2=E:\NINGBeat\.phira-ref\phira-mai
+n\target\release\deps\libproc_macro2-f85381c8d4a13900.rmeta --cap-lints allow --check-cfg cfg(no_diagnostic_namespace)`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name getrandom --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.3
+.4\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep
+-info,metadata,link -C embed-bitcode=no --warn=unexpected_cfgs --check-cfg "cfg(getrandom_backend, values(\"custom\", \
+"efi_rng\", \"rdrand\", \"rndr\", \"linux_getrandom\", \"linux_raw\", \"wasm_js\", \"windows_legacy\", \"unsupported\")
+)" --check-cfg cfg(getrandom_msan) --check-cfg cfg(getrandom_test_linux_fallback) --check-cfg cfg(getrandom_test_linux_
+without_fallback) --check-cfg cfg(getrandom_test_netbsd_fallback) --check-cfg "cfg(target_os, values(\"cygwin\"))" -C d
+ebug-assertions=off --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"std\", \"wa
+sm_js\"))" -C metadata=0cc38ecdd126b81f -C extra-filename=-7945908434738e28 --out-dir E:\NINGBeat\.phira-ref\phira-main
+\target\release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --extern cfg_
+if=E:\NINGBeat\.phira-ref\phira-main\target\release\deps\libcfg_if-bb12d12a17ce7b8f.rmeta --cap-lints allow`
+     Running `E:\NINGBeat\.phira-ref\phira-main\target\release\build\num-traits-891ca5a70b9a63bd\build-script-build`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name libc --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.183\src\l
+ib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,me
+tadata,link -C opt-level=2 -C embed-bitcode=no --allow=clippy::used_underscore_binding --allow=unused_qualifications --
+warn=clippy::unnecessary_semicolon --allow=clippy::unnecessary_cast --allow=clippy::uninlined_format_args --warn=clippy
+::ptr_as_ptr --allow=clippy::non_minimal_cfg --allow=clippy::missing_safety_doc --warn=clippy::map_unwrap_or --warn=cli
+ppy::manual_assert --allow=clippy::identity_op --warn=clippy::explicit_iter_loop --allow=clippy::expl_impl_clone_on_cop
+y --cfg "feature=\"default\"" --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"a
+lign\", \"const-extern-fn\", \"default\", \"extra_traits\", \"rustc-dep-of-std\", \"rustc-std-workspace-core\", \"std\"
+, \"use_std\"))" -C metadata=1d81917c6c0d68e5 -C extra-filename=-0a3c6b9d2a54f1fe --out-dir E:\NINGBeat\.phira-ref\phir
+a-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrator\.cargo
+\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\de
+ps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow --cfg freebsd12 --check-cfg cf
+g(emscripten_old_stat_abi) --check-cfg cfg(espidf_time32) --check-cfg cfg(freebsd10) --check-cfg cfg(freebsd11) --check
+-cfg cfg(freebsd12) --check-cfg cfg(freebsd13) --check-cfg cfg(freebsd14) --check-cfg cfg(freebsd15) --check-cfg cfg(gn
+u_file_offset_bits64) --check-cfg cfg(gnu_time_bits64) --check-cfg cfg(libc_deny_warnings) --check-cfg cfg(linux_time_b
+its64) --check-cfg cfg(musl_v1_2_3) --check-cfg cfg(musl32_time64) --check-cfg cfg(vxworks_lt_25_09) --check-cfg "cfg(t
+arget_os,values(\"switch\",\"aix\",\"ohos\",\"hurd\",\"rtems\",\"visionos\",\"nuttx\",\"cygwin\",\"qurt\"))" --check-cf
+g "cfg(target_env,values(\"illumos\",\"wasi\",\"aix\",\"ohos\",\"nto71_iosock\",\"nto80\"))" --check-cfg "cfg(target_ar
+ch,values(\"loongarch64\",\"mips32r6\",\"mips64r6\",\"csky\"))"`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name portable_atomic --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\portabl
+e-atomic-1.13.1\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type l
+ib --emit=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --warn=clippy::unused_trait_names --warn=unreachabl
+e_pub --warn=unnameable_types --warn=unexpected_cfgs --warn=clippy::undocumented_unsafe_blocks --warn=clippy::transmute
+_undefined_repr --warn=clippy::trailing_empty_array --warn=single_use_lifetimes --warn=rust_2018_idioms --warn=clippy::
+pedantic --warn=non_ascii_idents --warn=clippy::inline_asm_x86_att_syntax --warn=improper_ctypes_definitions --warn=imp
+roper_ctypes --warn=deprecated_safe --warn=clippy::default_union_representation --warn=clippy::as_underscore --warn=cli
+ppy::as_ptr_cast_mut --warn=clippy::all --allow=clippy::unreadable_literal --allow=clippy::type_complexity --allow=clip
+py::too_many_lines --allow=clippy::too_many_arguments --allow=clippy::struct_field_names --allow=clippy::struct_excessi
+ve_bools --allow=clippy::single_match_else --allow=clippy::single_match --allow=clippy::similar_names --allow=clippy::r
+ange_plus_one --allow=clippy::nonminimal_bool --allow=clippy::naive_bytecount --allow=clippy::module_name_repetitions -
+-allow=clippy::missing_errors_doc --allow=clippy::manual_range_contains --allow=clippy::manual_assert --allow=clippy::l
+int_groups_priority --allow=clippy::incompatible_msrv --allow=clippy::float_cmp --allow=clippy::doc_markdown --allow=cl
+ippy::declare_interior_mutable_const --allow=clippy::cast_lossless --allow=clippy::borrow_as_ptr --allow=clippy::bool_a
+ssert_comparison --check-cfg "cfg(target_arch,values(\"xtensa\"))" --check-cfg "cfg(target_arch,values(\"amdgpu\"))" --
+check-cfg "cfg(target_arch,values(\"loongarch32\"))" --check-cfg "cfg(target_os,values(\"trusty\"))" --check-cfg "cfg(t
+arget_os,values(\"psx\"))" --check-cfg "cfg(target_env,values(\"psx\"))" --check-cfg "cfg(target_feature,values(\"lse2\
+",\"lse128\",\"rcpc3\"))" --check-cfg "cfg(target_feature,values(\"quadword-atomics\"))" --check-cfg "cfg(target_featur
+e,values(\"zaamo\",\"zabha\"))" --check-cfg "cfg(target_feature,values(\"zacas\"))" --check-cfg "cfg(target_feature,val
+ues(\"miscellaneous-extensions-3\"))" --check-cfg "cfg(target_pointer_width,values(\"128\"))" --check-cfg cfg(portable_
+atomic_no_outline_atomics,portable_atomic_outline_atomics,portable_atomic_unstable_f16,portable_atomic_unstable_f128) -
+-check-cfg cfg(portable_atomic_unstable_coerce_unsized) --check-cfg cfg(portable_atomic_test_detect_false,portable_atom
+ic_test_no_std_static_assert_ffi,qemu,valgrind) --cfg "feature=\"default\"" --cfg "feature=\"fallback\"" --check-cfg cf
+g(docsrs,test) --check-cfg "cfg(feature, values(\"critical-section\", \"default\", \"disable-fiq\", \"fallback\", \"flo
+at\", \"force-amo\", \"require-cas\", \"s-mode\", \"serde\", \"std\", \"unsafe-assume-privileged\", \"unsafe-assume-sin
+gle-core\"))" -C metadata=898c8616e1359c0e -C extra-filename=-2ef828b614a91a38 --out-dir E:\NINGBeat\.phira-ref\phira-m
+ain\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrator\.cargo\bi
+n\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps 
+-L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow --check-cfg "cfg(target_feature,v
+alues(\"lsfe\",\"fast-serialization\",\"load-store-on-cond\",\"distinct-ops\",\"rmw\"))" --check-cfg cfg(portable_atomi
+c_atomic_intrinsics,portable_atomic_disable_fiq,portable_atomic_force_amo,portable_atomic_ll_sc_rmw,portable_atomic_no_
+asm,portable_atomic_no_asm_maybe_uninit,portable_atomic_no_atomic_64,portable_atomic_no_atomic_cas,portable_atomic_no_a
+tomic_load_store,portable_atomic_no_atomic_min_max,portable_atomic_no_cfg_target_has_atomic,portable_atomic_no_cmpxchg1
+6b_intrinsic,portable_atomic_no_cmpxchg16b_target_feature,portable_atomic_no_const_mut_refs,portable_atomic_no_const_ra
+w_ptr_deref,portable_atomic_no_const_transmute,portable_atomic_no_core_unwind_safe,portable_atomic_no_diagnostic_namesp
+ace,portable_atomic_no_strict_provenance,portable_atomic_no_strict_provenance_atomic_ptr,portable_atomic_no_stronger_fa
+ilure_ordering,portable_atomic_no_track_caller,portable_atomic_no_unsafe_op_in_unsafe_fn,portable_atomic_pre_llvm_15,po
+rtable_atomic_pre_llvm_16,portable_atomic_pre_llvm_18,portable_atomic_pre_llvm_20,portable_atomic_s_mode,portable_atomi
+c_sanitize_thread,portable_atomic_target_feature,portable_atomic_unsafe_assume_privileged,portable_atomic_unsafe_assume
+_single_core,portable_atomic_unstable_asm,portable_atomic_unstable_asm_experimental_arch,portable_atomic_unstable_cfg_t
+arget_has_atomic,portable_atomic_unstable_isa_attribute) --check-cfg "cfg(portable_atomic_target_feature,values(\"cmpxc
+hg16b\",\"distinct-ops\",\"fast-serialization\",\"load-store-on-cond\",\"lse\",\"lse128\",\"lse2\",\"lsfe\",\"mclass\",
+\"miscellaneous-extensions-3\",\"quadword-atomics\",\"rcpc3\",\"rmw\",\"v6\",\"v7\",\"zaamo\",\"zabha\",\"zacas\"))"`
+       Fresh serde_core v1.0.228
+       Fresh crossbeam-utils v0.8.21
+   Compiling futures-sink v0.3.32
+   Compiling bitflags v1.3.2
+   Compiling allocator-api2 v0.2.21
+       Dirty thiserror v2.0.18: the config settings changed
+   Compiling thiserror v2.0.18
+       Dirty fs_extra v1.3.0: the config settings changed
+   Compiling fs_extra v1.3.0
+       Dirty dunce v1.0.5: the config settings changed
+   Compiling dunce v1.0.5
+       Dirty zerocopy v0.8.47: the config settings changed
+   Compiling zerocopy v0.8.47
+   Compiling subtle v2.6.1
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name allocator_api2 --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\allocato
+r-api2-0.2.21\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib
+ --emit=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --warn=unexpected_cfgs --check-cfg cfg(no_global_oom_
+handling) --cfg "feature=\"alloc\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"alloc\", \"default\
+", \"fresh-rust\", \"nightly\", \"serde\", \"std\"))" -C metadata=0003271c999df415 -C extra-filename=-ec5578dddc7df14c 
+--out-dir E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C
+ linker=C:\Users\Administrator\.cargo\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\ta
+rget\aarch64-linux-android\release\deps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints
+ allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name build_script_build --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\this
+error-2.0.18\build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --
+emit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg "feature=\"default\"" --cfg "feature=\"std\"" --ch
+eck-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"default\", \"std\"))" -C metadata=7d9ec12c48ca4b29 -C extra
+-filename=-a4e20da6ccb82f54 --out-dir E:\NINGBeat\.phira-ref\phira-main\target\release\build\thiserror-a4e20da6ccb82f54
+ -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow`
+   Compiling slab v0.4.12
+       Dirty typenum v1.19.0: the config settings changed
+   Compiling typenum v1.19.0
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name bitflags --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bitflags-1.3.2
+\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-i
+nfo,metadata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"default\"" --check-cfg cfg(docsrs,test) --check-c
+fg "cfg(feature, values(\"compiler_builtins\", \"core\", \"default\", \"example_generated\", \"rustc-dep-of-std\"))" -C
+ metadata=081ac8c9825f59be -C extra-filename=-e260dfb4a7b4c1cb --out-dir E:\NINGBeat\.phira-ref\phira-main\target\aarch
+64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrator\.cargo\bin\cargo-ndk -C s
+trip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps -L dependency=E:
+\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name fs_extra --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\fs_extra-1.3.0
+\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-i
+nfo,metadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, va
+lues())" -C metadata=abc3ce66ff4247e1 -C extra-filename=-268f76f0a7430a49 --out-dir E:\NINGBeat\.phira-ref\phira-main\t
+arget\release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints all
+ow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name slab --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\slab-0.4.12\src\li
+b.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,met
+adata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"default\"" --cfg "feature=\"std\"" --check-cfg cfg(docsr
+s,test) --check-cfg "cfg(feature, values(\"default\", \"serde\", \"std\"))" -C metadata=5217e441c3e38b51 -C extra-filen
+ame=-d5af7320c48e28db --out-dir E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps --target aa
+rch64-linux-android -C linker=C:\Users\Administrator\.cargo\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.p
+hira-ref\phira-main\target\aarch64-linux-android\release\deps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\re
+lease\deps --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name build_script_build --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\type
+num-1.19.0\build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --em
+it=dep-info,link -C embed-bitcode=no -C debug-assertions=off --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, val
+ues(\"const-generics\", \"force_unix_path_separator\", \"i128\", \"no_std\", \"scale-info\", \"scale_info\", \"strict\"
+))" -C metadata=f88a2aba31b9e220 -C extra-filename=-3cad44b59370e88b --out-dir E:\NINGBeat\.phira-ref\phira-main\target
+\release\build\typenum-3cad44b59370e88b -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release
+\deps --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name futures_sink --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\futures-si
+nk-0.3.32\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --e
+mit=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --warn=unreachable_pub --warn=unexpected_cfgs --warn=sing
+le_use_lifetimes --warn=rust_2018_idioms --warn=missing_debug_implementations --check-cfg cfg(futures_sanitizer) --cfg 
+"feature=\"alloc\"" --cfg "feature=\"default\"" --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(f
+eature, values(\"alloc\", \"default\", \"std\"))" -C metadata=0fc9ab09dd7b4b39 -C extra-filename=-b870ba8c0e6e38fc --ou
+t-dir E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C lin
+ker=C:\Users\Administrator\.cargo\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target
+\aarch64-linux-android\release\deps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints all
+ow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name subtle --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\subtle-2.6.1\src
+\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,
+metadata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"default\"" --cfg "feature=\"i128\"" --cfg "feature=\"
+std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"const-generics\", \"core_hint_black_box\", \"def
+ault\", \"i128\", \"nightly\", \"std\"))" -C metadata=c48c943cfabfac19 -C extra-filename=-f4ba8f57c4efcce6 --out-dir E:
+\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\U
+sers\Administrator\.cargo\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64
+-linux-android\release\deps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name build_script_build --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zero
+copy-0.8.47\build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --e
+mit=dep-info,link -C embed-bitcode=no -C debug-assertions=off --cfg "feature=\"derive\"" --cfg "feature=\"simd\"" --cfg
+ "feature=\"zerocopy-derive\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"__internal_use_only_feat
+ures_that_work_on_stable\", \"alloc\", \"derive\", \"float-nightly\", \"simd\", \"simd-nightly\", \"std\", \"zerocopy-d
+erive\"))" -C metadata=a598b16af697bdc0 -C extra-filename=-242989038cef66ee --out-dir E:\NINGBeat\.phira-ref\phira-main
+\target\release\build\zerocopy-242989038cef66ee -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target
+\release\deps --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name dunce --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\dunce-1.0.5\src\l
+ib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,me
+tadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values()
+)" -C metadata=c6f028e948e4dfe3 -C extra-filename=-69009591bb918ccc --out-dir E:\NINGBeat\.phira-ref\phira-main\target\
+release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --cap-lints allow`
+   Compiling symphonia-core v0.5.5
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name symphonia_core --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\symphoni
+a-core-0.5.5\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib 
+--emit=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"default\"" --check-cfg cfg(docsrs,tes
+t) --check-cfg "cfg(feature, values(\"default\", \"opt-simd\", \"opt-simd-avx\", \"opt-simd-neon\", \"opt-simd-sse\", \
+"rustfft\"))" -C metadata=3255d6b6c1ae3fdd -C extra-filename=-2d3beab8d6298b53 --out-dir E:\NINGBeat\.phira-ref\phira-m
+ain\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrator\.cargo\bi
+n\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps 
+-L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --extern arrayvec=E:\NINGBeat\.phira-ref\phira-main
+\target\aarch64-linux-android\release\deps\libarrayvec-0688e28be4b05bb4.rmeta --extern bitflags=E:\NINGBeat\.phira-ref\
+phira-main\target\aarch64-linux-android\release\deps\libbitflags-e260dfb4a7b4c1cb.rmeta --extern bytemuck=E:\NINGBeat\.
+phira-ref\phira-main\target\aarch64-linux-android\release\deps\libbytemuck-133827836e85dbc0.rmeta --extern lazy_static=
+E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps\liblazy_static-55a2ca447a8a0aca.rmeta --ext
+ern log=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\deps\liblog-9dcbe641bb290d75.rmeta --cap
+-lints allow`
+       Dirty jobserver v0.1.34: the dependency getrandom was rebuilt
+   Compiling jobserver v0.1.34
+   Compiling encoding_rs v0.8.35
+error: error calling dlltool 'dlltool.exe': program not found
+
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name encoding_rs --edition=2018 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\encoding_rs
+-0.8.35\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emi
+t=dep-info,metadata,link -C opt-level=2 -C embed-bitcode=no --cfg "feature=\"alloc\"" --cfg "feature=\"default\"" --che
+ck-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"alloc\", \"any_all_workaround\", \"default\", \"fast-big5-ha
+nzi-encode\", \"fast-gb-hanzi-encode\", \"fast-hangul-encode\", \"fast-hanja-encode\", \"fast-kanji-encode\", \"fast-le
+gacy-encode\", \"less-slow-big5-hanzi-encode\", \"less-slow-gb-hanzi-encode\", \"less-slow-kanji-encode\", \"serde\", \
+"simd-accel\"))" -C metadata=a0b45e12e752c5f1 -C extra-filename=-a97737ecadd31ed8 --out-dir E:\NINGBeat\.phira-ref\phir
+a-main\target\aarch64-linux-android\release\deps --target aarch64-linux-android -C linker=C:\Users\Administrator\.cargo
+\bin\cargo-ndk -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\aarch64-linux-android\release\de
+ps -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --extern cfg_if=E:\NINGBeat\.phira-ref\phira-mai
+n\target\aarch64-linux-android\release\deps\libcfg_if-b0f188db6f8f17ed.rmeta --cap-lints allow`
+     Running `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu\bin\rustc.exe --crate-
+name jobserver --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jobserver-0.1
+.34\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=de
+p-info,metadata,link -C embed-bitcode=no -C debug-assertions=off --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature,
+ values())" -C metadata=435ac46865ff3182 -C extra-filename=-5f0923baa185c48f --out-dir E:\NINGBeat\.phira-ref\phira-mai
+n\target\release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\release\deps --extern get
+random=E:\NINGBeat\.phira-ref\phira-main\target\release\deps\libgetrandom-7945908434738e28.rmeta --cap-lints allow`
+error: could not compile `getrandom` (lib) due to 1 previous error
+
+Caused by:
+  process didn't exit successfully: `C:\Users\Administrator\.rustup\toolchains\nightly-2026-01-01-x86_64-pc-windows-gnu
+\bin\rustc.exe --crate-name getrandom --edition=2021 C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8
+c6b5b557f\getrandom-0.3.4\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --cr
+ate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no --warn=unexpected_cfgs --check-cfg "cfg(getrandom_backen
+d, values(\"custom\", \"efi_rng\", \"rdrand\", \"rndr\", \"linux_getrandom\", \"linux_raw\", \"wasm_js\", \"windows_leg
+acy\", \"unsupported\"))" --check-cfg cfg(getrandom_msan) --check-cfg cfg(getrandom_test_linux_fallback) --check-cfg cf
+g(getrandom_test_linux_without_fallback) --check-cfg cfg(getrandom_test_netbsd_fallback) --check-cfg "cfg(target_os, va
+lues(\"cygwin\"))" -C debug-assertions=off --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(featur
+e, values(\"std\", \"wasm_js\"))" -C metadata=0cc38ecdd126b81f -C extra-filename=-7945908434738e28 --out-dir E:\NINGBea
+t\.phira-ref\phira-main\target\release\deps -C strip=symbols -L dependency=E:\NINGBeat\.phira-ref\phira-main\target\rel
+ease\deps --extern cfg_if=E:\NINGBeat\.phira-ref\phira-main\target\release\deps\libcfg_if-bb12d12a17ce7b8f.rmeta --cap-
+lints allow` (exit code: 1)
+warning: build failed, waiting for other jobs to finish...
+note: If the build failed due to a missing target, you can run this command:
+note: 
+note:     rustup target install aarch64-linux-android

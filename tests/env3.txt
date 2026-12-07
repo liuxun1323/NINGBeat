@@ -1,0 +1,6 @@
+﻿== C:\Users\Administrator\.cargo\config.toml exists=False
+== C:\Users\Administrator\.cargo\config exists=False
+== E:\NINGBeat\.phira-ref\phira-main\.cargo\config.toml exists=False
+== E:\NINGBeat\.phira-ref\.cargo\config.toml exists=False
+== E:\NINGBeat\.cargo\config.toml exists=False
+--- env RUSTFLAGS/CARGO_*

@@ -1,0 +1,110 @@
+app\src\main\AndroidManifest.xml	1458
+app\src\main\java\com\ningbeat\beat\MainActivity.java	3771
+app\src\main\java\com\ningbeat\beat\NbBridge.java	8615
+app\src\main\java\com\ningbeat\phira\PhiraActivity.java	16708
+app\src\main\java\quad_native\QuadNative.java	2855
+app\src\main\jniLibs\arm64-v8a\libc++_shared.so	1794776
+app\src\main\jniLibs\arm64-v8a\libphira.so	28432760
+app\src\main\res\values\strings.xml	111
+app\src\main\res\xml\network_security_config.xml	253
+== build.ps1
+$ErrorActionPreference = "Stop"
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+$log = "E:\NINGBeat\tests\android-app-build.log"
+New-Item -ItemType Directory -Force -Path (Split-Path $log) | Out-Null
+
+$env:JAVA_HOME = "E:\java"
+$env:ANDROID_HOME = "E:\NINGBeat\.android-sdk"
+$env:ANDROID_SDK_ROOT = "E:\NINGBeat\.android-sdk"
+$gradle = "E:\NINGBeat\.android-sdk\gradle\gradle-8.11\bin\gradle.bat"
+
+& (Join-Path $root "copy-libs.ps1") *>> $log
+& (Join-Path $root "copy-assets.ps1") *>> $log
+
+# Run Gradle through cmd so stderr is redirected to the log instead of being
+# surfaced as PowerShell error records.
+$cmd = "`"$gradle`" -p `"$root`" assembleDebug --no-daemon --console=plain >> `"$log`" 2>&1"
+cmd /c $cmd
+if ($LASTEXITCODE -ne 0) { throw "gradle assembleDebug failed, see $log" }
+
+$apk = Join-Path $root "app\build\outputs\apk\debug\app-debug.apk"
+$final = Join-Path $root "app\build\outputs\apk\debug\NINGBeat-android-debug.apk"
+Copy-Item -Force $apk $final
+Write-Output "APK: $final"
+
+$adb = "E:\NINGBeat\.android-sdk\platform-tools\adb.exe"
+$deviceLine = & $adb devices | Select-String -Pattern "`tdevice$"
+if ($deviceLine) {
+    Write-Output "device detected, installing..."
+    & $adb install -r $final
+} else {
+    Write-Output "no online device, skipping install"
+}
+
+== copy-assets.ps1
+$ErrorActionPreference = "Stop"
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+$base = "E:\NINGBeat\.phira-ref\phira-main\assets"
+$overlay = "E:\NINGBeat\.phira-ref\phira-main\target\release\assets"
+$dst = Join-Path $root "app\src\main\assets"
+
+New-Item -ItemType Directory -Force -Path $dst | Out-Null
+
+# Remove previously copied Phira assets, but keep setup.html.
+Get-ChildItem $dst -Force | Where-Object { $_.Name -ne "setup.html" } | Remove-Item -Recurse -Force
+
+Copy-Item -Path (Join-Path $base "*") -Destination $dst -Recurse -Force
+Copy-Item -Path (Join-Path $overlay "*") -Destination $dst -Recurse -Force
+
+# Drop VCS metadata and docs that should not ship in the APK.
+Get-ChildItem $dst -Recurse -Force -Directory -Filter ".git" | Remove-Item -Recurse -Force
+Get-ChildItem $dst -Recurse -Force -File -Include "*.md", ".gitignore" | Remove-Item -Force
+
+Write-Output "assets copied to $dst"
+
+== app/build.gradle
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ningbeat.beat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.ningbeat.beat"
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+}
+
+dependencies {
+    // inputbox-android AAR：libphira.so 在 initializeEnvironment 里按 JNI 类名
+    // moe/mivik/inputbox/InputBox 查找并缓存全局引用；缺少该类会在原生侧 unwrap 中止。
+    implementation 'moe.mivik:inputbox:0.1.4@aar'
+    // AAR 的 Initializer 由 androidx.startup 提供，补齐运行时类避免 provider 类缺失。
+    implementation 'androidx.startup:startup-runtime:1.1.1'
+    // AAR/startup 为 Kotlin 编译产物，显式带入 stdlib，避免 CollectionsKt 等类缺失。
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.25'
+}
+

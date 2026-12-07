@@ -1,0 +1,8 @@
+Stopping: com.ningbeat.beat
+Starting: Intent { cmp=com.ningbeat.beat/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ningbeat.beat/.MainActivity
+TotalTime: 404
+WaitTime: 409
+Complete

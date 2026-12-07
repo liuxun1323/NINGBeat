@@ -1,0 +1,9 @@
+﻿
+12-02 18:10:42.604 27863 27863 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [tru
+ncated])
+12-02 18:10:44.884  1868  2060 I ActivityTaskManager: Displayed com.android.packageinstaller/.PackageInterceptActivity 
+for user 0: +200ms
+12-02 18:10:44.940 21637 21679 W BLASTBufferQueue: Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 18:10:44.940 21637 24262 I m.ningbeat.beat: vart_impl, update 109051904, state=109051904
+
+

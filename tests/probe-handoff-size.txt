@@ -1,0 +1,38 @@
+===== .phira-ref 体积 =====
+全部: 11,160 文件 3.7 GB
+target 内: 10,270 文件 3.5 GB
+去掉 target 后约: 0.2 GB
+
+===== android-app 源码体积（排除 .gradle/build）=====
+131 文件 64.7 MB
+
+===== tests 里的大文件 Top15 =====
+321,484,360 B  ort122\node_modules\onnxruntime-node\bin\napi-v6\win32\x64\onnxruntime_providers_cuda.dll
+321,484,360 B  ort122\node_modules\onnxruntime-node\bin\napi-v6\win32\arm64\onnxruntime_providers_cuda.dll
+62,915,452 B  device-base.apk\base.apk
+60,482,878 B  ref-flos.apk
+37,994,448 B  ort122\node_modules\onnxruntime-node\bin\napi-v6\darwin\x64\libonnxruntime.1.22.0.dylib
+34,664,492 B  stems-ditto-25\vocals.wav
+34,664,492 B  stems-ditto\vocals.wav
+34,664,492 B  stems-ditto-25\drums.wav
+34,664,492 B  stems-ditto\drums.wav
+34,574,400 B  cuda-out.bin
+34,066,312 B  ort122\node_modules\onnxruntime-node\bin\napi-v6\darwin\arm64\libonnxruntime.1.22.0.dylib
+31,569,809 B  ref-dexdump.txt
+31,569,805 B  aline-dexdump.txt
+30,948,272 B  ort122\node_modules\onnxruntime-node\bin\napi-v6\linux\x64\libonnxruntime.so.1
+28,432,760 B  so-cmp\ours.so
+
+===== 敏感文件（必须排除）=====
+.qq-cookie                        942 B  2026/12/2 16:18:18
+.qishui-qr-login.json             328 B  2026/12/2 16:14:40
+qishui-auth-v6                      1 B  2026/12/1 22:35:16
+qq-vip-api.js                  27,539 B  2026/11/8 23:02:58
+qishui-api.js                 135,652 B  2026/11/8 23:02:58
+srv.log                         2,270 B  2026/12/1 22:36:31
+-- PULSE/Cookies 类:
+   C:\Users\Administrator\AppData\Roaming\PULSE\Network\Cookies
+   C:\Users\Administrator\AppData\Roaming\PULSE\Network\Cookies-journal
+   C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\mineradio-qishui-auth-v6\Network\Cookies
+   C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\mineradio-qishui-auth-v6\Network\Cookies-journal
+   C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\qqlogin\Network\Cookies

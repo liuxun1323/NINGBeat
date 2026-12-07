@@ -1,0 +1,12 @@
+const fs = require('fs');
+const path = require('path');
+const p = path.join(__dirname, '..', 'public', 'game');
+let a = fs.readFileSync(path.join(p, 'app.css'), 'utf8');
+const n = fs.readFileSync(path.join(p, '_new.css'), 'utf8');
+const before = (a.match(/rgba\(0,245,212,/g) || []).length;
+a = a.split('rgba(0,245,212,').join('rgba(var(--accent-rgb),');
+const after = (a.match(/rgba\(var\(--accent-rgb\),/g) || []).length;
+a = a.replace(/\r\n/g, '\n') + '\n\n' + n.replace(/\r\n/g, '\n');
+fs.writeFileSync(path.join(p, 'app.css'), a, 'utf8');
+fs.unlinkSync(path.join(p, '_new.css'));
+console.log('accent replaced', before, '->', after, 'total size', a.length);

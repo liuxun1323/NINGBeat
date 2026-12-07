@@ -1,0 +1,48 @@
+﻿line keys [
+  'Group',       'Name',
+  'Texture',     'alphaControl',
+  'anchor',      'bpmfactor',
+  'eventLayers', 'extended',
+  'father',      'isCover',
+  'isGif',       'notes',
+  'numOfNotes',  'posControl',
+  'sizeControl', 'skewControl',
+  'yControl',    'zOrder'
+]
+layer keys [
+  'alphaEvents',
+  'moveXEvents',
+  'moveYEvents',
+  'rotateEvents',
+  'speedEvents'
+]
+layer0 notes? false undefined
+array with notes: alphaEvents 36 [
+  'bezier',     'bezierPoints',
+  'easingLeft', 'easingRight',
+  'easingType', 'end',
+  'endTime',    'linkgroup',
+  'start',      'startTime'
+]
+array with notes: moveXEvents 686 [
+  'bezier',     'bezierPoints',
+  'easingLeft', 'easingRight',
+  'easingType', 'end',
+  'endTime',    'linkgroup',
+  'start',      'startTime'
+]
+array with notes: moveYEvents 766 [
+  'bezier',     'bezierPoints',
+  'easingLeft', 'easingRight',
+  'easingType', 'end',
+  'endTime',    'linkgroup',
+  'start',      'startTime'
+]
+array with notes: rotateEvents 115 [
+  'bezier',     'bezierPoints',
+  'easingLeft', 'easingRight',
+  'easingType', 'end',
+  'endTime',    'linkgroup',
+  'start',      'startTime'
+]
+array with notes: speedEvents 19 [ 'end', 'endTime', 'linkgroup', 'start', 'startTime' ]

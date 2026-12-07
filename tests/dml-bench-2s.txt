@@ -1,0 +1,20 @@
+﻿node.exe : C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\node_modules\onnxruntime-node\dist\backend.
+js:124
+所在位置 行:1 字符: 409
++ ... -1\MRBeat"; & node tests\dml-bench.js "models\htdemucs_folded.onnx" 8 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Admini...\backend.js:124:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    resolve(__classPrivateFieldGet(this, _OnnxruntimeSessionHandler_inferenceSession, "f").run(feeds, f
+etches, options));
+                                                                                                           ^
+
+Error: Got invalid dimensions for input: mix for the following indices
+ index: 2 Got: 88200 Expected: 343980
+ Please fix either the inputs/outputs or the model.
+    at Immediate.<anonymous> (C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\node_modules\onnxruntime
+-node\dist\backend.js:124:108)
+    at process.processImmediate (node:internal/timers:484:21)
+
+Node.js v22.23.2

@@ -1,0 +1,58 @@
+total entries = 213
+dex files = classes.dex (5082688), classes2.dex (15396), classes4.dex (4204), classes5.dex (19520), classes3.dex (88248)
+libphira.so: 28432760 B, SHA256=BBC50E1FD29F94DCCD0D0DC8B58F83EDC7D5E97CCD29ECAA5D4940A69E0C7905
+lib/ entries: lib/arm64-v8a/libc++_shared.so, lib/arm64-v8a/libphira.so
+libc++_shared.so: 1794776 B, SHA256=46B51D661454B9CFAF42C1DC90893B5AD601B7A7FFC2E09D44BB3CC9D20E7AE2
+
+-- assets/www listing --
+  assets/www/assets/stage-bg.jpg 257195
+  assets/www/home.css 15791
+  assets/www/home.js 37627
+  assets/www/index.html 6749
+  assets/www/js/analysis-core.js 58628
+  assets/www/js/analysis-worker.js 852
+  assets/www/js/particles.js 9226
+  assets/www/js/pez-build.js 11164
+  assets/www/js/qq-api.js 34267
+
+-- assets top-level (non-www) --
+  assets/abstract.jpg 51510
+  assets/back.png 891
+  assets/background.jpg 99223
+  assets/bold.ttf 469316
+  assets/button.ogg 5321
+  assets/button_large.ogg 15880
+  assets/cali.ogg 34007
+  assets/cali_hit.ogg 7718
+  assets/click.ogg 10380
+  assets/close.png 1925
+  assets/cloud_check.png 7389
+  assets/cloud_none.png 8875
+  assets/delete.png 1332
+  assets/download.png 2928
+  assets/drag.ogg 28085
+  assets/edit.png 1893
+  assets/ending.ogg 1080956
+  assets/error.png 3979
+  assets/export.png 1730
+  assets/filter.png 1823
+  assets/flick.ogg 14763
+  assets/font.ttf 12851472
+  assets/heart.png 5200
+  assets/heart_outline.png 7931
+  assets/hykb.png 9922
+  assets/icon.png 32910
+  assets/info.png 4470
+  assets/language.png 5066
+  assets/leaderboard.png 1660
+  assets/medal.png 3880
+  assets/menu.png 1400
+  assets/message.png 2697
+  assets/mod.png 3302
+  assets/mod/autoplay.png 1677
+  assets/mod/fade_in.png 783
+  assets/mod/fade_out.png 783
+  assets/mod/flip_x.png 2042
+  assets/mod/nightcore.png 1902
+  assets/mod/no-shader.png 7254
+  assets/mod/rainbow.png 3456

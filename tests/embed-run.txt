@@ -1,0 +1,6 @@
+﻿{"pct": 0.222, "eta": 7.9, "mode": "cuda"}
+{"pct": 0.444, "eta": 3.3, "mode": "cuda"}
+{"pct": 0.667, "eta": 1.5, "mode": "cuda"}
+{"pct": 0.889, "eta": 0.4, "mode": "cuda"}
+{"pct": 1.0, "eta": 0.0, "mode": "cuda"}
+{"done": true, "elapsed": 3679, "mode": "cuda", "samples": 882000, "sr": 22050, "rtf": 0.092}

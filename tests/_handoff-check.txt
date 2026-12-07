@@ -1,0 +1,18 @@
+HANDOFF ok 2026/12/3 16:42:49 21760B
+report 2026/12/3 16:42:02 34008B
+--- newest files under android-app/src ---
+2026/12/3 16:35:53  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\DiagActivity.java
+2026/12/3 16:34:32  E:\NINGBeat\android-app\app\src\main\AndroidManifest.xml
+2026/12/3 16:34:24  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java
+2026/12/3 16:33:09  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\DiagLog.java
+2026/12/3 16:19:07  E:\NINGBeat\android-app\app\src\main\assets\www\home.js
+2026/12/3 16:17:30  E:\NINGBeat\android-app\app\src\main\assets\www\home.css
+--- newest under mobile-www ---
+2026/12/3 16:35:20  E:\NINGBeat\mobile-www\js\particles.js
+2026/12/3 16:32:42  E:\NINGBeat\mobile-www\home.js
+2026/12/3 16:32:30  E:\NINGBeat\mobile-www\home.css
+2026/12/3 16:32:09  E:\NINGBeat\mobile-www\index.html
+2026/12/3 15:48:43  E:\NINGBeat\mobile-www\js\pez-build.js
+2026/12/3 15:38:44  E:\NINGBeat\mobile-www\js\qq-api.js
+2026/12/3 15:10:29  E:\NINGBeat\mobile-www\js\analysis-core.js
+2026/12/2 2:09:24  E:\NINGBeat\mobile-www\js\analysis-worker.js

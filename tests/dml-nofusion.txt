@@ -1,0 +1,11 @@
+﻿{"ok":false,"mode":"nofusion","ms":183,"err":"Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\\_work\\1\\s\\onnxruntime\\core\\providers\\dml\\DmlExecutionProvider\\src\\DmlGraphFusionHelper.cpp"}
+node.exe : [1;31m2026-12-02 04:09:08.8062483 [E:onnxruntime:, sequential_executor.cc:677 onnxruntime::ExecuteKernel] N
+on-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\
+onnxruntime\core\providers\dml\DmlExecutionProvider\src\DmlGraphFusionHelper.cpp(1068)\onnxruntime.dll!00007FFA18CE2676
+: (caller: 00007FFA18D65F5F) Exception(2) tid(74e0) 8007000E 
+所在位置 行:1 字符: 82
++ ... -1\MRBeat"; & node tests\dml-fusion-test.js "models\htdemucs_folded.o ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1;31m2026-12-...74e0) 8007000E :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,9 @@
+﻿
+
+== final E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk 61015045 bytes
+== BUILD_OK
+**********************
+PowerShell transcript end
+End time: 20261202154207
+**********************
+final apk resources.arsc size=1141308 comp=1141308; total=141

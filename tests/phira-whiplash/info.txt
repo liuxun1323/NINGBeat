@@ -1,0 +1,13 @@
+#
+Name: Whiplash
+Path: 7509410307467324
+Song: 7509410307467324.mp3
+Picture: 7509410307467324.png
+Chart: 7509410307467324.json
+Level: IN Lv.13
+Composer: aespa
+Charter: 封茗云冰
+LastEditTime: 2025_6_8_18_0_31_
+Length: 187.056
+EditTime: 30341.181
+Group: Default

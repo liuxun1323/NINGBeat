@@ -1,0 +1,71 @@
+﻿
+Name           Length
+----           ------
+src                  
+static-lib           
+build.rs       3764  
+Cargo.toml     430   
+ffmpeg-version 12    
+
+
+
+use std::{
+    env, fs, io,
+    path::{Component, Path, PathBuf},
+    time::Duration,
+};
+
+const BASE_URL: &str = "https://github.com/TeamFlos/prpr-avc-ffmpeg/releases/download";
+const EXPECTED_LIBS: &[&str] = &["libavcodec.a", "libavformat.a", "libavutil.a", "libswresample.a", "libswscale.a"];
+
+fn main() {
+    if let Err(err) = run() {
+        panic!("[prpr-avc] {err}");
+    }
+}
+
+fn run() -> Result<(), Box<dyn std::error::Error>> {
+    let manifest_dir = PathBuf::from(env::var("CARGO_MANIFEST_DIR")?);
+    let version_file = manifest_dir.join("ffmpeg-version");
+    let version = fs::read_to_string(&version_file)?.trim().to_owned();
+    if version.is_empty() {
+        return Err("ffmpeg-version is empty".into());
+    }
+
+    let target = env::var("TARGET")?;
+    let libs_dir = env::var_os("PRPR_AVC_LIBS")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| manifest_dir.join("static-lib"));
+    let target_dir = libs_dir.join(&target);
+
+    println!("cargo:rerun-if-changed={}", version_file.display());
+    println!("cargo:rerun-if-env-changed=PRPR_AVC_LIBS");
+
+    ensure_static_lib(&libs_dir, &target, &version)?;
+
+    println!("cargo:rustc-link-search={}", target_dir.display());
+    if env::var("CARGO_CFG_WINDOWS").is_ok() {
+        println!("cargo:rustc-link-lib=bcrypt");
+    }
+    println!("cargo:rerun-if-changed={}", target_dir.display());
+    Ok(())
+}
+
+fn ensure_static_lib(libs_dir: &Path, target: &str, version: &str) -> Result<(), Box<dyn std::error::Error>> {
+    let target_dir = libs_dir.join(target);
+    if cache_is_valid(&target_dir, version) {
+        return Ok(());
+    }
+
+    fs::create_dir_all(&target_dir)?;
+
+    let url = format!("{BASE_URL}/{version}/{target}.tar.gz");
+    println!("cargo:warning=[prpr-avc] Downloading FFmpeg static libraries for {target} ({version})");
+
+    download_and_extract(&url, &target_dir)?;
+    validate_libs(&target_dir)?;
+    fs::write(target_dir.join(".version"), format!("{version}\n"))?;
+
+    Ok(())
+}
+

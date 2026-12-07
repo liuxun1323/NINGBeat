@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://mineradioplay.cn/go/android",
+    "tag": "go-android",
+    "status": 302,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/go/windows",
+    "tag": "go-windows",
+    "status": 302,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/go/macos",
+    "tag": "go-macos",
+    "status": 302,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api",
+    "tag": "api-root",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api/v1/search?keywords=a",
+    "tag": "api-v1-search",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api/search?keywords=a&limit=3",
+    "tag": "api-search",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api/song/url?id=1",
+    "tag": "api-song-url",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api/lyric?id=1",
+    "tag": "api-lyric",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/search?keywords=a",
+    "tag": "search-plain",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  },
+  {
+    "url": "https://mineradioplay.cn/api/playlist",
+    "tag": "api-playlist",
+    "status": 404,
+    "location": "",
+    "final": null,
+    "contentType": null,
+    "cors": null,
+    "server": "",
+    "snippet": null,
+    "error": null
+  }
+]

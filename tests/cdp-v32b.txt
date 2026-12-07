@@ -1,0 +1,95 @@
+﻿{
+ "durMs": 187032,
+ "sr": 48000,
+ "res": {
+  "easy": {
+   "ms": 106,
+   "bpm": 83.79,
+   "bpmRaw": 83.79,
+   "corrected": false,
+   "notes": 39,
+   "nps": 1.3,
+   "holds": 8,
+   "onsetHit": 87.2,
+   "grid": 87.2,
+   "entropy": 1.99,
+   "handJumpPct": 0,
+   "jackPct": 0,
+   "laneHist": [
+    9,
+    11,
+    10,
+    9,
+    0,
+    0
+   ]
+  },
+  "normal": {
+   "ms": 95,
+   "bpm": 83.79,
+   "bpmRaw": 83.79,
+   "corrected": false,
+   "notes": 53,
+   "nps": 1.77,
+   "holds": 13,
+   "onsetHit": 90.6,
+   "grid": 88.7,
+   "entropy": 2,
+   "handJumpPct": 0,
+   "jackPct": 0,
+   "laneHist": [
+    13,
+    14,
+    12,
+    14,
+    0,
+    0
+   ]
+  },
+  "hard": {
+   "ms": 101,
+   "bpm": 83.79,
+   "bpmRaw": 83.79,
+   "corrected": false,
+   "notes": 86,
+   "nps": 2.87,
+   "holds": 14,
+   "onsetHit": 83.7,
+   "grid": 83.7,
+   "entropy": 1.87,
+   "handJumpPct": 0,
+   "jackPct": 0,
+   "laneHist": [
+    12,
+    30,
+    31,
+    13,
+    0,
+    0
+   ]
+  },
+  "two": {
+   "ms": 78,
+   "bpm": 83.79,
+   "bpmRaw": 83.79,
+   "corrected": false,
+   "notes": 51,
+   "nps": 1.7,
+   "holds": 9,
+   "onsetHit": 90.2,
+   "grid": 88.2,
+   "entropy": 0.99,
+   "handJumpPct": 0,
+   "jackPct": 0,
+   "laneHist": [
+    28,
+    23,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}
+ERRORS []

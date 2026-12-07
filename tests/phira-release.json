@@ -1,0 +1,27 @@
+﻿[
+    {
+        "name":  "Phira-android-arm64-v8a-v0.8.3.apk",
+        "browser_download_url":  "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-arm64-v8a-v0.8.3.apk",
+        "size":  43835616
+    },
+    {
+        "name":  "Phira-android-armeabi-v7a-v0.8.3.apk",
+        "browser_download_url":  "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-armeabi-v7a-v0.8.3.apk",
+        "size":  42186811
+    },
+    {
+        "name":  "Phira-linux-x86_64-v0.8.3.tar.gz",
+        "browser_download_url":  "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-linux-x86_64-v0.8.3.tar.gz",
+        "size":  42378063
+    },
+    {
+        "name":  "Phira-windows-aarch64-v0.8.3.zip",
+        "browser_download_url":  "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-windows-aarch64-v0.8.3.zip",
+        "size":  40118076
+    },
+    {
+        "name":  "Phira-windows-x86_64-v0.8.3.zip",
+        "browser_download_url":  "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-windows-x86_64-v0.8.3.zip",
+        "size":  45195167
+    }
+]

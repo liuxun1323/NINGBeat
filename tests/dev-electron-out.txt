@@ -1,0 +1,31 @@
+
+======================================================
+ 粒子音乐可视化 v2  →  http://localhost:0
+ 登录态: 未登录
+======================================================
+[Search] ITZY limit: 6 offset: 0
+[Search] ILLIT limit: 6 offset: 0
+[Search] ILLIT limit: 6 offset: 0
+[Search] ITZY limit: 6 offset: 0
+[Search] Ditto limit: 30 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00OiPtr-yJudVWu7EjWkuQYsm34OPEAAAGiMtsfNA; Max-Age=315360000; Expires=Fri, 28 Nov 2036 18:25:50 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 
+[Search] ITZY limit: 6 offset: 0
+[Search] ILLIT limit: 6 offset: 0
+[Search] Ditto limit: 30 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00OSzugdJlQKFMjAEjSqeotaF3uhYUAAAGiMtxtsg; Max-Age=315360000; Expires=Fri, 28 Nov 2036 18:27:16 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 

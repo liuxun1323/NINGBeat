@@ -1,0 +1,16 @@
+﻿packaged: System.Object[] release: System.Object[] source: System.Object[] 
+Name         Length
+----         ------
+click.png      4578
+click_mh.png  76939
+drag.png       2854
+drag_mh.png   69281
+flick.png      9255
+flick_mh.png 131727
+hit_fx.png   301460
+hold.png      41545
+hold_mh.png  219587
+info.yml        212
+
+
+

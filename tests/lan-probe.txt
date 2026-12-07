@@ -1,0 +1,10 @@
+﻿23333 not reachable: 无法连接到远程服务器
+--- listeners 2333x
+--- electron/node processes
+pid=2732 "node"   "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\.cache\node\npm-cache\_npx\6c569308b9f19730\node_modules\.bin\\..\@hypic\retouchpro-mcp\bin\retouchpro-mcp.cjs" 
+pid=20272 "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\node.exe" C:\Users\Administrator\AppData\Local\JianyingHubMCP\runtime-builds\747fd6b0
+pid=20700 "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\\node.exe"  "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\ba
+pid=21552 "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\node.exe" "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\.cac
+pid=24212 "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\node.exe" "C:\Users\Administrator\AppData\Local\JianyingHubMCP\runtime-builds\747fd6b
+pid=26464 "node"   "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\.cache\node\npm-cache\_npx\a5e8c76eabd3d282\node_modules\.bin\\..\@capcut\jianying-mcp\bin\jianying-mcp.cjs" 
+pid=30364 "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\\node.exe"  "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\ba

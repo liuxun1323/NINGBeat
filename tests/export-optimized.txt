@@ -1,0 +1,5 @@
+﻿session ready 5242 ms; optimized written to C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\models\htdemucs_folded.onnx
+size 329.1 MB
+opset [('', 17), ('com.microsoft.nchwc', 1), ('ai.onnx.ml', 5), ('ai.onnx.training', 1), ('ai.onnx.preview', 1), ('ai.onnx.preview.training', 1), ('com.microsoft.experimental', 1), ('com.microsoft', 1), ('org.pytorch.aten', 1), ('com.microsoft.dml', 1)]
+nodes 1169 inits 803
+ops: Reshape=292, Mul=180, Add=143, Conv=94, InstanceNormalization=74, Transpose=71, Gelu=56, Split=55, Sigmoid=48, Gemm=48, LayerNormalization=26, FusedMatMul=20, Slice=12, Softmax=10, ConvTranspose=10, Pad=7, Unsqueeze=6, Div=5, ReduceMean=4, Sub=2, Sqrt=2, Squeeze=2, Concat=1, Gather=1

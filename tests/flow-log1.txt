@@ -1,0 +1,193 @@
+﻿
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd signal invoked signal:6
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd requestDump:0 NO_NEW_PRIVS:0
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd pseudothread crash_process: 15549
+12-02 16:49:10.249 16239 16239 F DEBUG   : Softversion: PD2309E_A_16.2.17.4.W10.V000L1
+12-02 16:49:10.249 16239 16239 F DEBUG   : Time: 2026-12-02 16:49:10
+12-02 16:49:10.249 16239 16239 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-02 16:49:10.249 16239 16239 F DEBUG   : Build fingerprint: 'vivo/PD2309/PD2309:16/BP2A.250605.031.A3/compiler2611031
+65558:user/release-keys'
+12-02 16:49:10.249 16239 16239 F DEBUG   : Revision: '0'
+12-02 16:49:10.249 16239 16239 F DEBUG   : ABI: 'arm64'
+12-02 16:49:10.249 16239 16239 F DEBUG   : Timestamp: 2026-12-02 16:49:10.062469587+0800
+12-02 16:49:10.249 16239 16239 F DEBUG   : Process uptime: 108s
+12-02 16:49:10.250 16239 16239 F DEBUG   : Cmdline: com.ningbeat.beat
+12-02 16:49:10.250 16239 16239 F DEBUG   : pid: 15549, tid: 15549, name: m.ningbeat.beat  >>> com.ningbeat.beat <<<
+12-02 16:49:10.250 16239 16239 F DEBUG   : uid: 10444
+12-02 16:49:10.250 16239 16239 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+12-02 16:49:10.250 16239 16239 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x0  0000000000000000  x1  0000000000003cbd  x2  0000000000000006  x3  00
+00007fea299e80
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x4  0000000000000000  x5  0000000000000000  x6  0000000000000000  x7  20
+74612064656b63
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x8  00000000000000f0  x9  c7295ccfb692f9c1  x10 0000000000000001  x11 00
+000077da74f410
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x12 0000000000000002  x13 0000000004b5d5f4  x14 0000000000000000  x15 00
+0000746d872a3b
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x16 00000077da7c0e68  x17 00000077da7a3000  x18 0000007815424000  x19 00
+00000000003cbd
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x20 0000000000003cbd  x21 00000000ffffffff  x22 0000007fea29a020  x23 00
+0000746ff512c0
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x24 b4000075a860f6f0  x25 00000077f863baa8  x26 0000007fea29a658  x27 00
+00007fea29a320
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x28 0000007fea29a1f0  x29 0000007fea299f00
+12-02 16:49:10.250 16239 16239 F DEBUG   :     lr  00000077da738658  sp  0000007fea299e80  pc  00000077da73867c  pst 00
+00000000001000
+12-02 16:49:10.250 16239 16239 F DEBUG   : 65 total frames
+12-02 16:49:10.250 16239 16239 F DEBUG   : backtrace:
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #00 pc 00000000000bd67c  /apex/com.android.runtime/lib64/bionic/libc.s
+o (abort+156) (BuildId: a26adcc10eca8afc6f29e372d6755ec8)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #01 pc 000000000195d960  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #02 pc 00000000019594e8  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #03 pc 0000000001945960  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #04 pc 0000000001959970  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #05 pc 00000000019447d4  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #06 pc 000000000193a9dc  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #07 pc 0000000001945b98  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #08 pc 000000000197b32c  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #09 pc 000000000197b158  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #10 pc 0000000000bbe984  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ning
+beat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000) (Java_quad_1native_QuadNative_initializeEnvironment+108)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #11 pc 0000000000338500  /apex/com.android.art/lib64/libart.so (art_qu
+ick_generic_jni_trampoline+144) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #12 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_qu
+ick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #13 pc 000000000068b644  /apex/com.android.art/lib64/libart.so (bool a
+rt::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned shor
+t, bool, art::JValue*)+2052) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #14 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void a
+rt::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061
+bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #15 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (Execut
+eSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #16 pc 0000000000000cfc  <anonymous:7806ac4000> (com.ningbeat.phira.Ph
+iraActivity.onCreate+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #17 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::i
+nterpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uni
+q.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #18 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQui
+ckToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #19 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_qu
+ick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #20 pc 00000000022200ac  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.Activity.performCreate+1324)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #21 pc 000000000221facc  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.Activity.performCreate+124)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #22 pc 000000000221f5c0  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.Instrumentation.callActivityOnCreate+144)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #23 pc 00000000021de354  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.ActivityThread.performLaunchActivity+3796)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #24 pc 00000000021d164c  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.ActivityThread.handleLaunchActivity+572)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #25 pc 00000000021cf100  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.servertransaction.LaunchActivityItem.execute+560)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #26 pc 00000000021ce3a0  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem+704)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #27 pc 00000000021cd92c  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.servertransaction.TransactionExecutor.executeTransactionItems+332)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #28 pc 00000000021cd568  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.servertransaction.TransactionExecutor.execute+168)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #29 pc 0000000002076d18  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.app.ActivityThread$H.handleMessage+2536)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #30 pc 00000000020761f0  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.os.Handler.dispatchMessage+320)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #31 pc 0000000002073d84  /memfd:jit-cache (deleted) (offset 0x2000000)
+ (android.os.Looper.loopOnce+1540)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #32 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_qu
+ick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #33 pc 000000000068b644  /apex/com.android.art/lib64/libart.so (bool a
+rt::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned shor
+t, bool, art::JValue*)+2052) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #34 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void a
+rt::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061
+bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #35 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (Execut
+eSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #36 pc 00000000002bb29c  /system/framework/framework.jar (offset 0x124
+d000) (android.os.Looper.loop+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #37 pc 0000000000377474  /apex/com.android.art/lib64/libart.so (art::i
+nterpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::J
+Value*)+420) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #38 pc 000000000068b634  /apex/com.android.art/lib64/libart.so (bool a
+rt::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned shor
+t, bool, art::JValue*)+2036) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #39 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void a
+rt::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061
+bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #40 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (Execut
+eSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #41 pc 00000000001d84e8  /system/framework/framework.jar (offset 0x700
+0) (android.app.ActivityThread.main+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #42 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::i
+nterpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uni
+q.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #43 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQui
+ckToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #44 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_qu
+ick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #45 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_qu
+ick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #46 pc 000000000031af40  /apex/com.android.art/lib64/libart.so (_jobje
+ct* art::InvokeMethod<(art::PointerSize)8>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jobject*, _jobjec
+t*, unsigned long)+544) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #47 pc 00000000005d5bd0  /apex/com.android.art/lib64/libart.so (art::M
+ethod_invoke(_JNIEnv*, _jobject*, _jobject*, _jobjectArray*) (.__uniq.165753521025965369065708152063621506277)+32) (Bui
+ldId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #48 pc 0000000000338500  /apex/com.android.art/lib64/libart.so (art_qu
+ick_generic_jni_trampoline+144) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #49 pc 0000000000321194  /apex/com.android.art/lib64/libart.so (art_qu
+ick_invoke_stub+612) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #50 pc 000000000068b468  /apex/com.android.art/lib64/libart.so (bool a
+rt::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned shor
+t, bool, art::JValue*)+1576) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #51 pc 0000000000692224  /apex/com.android.art/lib64/libart.so (void a
+rt::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+772) (BuildId: f890ce0fcf5bb7546061b
+f8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #52 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (Execut
+eSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #53 pc 00000000003b96d0  /system/framework/framework.jar (offset 0x23d
+7000) (com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #54 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::i
+nterpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uni
+q.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #55 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQui
+ckToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #56 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_qu
+ick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #57 pc 0000000000c583a0  /system/framework/arm64/boot-framework.oat (c
+om.android.internal.os.ZygoteInit.main+2960) (BuildId: 4ddba63ac43085a16e147882124b8bcc27bcc21e)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #58 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_qu
+ick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #59 pc 000000000031ff1c  /apex/com.android.art/lib64/libart.so (art::J
+Value art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::_
+_va_list)+796) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #60 pc 0000000000659dbc  /apex/com.android.art/lib64/libart.so (art::J
+NI<true>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+140) (BuildId: f890ce0fcf5bb7546061bf8
+c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #61 pc 000000000016e4a8  /system/lib64/libandroid_runtime.so (_JNIEnv:
+:CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: d06fc2a0bf01bf626863b2b3f1738c57)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #62 pc 0000000000199d8c  /system/lib64/libandroid_runtime.so (android:
+:AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1084) (BuildId: d06fc2a0bf01bf62686
+3b2b3f1738c57)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #63 pc 0000000000004bf0  /system/bin/app_process64 (main+1984) (BuildI
+d: 4a5435d048a95a0e7bb71e18ad73fbaf)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #64 pc 00000000000b6808  /apex/com.android.runtime/lib64/bionic/libc.s
+o (__libc_init+120) (BuildId: a26adcc10eca8afc6f29e372d6755ec8)
+12-02 16:49:10.656 16324 16324 E nt.mm:appbrand1: Not starting debugger since process cannot load the jdwp agent.
+12-02 16:49:11.048 16324 16915 D HARDCODER: [com_tencent_mm_hardcoder_HardCoderJNI.cpp,Java_com_tencent_mm_hardcoder_Ha
+rdCoderJNI_setDebug:415]"setDebug: 1"
+12-02 16:49:25.248 17245 17245 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+
+

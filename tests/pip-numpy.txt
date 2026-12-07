@@ -1,0 +1,5 @@
+﻿Looking in indexes: https://mirrors.aliyun.com/pypi/simple
+Collecting numpy
+  Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+Installing collected packages: numpy
+Successfully installed numpy-2.5.5

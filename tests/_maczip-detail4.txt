@@ -1,0 +1,20 @@
+-rwxr-xr-x  0 501    20  188126560 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework
+--- app.asar? ---
+NINGBeat.app/Contents/Resources/default_app.asar
+--- python bin symlinks check: entry types ---
+lrwxr-xr-x  0 0      0           0 12�� 04 17:19 NINGBeat.app/Contents/Resources/python-runtime/bin/python3 -> python3.13
+lrwxr-xr-x  0 0      0           0 12�� 04 17:19 NINGBeat.app/Contents/Resources/python-runtime/bin/python -> python3.13
+lrwxr-xr-x  0 0      0           0 12�� 04 17:19 NINGBeat.app/Contents/Resources/python-runtime/bin/python3-config -> python3.13-config
+-rwxr-xr-x  0 501    20       2127 12�� 04 17:19 NINGBeat.app/Contents/Resources/python-runtime/bin/python3.13-config
+-rwxr-xr-x  0 501    20   18055440 12�� 04 17:19 NINGBeat.app/Contents/Resources/python-runtime/bin/python3.13
+--- Frameworks framework binary sizes ---
+drwxr-xr-x  0 501    20          0 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/
+-rwxr-xr-x  0 501    20  188126560 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework
+drwxr-xr-x  0 501    20          0 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/
+-rwxr-xr-x  0 501    20    1222704 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Helpers/chrome_crashpad_handler
+drwxr-xr-x  0 501    20          0 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/ReactiveObjC.framework/Versions/A/
+-rwxr-xr-x  0 501    20     368640 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/ReactiveObjC.framework/Versions/A/ReactiveObjC
+drwxr-xr-x  0 501    20          0 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Squirrel.framework/Versions/A/
+-rwxr-xr-x  0 501    20     162288 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Squirrel.framework/Versions/A/Squirrel
+drwxr-xr-x  0 501    20          0 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Mantle.framework/Versions/A/
+-rwxr-xr-x  0 501    20     143856 12�� 04 17:19 NINGBeat.app/Contents/Frameworks/Mantle.framework/Versions/A/Mantle

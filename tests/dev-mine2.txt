@@ -1,0 +1,11 @@
+﻿[4.0s] debug hook: true
+[4.0s] open mine: view is-active
+[4.0s] stub: 1
+[8.0s] status: 热歌榜 · 200 首
+[8.0s] cards: 2 | names: 热歌榜 | 云音乐飙升榜
+[8.0s] tracks: 200 | head: 热歌榜 / 200 首 · 点一首直接进谱
+[8.0s] first track: undefined
+SHOT mine-login-01
+[11.9s] 2nd: 云音乐飙升榜 | tracks: 99 | status: 云音乐飙升榜 · 99 首
+SHOT mine-login-02
+[12.3s] ERRORS: 0

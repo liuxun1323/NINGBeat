@@ -1,0 +1,397 @@
+{
+   "bpm" : [
+      {
+         "bpm" : 131.05000000000001,
+         "time" : [ 0, 0, 1 ]
+      }
+   ], 
+"videos":[
+     {
+     "path": "1.mp4",
+     "time": [117, 0, 1],
+     "scale": "cropCenter",
+     "alpha":1,
+     "dim": 0.1,
+     "startTime": [117, 0, 1],
+     "endTime": [118, 1, 2],
+     "easingType": 1,
+     "easingLeft": 0.0,
+     "easingRight": 1.0},
+     {
+     "path": "1.mp4",
+     "time": [295, 1, 2],
+     "scale": "cropCenter",
+     "alpha":1,
+     "dim": 0.1,
+     "startTime": [295, 1, 2],
+     "endTime": [297, 0, 1],
+     "easingType": 1,
+     "easingLeft": 0.0,
+     "easingRight": 1.0},
+     {
+     "path": "1.mp4",
+     "time": [399, 0, 1],
+     "scale": "cropCenter",
+     "alpha":1,
+     "dim": 0.1,
+     "startTime": [399, 0, 1],
+     "endTime": [400, 1, 2],
+     "easingType": 1,
+     "easingLeft": 0.0,
+     "easingRight": 1.0}
+     ],
+  "effects" : [
+      {
+         "end" : [ 163, 1, 2 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 163, 3, 8 ]
+      },
+      {
+         "end" : [ 381, 3, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 381, 1, 4 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 381, 3, 4 ],
+                  "start" : 0.10000000149011612,
+                  "startTime" : [ 381, 1, 4 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 130, 0, 1 ],
+         "global" : false,
+         "line" : 24,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 129, 3, 4 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 130, 0, 1 ],
+                  "start" : 0.10000000149011612,
+                  "startTime" : [ 129, 3, 4 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 130, 1, 4 ],
+         "global" : false,
+         "line" : 24,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 130, 0, 1 ]
+      },
+      {
+         "end" : [ 194, 0, 1 ],
+         "global" : false,
+         "line" : 12,
+         "order" : 0,
+         "shader" : "grayscale",
+         "start" : [ 193, 0, 1 ]
+      },
+      {
+         "end" : [ 163, 1, 8 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "pixel",
+         "start" : [ 163, 0, 1 ]
+      },
+      {
+         "end" : [ 163, 1, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "pixel",
+         "start" : [ 163, 1, 8 ]
+      },
+      {
+         "end" : [ 163, 3, 8 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "pixel",
+         "start" : [ 163, 1, 4 ]
+      },
+      {
+         "end" : [ 1, 1, 2 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 1, 1, 4 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 1, 1, 2 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 1, 1, 4 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 2, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 1, 3, 4 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 2, 0, 1 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 1, 3, 4 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 5, 1, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 5, 0, 1 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 5, 1, 4 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 5, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 5, 3, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 5, 1, 2 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 5, 3, 4 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 5, 1, 2 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 9, 1, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 9, 0, 1 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 9, 1, 4 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 9, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 9, 3, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 9, 1, 2 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 9, 3, 4 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 9, 1, 2 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 131, 1, 4 ],
+         "global" : false,
+         "line" : 24,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 131, 0, 1 ],
+         "vars" : {
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0099999997764825821,
+                  "endTime" : [ 131, 1, 4 ],
+                  "start" : 0.05000000074505806,
+                  "startTime" : [ 131, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 470, 0, 1 ],
+         "global" : false,
+         "line" : 5,
+         "order" : 0,
+         "shader" : "vignette",
+         "start" : [ 464, 0, 1 ],
+         "vars" : {
+            "radius" : [
+               {
+                  "easingType" : 1,
+                  "end" : 10.0,
+                  "endTime" : [ 466, 0, 1 ],
+                  "start" : 10.0,
+                  "startTime" : [ 464, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 400, 1, 4 ],
+         "global" : false,
+         "line" : 25,
+         "order" : 0,
+         "shader" : "/scanline_pr.glsl",
+         "start" : [ 399, 1, 4 ]
+      },
+      {
+         "end" : [ 194, 0, 1 ],
+         "global" : false,
+         "line" : 11,
+         "order" : 0,
+         "shader" : "/flare_pr.glsl",
+         "start" : [ 193, 0, 1 ],
+         "vars" : {
+            "lightpos" : [
+               {
+                  "easingType" : 1,
+                  "end" : [ 0.5, 0.5 ],
+                  "endTime" : [ 194, 0, 1 ],
+                  "start" : [ 0.5, 0.5 ],
+                  "startTime" : [ 193, 0, 1 ]
+               }
+            ],
+            "power" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0,
+                  "endTime" : [ 194, 0, 1 ],
+                  "start" : 0.004999999888241291,
+                  "startTime" : [ 193, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 16, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/kaleidoscope_pr.glsl",
+         "start" : [ 14, 1, 4 ],
+         "vars" : {
+            "angle" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.0,
+                  "endTime" : [ 16, 0, 1 ],
+                  "start" : 0.0,
+                  "startTime" : [ 14, 1, 4 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 132, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/kaleidoscope_pr.glsl",
+         "start" : [ 131, 0, 1 ]
+      },
+      {
+         "end" : [ 296, 1, 2 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/kaleidoscope_pr.glsl",
+         "start" : [ 295, 1, 2 ]
+      },
+      {
+         "end" : [ 380, 3, 4 ],
+         "global" : false,
+         "line" : 24,
+         "order" : 0,
+         "shader" : "/sobel_pr.glsl",
+         "start" : [ 378, 0, 1 ]
+      },
+      {
+         "end" : [ 294, 3, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/burn_pr.glsl",
+         "start" : [ 294, 1, 2 ]
+      },
+      {
+         "end" : [ 316, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/neon_pr.glsl",
+         "start" : [ 312, 0, 1 ],
+         "vars" : {
+            "color" : [
+               {
+                  "easingType" : 1,
+                  "end" : [ 255, 255, 255, 255 ],
+                  "endTime" : [ 315, 1, 2 ],
+                  "start" : [ 255, 255, 255, 255 ],
+                  "startTime" : [ 312, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 381, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "/rays_pr.glsl",
+         "start" : [ 378, 1, 4 ]
+      }
+   ]
+}

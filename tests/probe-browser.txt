@@ -1,0 +1,13 @@
+C:\Program Files\Google\Chrome\Application\chrome.exe => False
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe => False
+C:\Program Files\Microsoft\Edge\Application\msedge.exe => False
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe => True
+== node_modules interesting
+puppeteer => False
+puppeteer-core => False
+playwright => False
+playwright-core => False
+jsdom => False
+electron => True
+== electron dist
+electron.exe => True

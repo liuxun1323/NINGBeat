@@ -1,0 +1,19 @@
+﻿
+Path          Length
+----          ------
+click.ogg      11126
+click.png      32678
+click_mh.png  154485
+drag.ogg       16000
+drag.png       28563
+drag_mh.png   189614
+flick.ogg      17039
+flick.png      72809
+flick_mh.png  307113
+hit_fx.png   1459673
+hold.png      368797
+hold_mh.png   583877
+info.yml         319
+
+
+

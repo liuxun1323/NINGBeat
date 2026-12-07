@@ -1,0 +1,25 @@
+===== 虚拟化 / Hyper-V =====
+HyperVisorPresent                                          False
+HyperVRequirementDataExecutionPreventionAvailable          True
+HyperVRequirementSecondLevelAddressTranslation             True
+HyperVRequirementVirtualizationFirmwareEnabled             True
+HyperVRequirementVMMonitorModeExtensions                   True
+CsNumberOfLogicalProcessors                                16
+CsTotalPhysicalMemory                                      34128031744
+WindowsProductName                                         Windows 10 Pro
+
+===== 可选功能 =====
+optional feature err: Cannot convert 'System.Object[]' to the type 'System.String' required by parameter 'FeatureName'. Specified method is not supported.
+
+===== CPU 虚拟化标志 =====
+HypervisorPresent = False
+
+===== 磁盘剩余 =====
+C: free 51.2 GB
+D: free 63.5 GB
+E: free 96.0 GB
+
+===== 网络可达性 =====
+https://github.com                             FAIL The request was canceled due to the configured HttpClient.Timeout of 8 seconds elapsing.
+https://dl.google.com                          FAIL Response status code does not indicate success: 404 (Not Found).
+https://mirrors.tuna.tsinghua.edu.cn           200

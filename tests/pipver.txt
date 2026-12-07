@@ -1,0 +1,2 @@
+﻿pip 26.3 from C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\python\Lib\site-packages\pip (python 3.13)
+

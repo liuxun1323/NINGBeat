@@ -1,0 +1,769 @@
+﻿--------- beginning of main
+12-02 16:48:55.487 15549 15698 I AAudio  : AAudioStreamBuilder_openStream() called ----------------------------------------
+12-02 16:48:55.487 15549 15698 I AudioStreamBuilder: rate   =  48000, channels  = 2, channelMask = 0x3, format   = 5, sharing = SH, dir = OUTPUT
+12-02 16:48:55.487 15549 15698 I AudioStreamBuilder: device = AUDIO_PORT_HANDLE_NONE, sessionId = -1, perfMode = 12, callback: ON with frames = 256, error callback: ON
+12-02 16:48:55.487 15549 15698 I AudioStreamBuilder: usage  =      1, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+12-02 16:48:55.487 15549 15698 I AudioStreamBuilder: privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+12-02 16:48:55.489 15549 15698 I AudioTrack: set(): streamType -1, sampleRate 48000, format 0x5, channelMask 0x3, frameCount 0, flags 0x104, notificationFrames -8, sessionId 0, transferType 1, uid -1, pid -1
+12-02 16:48:55.489 15549 15698 I AudioTrack: set final clientPidAdj 15549 from callingPid 15549, myPid 15549, pid -1
+12-02 16:48:55.494 15549 15698 I AudioTrack: createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 2048
+12-02 16:48:55.495 15549 15698 I AAudio  : AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#1 ----------------
+12-02 16:48:55.497 15549 15698 I AudioTrack: start(1973): 0xb40000760861c190 , prior state:STATE_STOPPED,sessionId:12449, calling package is:com.ningbeat.beat
+12-02 16:49:00.045 21849 21849 I Finsky  : [2] SCH: job service start with id 9686.
+12-02 16:49:00.048 21849 16139 I Finsky  : [266] SCH: Satisfied jobs for 9686 are: 12-1
+12-02 16:49:00.050 21849 16144 I Finsky  : [268] SCH: Job 12-1 starting
+12-02 16:49:00.050 21849 21849 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+12-02 16:49:00.050 21849 21849 I Finsky  : [2] [ContentSync] job started
+12-02 16:49:00.147 21849 21860 I android.vending: Background young concurrent copying GC freed 4606KB AllocSpace bytes, 0(0B) LOS objects, 21% free, 10MB(1972KB_16KB)/13MB, 2, itvl 25.849s, cpu 27.366ms, paused 84us,68us total 31.059ms
+12-02 16:49:00.208 21849 21860 I android.vending: Background young concurrent copying GC freed 2797KB AllocSpace bytes, 0(0B) LOS objects, 24% free, 10140KB(1972KB_16KB)/13MB, 2, itvl 57.987ms, cpu 25.981ms, paused 75us,36us total 34.628ms
+12-02 16:49:01.487 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:01.487 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:01.488 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:01.488 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@e7ecd53 ipAddress = /224.0.0.251
+12-02 16:49:01.488 26002 30891 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:01.490 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:01.491 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2437): 1 [CONTEXT service_id=168 ]
+12-02 16:49:01.491 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@fbee690 ipAddress = /ff02::fb
+12-02 16:49:01.492 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2438): 1 [CONTEXT service_id=168 ]
+12-02 16:49:01.512 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2439): 1 [CONTEXT service_id=168 ]
+12-02 16:49:01.849 21849 21849 I Finsky  : [2] App states replicator found 156 unowned apps
+12-02 16:49:02.786  9900 10457 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] BrowserIOThread heartbeat, pid/tid: 9900/10457, interval/index: 30s/749, ucCoreSoImplVersion: 5.12.14.0_260805183910
+12-02 16:49:02.790  9900 10480 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] NetworkServiceThread heartbeat, pid/tid: 9900/10480, interval/index: 30s/748
+12-02 16:49:07.963 26002 16151 I WifiScanner: onFullResults
+12-02 16:49:09.464 15549 16218 W System  : ClassLoader referenced unknown path: /system/framework/tcmclient.jar
+12-02 16:49:09.464 15549 16218 W System  : ClassLoader referenced unknown path: /system/framework/tcmiface.jar
+12-02 16:49:09.765 15549 15555 I m.ningbeat.beat: vart_dgc, 8192KB,32MB,0.5
+12-02 16:49:09.765 15549 15555 I m.ningbeat.beat: Background young concurrent copying GC freed 3296KB AllocSpace bytes, 18(18MB) LOS objects, 91% free, 9108KB(7420KB_40KB)/104MB, 2Fd, itvl 82.198s, cpu 19.806ms, paused 61us,31us total 25.627ms
+12-02 16:49:09.777 15549 15983 I m.ningbeat.beat: Open vivo delay for GC JIT .
+12-02 16:49:09.777 11484 11547 I m.bbk.launcher2: Open vivo delay for GC JIT .
+12-02 16:49:09.803 15549 15549 I m.ningbeat.beat: AssetManager2(0xb40000757860df38) locale list changing from [] to [zh-CN]
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:09.894 16232 16232 W libc    : Access denied finding property "ro.debuggable"
+12-02 16:49:09.896 16232 16232 E libcrashpad_handler_trampoline.so: BBinder_init Processname  /system/bin/linker64  
+12-02 16:49:09.896 16232 16232 E libcrashpad_handler_trampoline.so: BBinder_init hasGetProcessName  /system/bin/linker64
+12-02 16:49:09.969 16232 16232 E chromium: [1202/164909.969181:ERROR:third_party/crashpad/crashpad/snapshot/elf/elf_dynamic_array_reader.h:64] tag not found
+12-02 16:49:09.974 16232 16232 W chromium: [1202/164909.974053:WARNING:third_party/crashpad/crashpad/snapshot/linux/thread_snapshot_linux.cc:112] Unknown scheduling policy 1073741825
+12-02 16:49:09.986 16232 16232 W chromium: [1202/164909.986197:WARNING:third_party/crashpad/crashpad/snapshot/linux/thread_snapshot_linux.cc:112] Unknown scheduling policy 1073741825
+12-02 16:49:09.986 16232 16232 W chromium: [1202/164909.986835:WARNING:third_party/crashpad/crashpad/snapshot/linux/thread_snapshot_linux.cc:112] Unknown scheduling policy 1073741825
+12-02 16:49:09.994 16232 16232 W RefBase : RefBase: Explicit destruction, weak count = 0 (in 0x793e3fa948). Use sp<> to manage this object. Note - if weak count is 0, this leaks mRefs (weakref_impl).
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd signal invoked signal:6
+12-02 16:49:10.006 15549 15549 E libc    : get api level success, 34
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd requestDump:0 NO_NEW_PRIVS:0
+--------- beginning of crash
+12-02 16:49:10.006 15549 15549 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 15549 (m.ningbeat.beat), pid 15549 (m.ningbeat.beat)
+12-02 16:49:10.006 15549 15549 I libc    : clone child process pid:16233
+12-02 16:49:10.006 15549 15549 I libc    : debuggerd pseudothread crash_process: 15549
+12-02 16:49:10.249 16239 16239 F DEBUG   : Softversion: PD2309E_A_16.2.17.4.W10.V000L1
+12-02 16:49:10.249 16239 16239 F DEBUG   : Time: 2026-12-02 16:49:10
+12-02 16:49:10.249 16239 16239 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-02 16:49:10.249 16239 16239 F DEBUG   : Build fingerprint: 'vivo/PD2309/PD2309:16/BP2A.250605.031.A3/compiler261103165558:user/release-keys'
+12-02 16:49:10.249 16239 16239 F DEBUG   : Revision: '0'
+12-02 16:49:10.249 16239 16239 F DEBUG   : ABI: 'arm64'
+12-02 16:49:10.249 16239 16239 F DEBUG   : Timestamp: 2026-12-02 16:49:10.062469587+0800
+12-02 16:49:10.249 16239 16239 F DEBUG   : Process uptime: 108s
+12-02 16:49:10.250 16239 16239 F DEBUG   : Cmdline: com.ningbeat.beat
+12-02 16:49:10.250 16239 16239 F DEBUG   : pid: 15549, tid: 15549, name: m.ningbeat.beat  >>> com.ningbeat.beat <<<
+12-02 16:49:10.250 16239 16239 F DEBUG   : uid: 10444
+12-02 16:49:10.250 16239 16239 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+12-02 16:49:10.250 16239 16239 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x0  0000000000000000  x1  0000000000003cbd  x2  0000000000000006  x3  0000007fea299e80
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x4  0000000000000000  x5  0000000000000000  x6  0000000000000000  x7  2074612064656b63
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x8  00000000000000f0  x9  c7295ccfb692f9c1  x10 0000000000000001  x11 00000077da74f410
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x12 0000000000000002  x13 0000000004b5d5f4  x14 0000000000000000  x15 000000746d872a3b
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x16 00000077da7c0e68  x17 00000077da7a3000  x18 0000007815424000  x19 0000000000003cbd
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x20 0000000000003cbd  x21 00000000ffffffff  x22 0000007fea29a020  x23 000000746ff512c0
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x24 b4000075a860f6f0  x25 00000077f863baa8  x26 0000007fea29a658  x27 0000007fea29a320
+12-02 16:49:10.250 16239 16239 F DEBUG   :     x28 0000007fea29a1f0  x29 0000007fea299f00
+12-02 16:49:10.250 16239 16239 F DEBUG   :     lr  00000077da738658  sp  0000007fea299e80  pc  00000077da73867c  pst 0000000000001000
+12-02 16:49:10.250 16239 16239 F DEBUG   : 65 total frames
+12-02 16:49:10.250 16239 16239 F DEBUG   : backtrace:
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #00 pc 00000000000bd67c  /apex/com.android.runtime/lib64/bionic/libc.so (abort+156) (BuildId: a26adcc10eca8afc6f29e372d6755ec8)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #01 pc 000000000195d960  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #02 pc 00000000019594e8  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #03 pc 0000000001945960  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #04 pc 0000000001959970  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #05 pc 00000000019447d4  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #06 pc 000000000193a9dc  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #07 pc 0000000001945b98  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #08 pc 000000000197b32c  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #09 pc 000000000197b158  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #10 pc 0000000000bbe984  /data/app/~~qtLirfBVOmHjXHOu6ZVflg==/com.ningbeat.beat-jOa-BmUApb-ckklTXFOC2g==/base.apk (offset 0x1bc000) (Java_quad_1native_QuadNative_initializeEnvironment+108)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #11 pc 0000000000338500  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #12 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #13 pc 000000000068b644  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2052) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #14 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #15 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #16 pc 0000000000000cfc  <anonymous:7806ac4000> (com.ningbeat.phira.PhiraActivity.onCreate+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #17 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #18 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #19 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #20 pc 00000000022200ac  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.Activity.performCreate+1324)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #21 pc 000000000221facc  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.Activity.performCreate+124)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #22 pc 000000000221f5c0  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.Instrumentation.callActivityOnCreate+144)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #23 pc 00000000021de354  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.ActivityThread.performLaunchActivity+3796)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #24 pc 00000000021d164c  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.ActivityThread.handleLaunchActivity+572)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #25 pc 00000000021cf100  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.servertransaction.LaunchActivityItem.execute+560)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #26 pc 00000000021ce3a0  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem+704)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #27 pc 00000000021cd92c  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.servertransaction.TransactionExecutor.executeTransactionItems+332)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #28 pc 00000000021cd568  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.servertransaction.TransactionExecutor.execute+168)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #29 pc 0000000002076d18  /memfd:jit-cache (deleted) (offset 0x2000000) (android.app.ActivityThread$H.handleMessage+2536)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #30 pc 00000000020761f0  /memfd:jit-cache (deleted) (offset 0x2000000) (android.os.Handler.dispatchMessage+320)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #31 pc 0000000002073d84  /memfd:jit-cache (deleted) (offset 0x2000000) (android.os.Looper.loopOnce+1540)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #32 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #33 pc 000000000068b644  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2052) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #34 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #35 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #36 pc 00000000002bb29c  /system/framework/framework.jar (offset 0x124d000) (android.os.Looper.loop+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #37 pc 0000000000377474  /apex/com.android.art/lib64/libart.so (art::interpreter::ArtInterpreterToInterpreterBridge(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame*, art::JValue*)+420) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #38 pc 000000000068b634  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2036) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #39 pc 0000000000692448  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+1320) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #40 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #41 pc 00000000001d84e8  /system/framework/framework.jar (offset 0x7000) (android.app.ActivityThread.main+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #42 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #43 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #44 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #45 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #46 pc 000000000031af40  /apex/com.android.art/lib64/libart.so (_jobject* art::InvokeMethod<(art::PointerSize)8>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jobject*, _jobject*, unsigned long)+544) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #47 pc 00000000005d5bd0  /apex/com.android.art/lib64/libart.so (art::Method_invoke(_JNIEnv*, _jobject*, _jobject*, _jobjectArray*) (.__uniq.165753521025965369065708152063621506277)+32) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #48 pc 0000000000338500  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #49 pc 0000000000321194  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #50 pc 000000000068b468  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+1576) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #51 pc 0000000000692224  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+772) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #52 pc 0000000000377a88  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #53 pc 00000000003b96d0  /system/framework/framework.jar (offset 0x23d7000) (com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run+0)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #54 pc 00000000002dca14  /apex/com.android.art/lib64/libart.so (art::interpreter::Execute(art::Thread*, art::CodeItemDataAccessor const&, art::ShadowFrame&, art::JValue, bool, bool) (.__uniq.112435418011751916792819755956732575238.llvm.3313226443722831674)+340) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #55 pc 00000000002dc248  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+904) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #56 pc 0000000000338638  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #57 pc 0000000000c583a0  /system/framework/arm64/boot-framework.oat (com.android.internal.os.ZygoteInit.main+2960) (BuildId: 4ddba63ac43085a16e147882124b8bcc27bcc21e)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #58 pc 0000000000321460  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #59 pc 000000000031ff1c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+796) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #60 pc 0000000000659dbc  /apex/com.android.art/lib64/libart.so (art::JNI<true>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+140) (BuildId: f890ce0fcf5bb7546061bf8c9b9382a2)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #61 pc 000000000016e4a8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: d06fc2a0bf01bf626863b2b3f1738c57)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #62 pc 0000000000199d8c  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1084) (BuildId: d06fc2a0bf01bf626863b2b3f1738c57)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #63 pc 0000000000004bf0  /system/bin/app_process64 (main+1984) (BuildId: 4a5435d048a95a0e7bb71e18ad73fbaf)
+12-02 16:49:10.250 16239 16239 F DEBUG   :       #64 pc 00000000000b6808  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+120) (BuildId: a26adcc10eca8afc6f29e372d6755ec8)
+12-02 16:49:10.317  2683  2835 I Process : Sending signal. PID: 13727 SIG: 9
+12-02 16:49:10.407  2683  2835 I Process : Sending signal. PID: 13721 SIG: 9
+--------- beginning of system
+12-02 16:49:10.449  2683  6872 V ActivityThread: updateVmProcessStateForGc sceneId =1000 state=-2038431744
+12-02 16:49:10.449  2683  6872 I com.tencent.mm: vart_impl, update 109051904, state=125829120
+12-02 16:49:10.454  2683  2752 I com.tencent.mm: Waiting for a blocking GC ProfileSaver
+12-02 16:49:10.465  2683  2683 D ViewRootImpl: AppSizeAfterRelayout, size: Point(1080, 2400), rotation: ROTATION_0
+12-02 16:49:10.466  2683  2683 D BufferQueueConsumer: [](id:a7b000000b4,api:0,p:-1,c:2683) connect: controlledByApp=false
+12-02 16:49:10.466  2683  2683 D BLASTBufferQueue: [VRI[LauncherUI,type=1]#131](f:0,a:0) constructor()
+12-02 16:49:10.466  2683  2683 D BLASTBufferQueue: [VRI[LauncherUI,type=1]#131](f:0,a:0) update width=1080 height=2400 format=-3 mTransformHint=0
+12-02 16:49:10.500  2683 16411 D BLASTBufferQueue: [VRI[LauncherUI,type=1]#131](f:0,a:1) acquireNextBufferLocked size=1080x2400 mFrameNumber=1 applyTransaction=true mTimestamp=134880953192500(auto) mPendingTransactions.size=0 graphicBufferId=11523397265136 transform=0
+12-02 16:49:10.566  2683  2809 D AudioManager: isWiredHeadsetOn()false
+12-02 16:49:10.569  2683  2809 D AudioManager: getDevices, flags = 3
+12-02 16:49:10.569  2683  2683 V ImeFocusController: onWindowFocus: com.android.internal.policy.DecorView{dacf574 V.ED..... R......D 0,0-1080,2400 aid=0}[LauncherUI] softInputMode=STATE_UNSPECIFIED|ADJUST_NOTHING|IS_FORWARD_NAVIGATION
+12-02 16:49:10.571  2683  2683 I ImeTracker: com.tencent.mm:42f09e57: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:49:10.583  2683  2809 D AudioManager: isBluetoothA2dpOn()false
+12-02 16:49:10.585  2683  2809 D BluetoothAdapter: 267157084: getState(). Returning ON
+12-02 16:49:10.588  2683 16314 I flutter : [INFO:/data/landun/workspace/wxa_lite_app/wxa_lite_app/third_party/luggage/fml/message_loop.cc(31)] create MessageLoop for current thread
+12-02 16:49:10.588  2683  2809 D BluetoothAdapter: getProfileConnectionState(0) profile: 1 from uid/pid: 10346/2683, callingApp=com.tencent.mm
+12-02 16:49:10.590  2683 16306 D ActivityThread: Too many transaction errors, throttling binder callback.
+12-02 16:49:10.593  2683 16302 D ActivityThread: Too many transaction errors, throttling binder callback.
+12-02 16:49:10.595  2683 16312 I wechatlv: [lite_app_pkg.cc:441, CheckSum]:[LiteAppTrace] E|LiteAppPkg::CheckSum|pkg|ts=1796201350595906|dur=31
+12-02 16:49:10.613  2683  2797 D AudioManager: isWiredHeadsetOn()false
+12-02 16:49:10.613  2683  2797 D AudioManager: isBluetoothA2dpOn()false
+12-02 16:49:10.615  2683  2796 D BluetoothAdapter: 267157084: getState(). Returning ON
+12-02 16:49:10.616  2683  2796 D BluetoothAdapter: getProfileConnectionState(0) profile: 1 from uid/pid: 10346/2683, callingApp=com.tencent.mm
+12-02 16:49:10.617  2683 16314 I wechatlv: [lite_app_context.cc:427, operator()]:register dynamic module cost:12, evalCost:1, source_type:1
+12-02 16:49:10.629  1868  3024 D BatteryStatsService: noteVideoSurfaceChanged  noteWhich: 49,arg1: 1080, arg2: 2400, arg3: 2683, arg4: 72069117435184847, name: com.tencent.mm
+12-02 16:49:10.630 16324 16324 I libc    : SetHeapTaggingLevel: tag level set to 0
+12-02 16:49:10.637 16324 16324 I nt.mm:appbrand1: Using CollectorTypeCC GC.
+12-02 16:49:10.656 16324 16324 E nt.mm:appbrand1: Not starting debugger since process cannot load the jdwp agent.
+12-02 16:49:10.660 16324 16324 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 16:49:10.661 16324 16324 E nt.mm:appbrand1: BBinder_init Processname  com.tencent.mm:appbrand1  
+12-02 16:49:10.661 16324 16324 E nt.mm:appbrand1: BBinder_init hasGetProcessName  com.tencent.mm:appbrand1
+12-02 16:49:10.674  3066  3590 D AudioManager: dispatching onPlaybackConfigChanged()
+12-02 16:49:10.674  3066  3590 D AudioManager: dispatching onPlaybackConfigChanged()
+12-02 16:49:10.674  3066  3590 D AudioManager: dispatching onPlaybackConfigChanged()
+12-02 16:49:10.683 16324 16324 D CompatChangeReporter: Compat change id reported: 242716250; UID 10346; state: ENABLED
+12-02 16:49:10.683  3066  3590 D AudioManager: dispatching onPlaybackConfigChanged()
+12-02 16:49:10.687 16324 16324 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-02 16:49:10.687 16324 16324 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-02 16:49:10.687 16324 16324 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-02 16:49:10.687 16324 16324 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-02 16:49:10.690 16324 16324 D nativeloader: InitLlndkLibrariesVendor: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-02 16:49:10.690 16324 16324 D nativeloader: Configuring vendor-clns-9 for unbundled vendor apk /vendor/framework/androidx.camera.extensions.vivo.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64:/data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/base.apk!/lib/arm64-v8a:/vendor/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.tencent.mm:/vendor/lib64
+12-02 16:49:10.691 16324 16324 D nativeloader: InitVndkspLibrariesVendor: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-02 16:49:10.720  3066  4373 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214478582, time interval:210000
+12-02 16:49:10.725  3066  5335 D ActivityThread: Too many transaction errors, throttling binder callback.
+12-02 16:49:10.726  3066  3246 D ActivityThread: Too many transaction errors, throttling binder callback.
+12-02 16:49:10.769  3066  4373 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214478630, time interval:210000
+12-02 16:49:10.804 16324 16324 I nt.mm:appbrand1: AssetManager2(0x7578611138) locale list changing from [] to [zh-CN]
+12-02 16:49:10.808  2683  2683 I ANDR-VIVO-PERF: vivo inside perf_lock_rel of client
+12-02 16:49:10.815  2683  4090 I com.tencent.mm: vart_dgc, 8192KB,32MB,0.25
+12-02 16:49:10.816  2683  4090 I com.tencent.mm: Explicit concurrent copying GC freed 13MB AllocSpace bytes, 53(1392KB) LOS objects, 45% free, 113MB(11MB_1768KB)/209MB, 9Fd, itvl 103.732s, cpu 280.591ms, paused 172us,148us total 480.670ms
+12-02 16:49:10.816  2683  2752 I com.tencent.mm: WaitForGcToComplete blocked ProfileSaver on Explicit for 361.161ms
+12-02 16:49:10.817  2683  2704 I com.tencent.mm: WaitForGcToComplete blocked Background on Explicit for 87.589ms
+12-02 16:49:10.832 16324 16324 I nt.mm:appbrand1: AssetManager2(0x7578612718) locale list changing from [] to [zh-CN]
+12-02 16:49:10.832 16324 16324 E nt.mm:appbrand1: hiddenapi: Accessing hidden field Landroid/app/ActivityThread$H;->RELAUNCH_ACTIVITY:I (runtime_flags=0, domain=platform, api=max-target-o) from Lcom/tencent/tinker/loader/shareutil/ShareReflectUtil; (domain=app) using reflection: denied
+12-02 16:49:10.836 16324 16324 E nt.mm:appbrand1: hiddenapi: Accessing hidden field Landroid/app/ActivityThread$H;->APPLICATION_INFO_CHANGED:I (runtime_flags=0, domain=platform, api=max-target-o) from Lcom/tencent/tinker/loader/shareutil/ShareReflectUtil; (domain=app) using reflection: denied
+12-02 16:49:10.867 26002 16430 I DropBoxUtil: (REDACTED) Reading dropbox entry with tag %s and timestamp %d
+12-02 16:49:10.871 26002 16430 I DropBoxUtil: (REDACTED) Reading dropbox entry with tag %s and timestamp %d
+12-02 16:49:10.873 16324 16324 I nt.mm:appbrand1: Thread[1,tid=16324,Native,Thread*=0xb4000075a860f6f0,peer=0x4b60e18,"main"] recursive attempt to load library "/data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libtrace-canary.so"
+12-02 16:49:10.874 16324 16324 I nt.mm:appbrand1: Thread[1,tid=16324,Native,Thread*=0xb4000075a860f6f0,peer=0x4b60e18,"main"] recursive attempt to load library "/data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libtrace-canary.so"
+12-02 16:49:10.874 16324 16324 I nt.mm:appbrand1: Thread[1,tid=16324,Native,Thread*=0xb4000075a860f6f0,peer=0x4b60e18,"main"] recursive attempt to load library "/data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libtrace-canary.so"
+12-02 16:49:10.890 16324 16324 W SQLiteCompatibilityWalFlags: Cannot read global setting sqlite_compatibility_wal_flags - Application state not available
+12-02 16:49:10.911 16324 16324 I nt.mm:appbrand1: AssetManager2(0x75786123f8) locale list changing from [] to [zh-CN]
+12-02 16:49:10.941 16324 16614 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatxlog.so. This will throw on a future Android version
+12-02 16:49:10.943 16324 16614 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmarscomm.so. This will throw on a future Android version
+12-02 16:49:10.952  3066  3617 I tencent.mm:push: Explicit concurrent copying GC freed 10175KB AllocSpace bytes, 34(684KB) LOS objects, 49% free, 14MB(1868KB_40KB)/28MB, 4, itvl 224.327s, cpu 167.812ms, paused 103us,72us total 652.876ms
+12-02 16:49:10.985 16324 16726 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libvoipComm.so. This will throw on a future Android version
+12-02 16:49:10.987 16324 16726 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libvoipCodec.so. This will throw on a future Android version
+12-02 16:49:10.994 16324 16731 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatbase.so. This will throw on a future Android version
+12-02 16:49:10.998 16324 16731 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libandromeda.so. This will throw on a future Android version
+12-02 16:49:11.000 16324 16731 W System  : Attempt to load writable file: /data/user/0/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatmm.so. This will throw on a future Android version
+12-02 16:49:11.006 16324 16727 I GameManager: __progname=com.tencent.mm:appbrand1
+12-02 16:49:11.024 16324 16723 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libcommonimgdec.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes8.dex): ok
+12-02 16:49:11.026 16324 16751 I chromium: [1202/164911.026384:INFO:mm_cronet_network_change_notify.cc(59)] remain size: 1
+12-02 16:49:11.027 16324 16835 I nt.mm:appbrand1: AssetManager2(0x757860df38) locale list changing from [] to [zh-CN]
+12-02 16:49:11.028 16324 16723 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libwechatcommon.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes8.dex): ok
+12-02 16:49:11.030 16324 16732 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libwechatnormsg.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes8.dex): ok
+12-02 16:49:11.042 16324 16915 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libhardcoder.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes8.dex): ok
+12-02 16:49:11.045 16324 16908 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libcso.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.048 16324 16915 D HARDCODER: [com_tencent_mm_hardcoder_HardCoderJNI.cpp,Java_com_tencent_mm_hardcoder_HardCoderJNI_setDebug:415]"setDebug: 1"
+12-02 16:49:11.049 16324 16915 D HARDCODER: [com_tencent_mm_hardcoder_HardCoderJNI.cpp,Java_com_tencent_mm_hardcoder_HardCoderJNI_setHCEnable:400]"setEnable: 1"
+12-02 16:49:11.049 16324 16915 D HARDCODER: [client.h,setEnable:422]"setEnable 1 to 1, restart:0"
+12-02 16:49:11.050 16324 16908 W System  : Attempt to load writable file: /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmmv8.so. This will throw on a future Android version
+12-02 16:49:11.051 16324 16908 D nativeloader: Load /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmmv8.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.053 16324 16908 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libmmnode.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.059 16324 16915 D HARDCODER: [com_tencent_mm_hardcoder_HardCoderJNI.cpp,Java_com_tencent_mm_hardcoder_HardCoderJNI_initHardCoder:152]"initHardCoder, start."
+12-02 16:49:11.060 16324 16908 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libcrypto.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.060 16324 16908 W System  : Attempt to load writable file: /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmarscomm.so. This will throw on a future Android version
+12-02 16:49:11.062 16324 16915 D HARDCODER: [client.h,init:476]"init m_remote:mmServer, HEADER_VERSION:4"
+12-02 16:49:11.062 16324 16915 D HARDCODER: [client.h,tryStartEngine:370]"tryStartEngine, TimeDiff:905021334, remote:mmServer, running:-1"
+12-02 16:49:11.062 16324 16915 W HARDCODER: [localsocket.h,uninit:218]"uninit, pipe:[0,0], m_fd:0, queue:0, flag:1"
+12-02 16:49:11.062 16324 16915 D HARDCODER: [localsocket.h,createSocket:252]"createSocket, localPath: com.tencent.mm.hardcoder.client.sock, remotePath: mmServer"
+12-02 16:49:11.063 16324 16915 W HARDCODER: [localsocket.h,createSocket:313]"createSocket, connect socket, ret:0, local:com.tencent.mm.hardcoder.client.sock, remote:mmServer"
+12-02 16:49:11.063 16324 16915 W HARDCODER: [localsocket.h,createSocket:355]"create ClientProtocal socket:182 local:com.tencent.mm.hardcoder.client.sock remote:mmServer"
+12-02 16:49:11.063 16324 16915 D HARDCODER: [com_tencent_mm_hardcoder_HardCoderJNI.cpp,Java_com_tencent_mm_hardcoder_HardCoderJNI_initHardCoder:157]"initHardCoder, end."
+12-02 16:49:11.063 16324 16974 D HARDCODER: [localsocket.h,loop:128]"loop, m_fd:182, maxfd:182, isServer:0"
+12-02 16:49:11.071 16324 16908 D nativeloader: Load /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmarscomm.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.072 16324 16908 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+12-02 16:49:11.072 16324 16908 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", "(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+12-02 16:49:11.073 16324 16908 W System  : Attempt to load writable file: /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatboost.so. This will throw on a future Android version
+12-02 16:49:11.075 16324 16908 D nativeloader: Load /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatboost.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.076 16324 16908 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+12-02 16:49:11.076 16324 16908 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", "(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+12-02 16:49:11.082 16324 16914 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libmatrix-fd.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes12.dex): ok
+12-02 16:49:11.091 16324 16908 W System  : Attempt to load writable file: /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatxlog.so. This will throw on a future Android version
+12-02 16:49:11.092 16324 16908 D nativeloader: Load /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libwechatxlog.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.092 16324 16908 D jnicat  : cacheitem("java/lang/Throwable", "toString", "()Ljava/lang/String;", 1)
+12-02 16:49:11.092 16324 16908 D jnicat  : cacheitem("android/util/Log", "getStackTraceString", "(Ljava/lang/Throwable;)Ljava/lang/String;", 2)
+12-02 16:49:11.093 16324 16908 W System  : Attempt to load writable file: /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmmj2v8.so. This will throw on a future Android version
+12-02 16:49:11.096 16324 16908 D nativeloader: Load /data/data/com.tencent.mm/tinker/patch-958ee077/lib/lib/arm64-v8a/libmmj2v8.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.101 16324 16908 I MMV8    : [wasm-trap-handler] Initializing trap handler
+12-02 16:49:11.101 16324 16908 I MMV8    : [wasm-trap-handler] Signal handler installed
+12-02 16:49:11.101 16324 16908 I MMV8    : [wasm-trap-handler] Trap handler setup complete
+12-02 16:49:11.107 16324 16990 D CompatChangeReporter: Compat change id reported: 247079863; UID 10346; state: ENABLED
+12-02 16:49:11.113 16324 16916 D nativeloader: Load /data/app/~~TzDSor3pl_l6hFEVpUfCng==/com.tencent.mm-yW0PCK3dulm54OdhnkZpwg==/lib/arm64/libwechatbacktrace.so using class loader ns clns-11 (caller=/data/user/0/com.tencent.mm/tinker/patch-958ee077/dex/tinker_classN.apk!classes13.dex): ok
+12-02 16:49:11.142 16324 16916 I xunwind : CFI init FAILED
+12-02 16:49:11.150 16324 16916 W AudioManager: registerAudioPlaybackCallback(),pkgname:com.tencent.mm,newCbCount:1
+12-02 16:49:11.174 16324 16611 E zlog    : ::JNI_OnLoad of libzlog BEGIN
+12-02 16:49:11.174 16324 16611 E zlog    : ::JNI_OnLoad of libzlog.so
+12-02 16:49:11.303 16324 16614 I nt.mm:appbrand1: Explicit concurrent copying GC freed 22MB AllocSpace bytes, 71(10MB) LOS objects, 50% free, 16MB(2120KB_40KB)/33MB, 4, itvl 562.753ms, cpu 85.997ms, paused 196us,37us total 103.249ms
+12-02 16:49:11.346 16324 16990 I MagicBrush: JNIClass init with className [com/tencent/magicbrush/utils/NativeTaskHelper]
+12-02 16:49:11.383 16324 16990 W System  : Attempt to load writable file: /data/data/com.tencent.mm/MicroMsg/AFFUDRPath/resource/udr/biz/ilinkres_55e88e46/libwcwss/d0775caed341bb6a5e7290900d62f134.udr. This will throw on a future Android version
+12-02 16:49:11.388 16324 16990 W System  : Attempt to load writable file: /data/data/com.tencent.mm/MicroMsg/AFFUDRPath/resource/udr/biz/ilinkres_55e88e46/libmmwcwss_v8_14/ca9c5fafc3635be4fcb22b5194e6b89a.udr. This will throw on a future Android version
+12-02 16:49:11.462 16324 16990 I NativeImage: [WxImageLoader] construct
+12-02 16:49:11.609 16324 16340 I nt.mm:appbrand1: Background young concurrent copying GC freed 7052KB AllocSpace bytes, 38(8988KB) LOS objects, 0% free, 65MB(50MB_40KB)/65MB, 4, itvl 344.439ms, cpu 59.556ms, paused 113us,92us total 64.773ms
+12-02 16:49:11.763 16324 17031 W libc    : Access denied finding property "persist.vivo.ltw.enabled"
+12-02 16:49:11.788 11484 12271 I m.bbk.launcher2: Close vivo delay for GC JIT .
+12-02 16:49:11.792 16324 16340 I nt.mm:appbrand1: Background concurrent copying GC freed 1923KB AllocSpace bytes, 15(38MB) LOS objects, 29% free, 56MB(39MB_56KB)/80MB, 4, itvl 66.380ms, cpu 121.200ms, paused 204us,422us total 181.687ms
+12-02 16:49:11.792 16324 16346 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.tencent.mm.ipcinvoker.c$$a
+12-02 16:49:11.792 16324 16346 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 16:49:11.795 16324 16720 I nt.mm:appbrand1: AssetManager2(0x7578616598) locale list changing from [] to [zh-CN]
+12-02 16:49:11.840 16324 17045 I NativeImage: [WxImageLoader] construct
+12-02 16:49:16.143 17073 17073 E dumpsys : BBinder_init Processname  dumpsys  
+12-02 16:49:16.143 17073 17073 E dumpsys : BBinder_init hasGetProcessName  dumpsys
+12-02 16:49:16.144 17073 17073 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: activity
+12-02 16:49:16.295 17081 17081 E screencap: BBinder_init Processname  screencap  
+12-02 16:49:16.295 17081 17081 E screencap: BBinder_init hasGetProcessName  screencap
+12-02 16:49:16.304 17081 17081 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-02 16:49:16.305 17081 17081 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 16:49:16.305 17081 17081 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 16:49:16.313 17081 17084 W ServiceManagerCppClient: Failed to get isDeclared for mapper/mediatek: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-02 16:49:16.313 17081 17084 E Gralloc5: Failed to load mapper.mediatek.so
+12-02 16:49:16.326 17081 17081 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm
+12-02 16:49:16.326 17081 17081 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm-uncached
+12-02 16:49:16.326 17081 17081 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_svp_page-uncached
+12-02 16:49:16.326 17081 17081 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_prot_region
+12-02 16:49:16.326 17081 17081 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_wfd_page-uncached
+12-02 16:49:16.482 17081 17081 W RefBase : RefBase: Explicit destruction, weak count = 0 (in 0x74861fb948). Use sp<> to manage this object. Note - if weak count is 0, this leaks mRefs (weakref_impl).
+12-02 16:49:17.208 21849 21849 I Finsky  : [2] SCH: system job 9686 received onStopJob signal.
+12-02 16:49:17.209 21849 21849 I Finsky  : [2] SCH: system job 9686 stopped.
+12-02 16:49:17.221 21849 21849 I Finsky  : [2] SCH: Job 12-1 is stopped while running due to system job stopped
+12-02 16:49:17.222 21849 21849 I Finsky  : [2] SCH: jobStopped: 12-1. TimeElapsed: 17172ms. EventType: 2535
+12-02 16:49:17.222 21849 21849 I Finsky  : [2] WM::SCH: Logging work stop for 12-1
+12-02 16:49:17.222 21849 21849 I Finsky  : [2] [ContentSync] job stopped
+12-02 16:49:17.222 21849 21910 I Finsky  : [71] SCH: Scheduling phonesky job Id: 1-1337, CT: 1796200542331, Constraints: [{ L: 3028427, D: 46228427, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-02 16:49:17.225 21849 21912 I Finsky  : [73] SCH: Scheduling 1 system job(s)
+12-02 16:49:17.225 21849 21912 I Finsky  : [73] SCH: Scheduling system job Id: 9688, L: 2213533, D: 45413533, C: false, I: false, N: 1
+12-02 16:49:20.266 21849 21860 I android.vending: CollectorTransition concurrent copying GC freed 4469KB AllocSpace bytes, 0(0B) LOS objects, 24% free, 6854KB(1972KB_16KB)/9139KB, 2, itvl 20.052s, cpu 39.333ms, paused 87us,41us total 39.993ms
+12-02 16:49:20.753 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[magicadbrandservice-]
+12-02 16:49:20.754 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[data:image/png;base6]
+12-02 16:49:20.760 16324 17045 I NativeImage: [WxImageLoader] file is loaded [data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAwCAYAAAALiLqjAAAACXBIWXMAACxLAAAsSwGlPZapAAABaW] bitmap(not null)
+12-02 16:49:20.760 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.760 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] file is loaded [magicadbrandservice-2683.134880988://resources/feedback_medium_2_LM.png] bitmap(not null)
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.762 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[magicadbrandservice-]
+12-02 16:49:20.763 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[wxfile://usr/downloa]
+12-02 16:49:20.764 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[wxfile://usr/downloa]
+12-02 16:49:20.765 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[wxfile://usr/downloa]
+12-02 16:49:20.765 16324 17045 I NativeImage: [WxImageLoader] loadAsync path[wxfile://usr/downloa]
+12-02 16:49:20.765 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.766 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.768 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.768 16324 17045 I NativeImage: [WxImageLoader] file is loaded [wxfile://usr/download_f2631a27093d69ad_1796192216212] bitmap(not null)
+12-02 16:49:20.768 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.768 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.769 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.769 16324 17045 I NativeImage: [WxImageLoader] file is loaded [wxfile://usr/download_ec4c88c86786aff_1796192216310.png] bitmap(not null)
+12-02 16:49:20.769 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.769 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.769 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.771 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.771 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.772 16324 17108 E HeifDecoderImpl: getSize: not supported!
+12-02 16:49:20.774 16324 17045 I NativeImage: [WxImageLoader] file is loaded [wxfile://usr/download_3f767613c9d3dda3_1796192216237] bitmap(not null)
+12-02 16:49:20.774 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.774 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.776 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.783 16324 17045 I NativeImage: [WxImageLoader] file is loaded [wxfile://usr/download_e31f66bfd3d11936_1796192216275] bitmap(not null)
+12-02 16:49:20.783 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.783 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.784 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:20.896 16324 17108 W HWUI    : Image decoding logging dropped!
+12-02 16:49:20.897 16324 17045 I NativeImage: [WxImageLoader] file is loaded [magicadbrandservice-2683.134880988://resources/avif_detection.avif] bitmap(not null)
+12-02 16:49:20.897 16324 17045 I NativeImage: [WxImageLoader] listenerList->size() [1]
+12-02 16:49:20.897 16324 17045 I NativeImage: [WxImageLoader] config listener removed, count[1]
+12-02 16:49:20.913 16324 17045 I NativeImage: [WxImageLoader] Invoke Listener finished, done.
+12-02 16:49:21.510 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:21.512 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:21.512 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:21.513 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@b334bbd ipAddress = /224.0.0.251
+12-02 16:49:21.513 26002 30891 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:21.518 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:21.518 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2440): 1 [CONTEXT service_id=168 ]
+12-02 16:49:21.518 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@71905b2 ipAddress = /ff02::fb
+12-02 16:49:21.522 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2441): 1 [CONTEXT service_id=168 ]
+12-02 16:49:21.543 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2442): 1 [CONTEXT service_id=168 ]
+12-02 16:49:25.018 11484 12271 I m.bbk.launcher2: Open vivo delay for GC JIT .
+12-02 16:49:25.024  2683 16291 E FA      : Task exception on worker thread: java.lang.IllegalStateException: AppMeasurement is not initialized: com.google.android.gms.internal.measurement.zzgl.zzch(Unknown Source:9)
+12-02 16:49:25.033  2683  2683 I ImeTracker: com.tencent.mm:d51e4b7b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-02 16:49:25.033  2683  2683 I ImeTracker: com.tencent.mm:d51e4b7b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:49:25.038 17153 17153 I m.ningbeat.beat: Late-enabling -Xcheck:jni
+12-02 16:49:25.039  2683  2683 I ImeTracker: com.tencent.mm:b82c85fc: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-02 16:49:25.039  2683  2683 I ImeTracker: com.tencent.mm:b82c85fc: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:49:25.041  2683  2683 I ImeTracker: com.tencent.mm:ff77617d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-02 16:49:25.041  2683  2683 I ImeTracker: com.tencent.mm:ff77617d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:49:25.068 17153 17153 I m.ningbeat.beat: Using CollectorTypeCC GC.
+12-02 16:49:25.075 17153 17153 E m.ningbeat.beat: BBinder_init Processname  com.ningbeat.beat  
+12-02 16:49:25.075 17153 17153 E m.ningbeat.beat: BBinder_init hasGetProcessName  com.ningbeat.beat
+12-02 16:49:25.099 17153 17165 I m.ningbeat.beat: vart_impl, update 109051904, state=109051904
+12-02 16:49:25.107 17153 17153 I m.ningbeat.beat: AssetManager2(0xb400007578605f18) locale list changing from [] to [zh-CN]
+12-02 16:49:25.108 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.109 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.134 17153 17175 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-02 16:49:25.135 17153 17175 I GameManager: __progname=com.ningbeat.beat
+12-02 16:49:25.152 17153 17153 I m.ningbeat.beat: AssetManager2(0xb4000075786120d8) locale list changing from [] to [zh-CN]
+12-02 16:49:25.165 11484 11491 I m.bbk.launcher2: Skip GC, current heap: 26MB(0B), current native: 312MB(0B)
+12-02 16:49:25.165 17153 17153 I m.ningbeat.beat: AssetManager2(0xb4000075786123f8) locale list changing from [] to [zh-CN]
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: Writing exception to parcel
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: java.lang.IllegalStateException: BusConfig not initialized
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at hn.a.c(Unknown Source:17)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at hn.a.e(Unknown Source:0)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at com.vivo.vipc.producer.provider.VipcProvider.call(Unknown Source:0)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at android.content.ContentProvider.call(ContentProvider.java:2832)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:716)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:310)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1441)
+12-02 16:49:25.166 11484  1629 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1380)
+12-02 16:49:25.166 17153 17153 I WebViewFactory: Loading com.google.android.webview version 138.0.7204.179 (code 720417933)
+12-02 16:49:25.167 17153 17153 I m.ningbeat.beat: AssetManager2(0xb40000757860e258) locale list changing from [] to [zh-CN]
+12-02 16:49:25.168 17153 17153 I m.ningbeat.beat: AssetManager2(0xb40000757860f838) locale list changing from [] to [zh-CN]
+12-02 16:49:25.169 17153 17153 I m.ningbeat.beat: AssetManager2(0xb40000757860ad38) locale list changing from [] to [zh-CN]
+12-02 16:49:25.171 17153 17153 W m.ningbeat.beat: Failed to find entry 'classes.dex': Entry not found
+12-02 16:49:25.181 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.182 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.182 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.182 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.186 17153 17153 I cr_WVCFactoryProvider: version=138.0.7204.179 (720417933) minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-02 16:49:25.195 17153 17236 I chromium: [1202/164925.195326:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+12-02 16:49:25.197 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.197 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.198 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.198 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.204 17153 17153 W HWUI    : Image decoding logging dropped!
+12-02 16:49:25.205 17153 17153 W HWUI    : Image decoding logging dropped!
+12-02 16:49:25.206 17153 17153 I cr_LibraryLoader: Successfully loaded native library
+12-02 16:49:25.207 17153 17153 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms, 0 samples were dropped.
+12-02 16:49:25.208 17153 17153 I cr_CombinedPProvider: #registerProvider() provider:WV.d9@9434b7f isPolicyCacheEnabled:false policyProvidersSize:0
+12-02 16:49:25.209 17153 17153 I cr_PolicyProvider: #setManagerAndSource() 0
+12-02 16:49:25.211 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.211 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.212 17153 17153 I m.ningbeat.beat: AssetManager2(0xb40000757860e578) locale list changing from [] to [zh-CN]
+12-02 16:49:25.213 17153 17153 I m.ningbeat.beat: AssetManager2(0xb40000757860b698) locale list changing from [] to [zh-CN]
+12-02 16:49:25.214 17153 17153 W libc    : Access denied finding property "persist.vivo.ltw.enabled"
+12-02 16:49:25.220 17153 17153 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-02 16:49:25.220 17153 17153 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-02 16:49:25.220 17153 17153 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-02 16:49:25.220 17153 17153 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-02 16:49:25.220 17153 17153 I cr_CombinedPProvider: #flushPolicies()
+12-02 16:49:25.232 17245 17245 E libc    : SetHeapTaggingLevel: re-enabling tagging after it was disabled is not supported
+12-02 16:49:25.236 17153 17153 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:143] HTTP Cache size is: 75619075
+12-02 16:49:25.240 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.240 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.244 17245 17245 I ocessService0:0: Using CollectorTypeCC GC.
+12-02 16:49:25.246 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.247 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.248 17245 17245 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-02 16:49:25.254 17245 17245 E ocessService0:0: BBinder_init Processname  com.google.android.webview:sandboxed_process0:org.ch  
+12-02 16:49:25.254 17245 17245 E ocessService0:0: BBinder_init hasGetProcessName  com.google.android.webview:sandboxed_process0:org.ch
+12-02 16:49:25.258 17153 17153 I m.ningbeat.beat: AssetManager2(0xb400007578617858) locale list changing from [] to [zh-CN]
+12-02 16:49:25.261 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.262 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.275 17245 17245 I ocessService0:0: AssetManager2(0x7578611138) locale list changing from [] to [zh-CN]
+12-02 16:49:25.278 17245 17245 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-02 16:49:25.279 17245 17245 I cr_WebViewApkApp: version=138.0.7204.179 (720417933) minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-02 16:49:25.284 17245 17245 I cr_ChildProcessService: Creating new ChildProcessService pid=17245
+12-02 16:49:25.288 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.288 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.288 17153 17257 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-02 16:49:25.289 17153 17257 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+12-02 16:49:25.289 17153 17257 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-02 16:49:25.290 17153 17287 E libEGL  : eglQueryStringImpl display is EGL_NO_DISPLAY
+12-02 16:49:25.295 17245 17286 I cr_LibraryLoader: Successfully loaded native library
+12-02 16:49:25.296 17245 17286 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-02 16:49:25.298 17153 17295 W ServiceManagerCppClient: Failed to get isDeclared for mapper/mediatek: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-02 16:49:25.298 17153 17295 E Gralloc5: Failed to load mapper.mediatek.so
+12-02 16:49:25.305 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.305 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.309 17245 17286 W chromium: [WARNING:content/child/runtime_features.cc:556] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-02 16:49:25.309 17245 17286 W chromium: [WARNING:content/child/runtime_features.cc:581] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-02 16:49:25.309 17245 17286 W chromium: [WARNING:content/child/runtime_features.cc:602] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-02 16:49:25.315 17153 17305 I CameraManagerGlobal: Connecting to camera service
+12-02 16:49:25.319 17153 17153 E m.ningbeat.beat: [perfctl] 17153 17153 FPSGO ver:7
+12-02 16:49:25.319 17153 17153 E m.ningbeat.beat: [perfctl] 1 1 1 0
+12-02 16:49:25.323 17153 17175 W BLASTBufferQueue: Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.323 17153 17175 I BLASTBufferQueue: QoSAllocBuff Successful. Ret 0 
+12-02 16:49:25.324 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.324 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.339 17153 17305 I DMABUFHEAPS: Using DMA-BUF heap named: system
+12-02 16:49:25.339 17153 17305 E VivoJsonResourceManager: mmap ok
+12-02 16:49:25.339 17153 17305 I DMABUFHEAPS: Using DMA-BUF heap named: system
+12-02 16:49:25.340 17153 17305 E VivoJsonResourceManager: mmap ok
+12-02 16:49:25.349 26002 16151 I FontLog : (REDACTED) Received query %s, URI %s
+12-02 16:49:25.349 26002 16151 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-02 16:49:25.350 26002 16151 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-02 16:49:25.350 26002 16151 I FontLog : (REDACTED) Fetch %s end status %s
+12-02 16:49:25.351 26002 16151 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-02 16:49:25.353 17153 17175 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+12-02 16:49:25.353 17153 17175 E MEMCWrapper: MEMC_POST_PROCESSING_ENABLE_PROPERTY false.
+12-02 16:49:25.354 26002 16151 I FontLog : (REDACTED) Received query %s, URI %s
+12-02 16:49:25.354 26002 16151 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-02 16:49:25.355 26002 16151 I FontLog : (REDACTED) Fetch %s end status %s
+12-02 16:49:25.356 26002 16151 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-02 16:49:25.360 26002 16151 I FontLog : (REDACTED) Received query %s, URI %s
+12-02 16:49:25.360 26002 16151 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-02 16:49:25.360 26002 16151 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-02 16:49:25.361 26002 16151 I FontLog : (REDACTED) Fetch %s end status %s
+12-02 16:49:25.362 26002 16151 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-02 16:49:25.363 26002 14070 W FontLog : Error updating last accessed time for {Google Sans Flex, wdth 100.0, wght 400, ital 0.0, bestEffort false}, isVf false}. [CONTEXT service_id=132 ]
+12-02 16:49:25.363 26002 14070 W FontLog : java.lang.IllegalStateException: attempt to re-open an already-closed object: SQLiteDatabase: /data/user/0/com.google.android.gms/databases/metadata.db
+12-02 16:49:25.363 26002 14070 W FontLog : 	at android.database.sqlite.SQLiteClosable.acquireReference(SQLiteClosable.java:73)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:2217)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:2211)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at cmur.run(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):63)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at bsca.c(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):50)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at bsca.run(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):65)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at bsie.run(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):8)
+12-02 16:49:25.363 26002 14070 W FontLog : 	at java.lang.Thread.run(Thread.java:1149)
+12-02 16:49:25.368 26002 16152 I FontLog : (REDACTED) Received query %s, URI %s
+12-02 16:49:25.368 26002 16152 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-02 16:49:25.368 26002 16152 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-02 16:49:25.369 26002 16152 I FontLog : (REDACTED) Fetch %s end status %s
+12-02 16:49:25.369 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.370 17153 17153 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+12-02 16:49:25.370 26002 16152 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-02 16:49:25.373 26002 16152 I FontLog : (REDACTED) Received query %s, URI %s
+12-02 16:49:25.373 26002 16152 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-02 16:49:25.373 26002 16152 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-02 16:49:25.373 26002 16152 I FontLog : (REDACTED) Fetch %s end status %s
+12-02 16:49:25.375 26002 16152 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-02 16:49:25.376 17153 17263 W MediaCodec-JNI: pid:17153,client name:com.ningbeat.beat
+12-02 16:49:25.378 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ms-wma
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/mpeg-L1
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/mpeg-L2
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/ra
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/alac
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/ape
+12-02 16:49:25.379 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ape
+12-02 16:49:25.380 17153 17263 W AudioCapabilities: Unsupported mediaType audio/adpcm
+12-02 16:49:25.380 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ms-adpcm
+12-02 16:49:25.381 17153 17263 W AudioCapabilities: Unsupported mediaType audio/pcm
+12-02 16:49:25.381 17153 17263 W AudioCapabilities: Unsupported mediaType audio/dsd
+12-02 16:49:25.382 17153 17263 W VideoCapabilities: Unsupported mime video/rv
+12-02 16:49:25.383 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv
+12-02 16:49:25.385  1868  2060 I ActivityTaskManager: Displayed com.ningbeat.beat/.MainActivity for user 0: +349ms
+12-02 16:49:25.385 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv2
+12-02 16:49:25.386 17153 17153 I ImeTracker: com.ningbeat.beat:7d2a5f6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 16:49:25.387 17153 17263 W VideoCapabilities: Unsupported mime video/divx3
+12-02 16:49:25.387 17153 17263 W VideoCapabilities: Unsupported mime video/flv1
+12-02 16:49:25.387 17153 17263 W VideoCapabilities: Unsupported mime video/x-flv
+12-02 16:49:25.387 17153 17263 W VideoCapabilities: Unsupported mime video/mjpeg
+12-02 16:49:25.387 17153 17263 W VideoCapabilities: Unsupported mime video/x-motion-jpeg
+12-02 16:49:25.388 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-adpcm-dvi-ima
+12-02 16:49:25.388 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-adpcm-ms
+12-02 16:49:25.388 17153 17263 W AudioCapabilities: Unsupported mediaType audio/alac
+12-02 16:49:25.392 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.392 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ms-wma
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/mpeg-L1
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/mpeg-L2
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/ra
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/alac
+12-02 16:49:25.398 17153 17263 W AudioCapabilities: Unsupported mediaType audio/ape
+12-02 16:49:25.399 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ape
+12-02 16:49:25.399 17153 17263 W AudioCapabilities: Unsupported mediaType audio/adpcm
+12-02 16:49:25.399 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-ms-adpcm
+12-02 16:49:25.399 17153 17263 W AudioCapabilities: Unsupported mediaType audio/pcm
+12-02 16:49:25.399 17153 17263 W AudioCapabilities: Unsupported mediaType audio/dsd
+12-02 16:49:25.399 17153 17263 W VideoCapabilities: Unsupported mime video/rv
+12-02 16:49:25.399 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv
+12-02 16:49:25.399 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv2
+12-02 16:49:25.400 17153 17263 W VideoCapabilities: Unsupported mime video/divx3
+12-02 16:49:25.400 17153 17263 W VideoCapabilities: Unsupported mime video/flv1
+12-02 16:49:25.400 17153 17263 W VideoCapabilities: Unsupported mime video/x-flv
+12-02 16:49:25.400 17153 17263 W VideoCapabilities: Unsupported mime video/mjpeg
+12-02 16:49:25.400 17153 17263 W VideoCapabilities: Unsupported mime video/x-motion-jpeg
+12-02 16:49:25.400 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-adpcm-dvi-ima
+12-02 16:49:25.400 17153 17263 W AudioCapabilities: Unsupported mediaType audio/x-adpcm-ms
+12-02 16:49:25.400 17153 17263 W AudioCapabilities: Unsupported mediaType audio/alac
+12-02 16:49:25.402 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.403 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.407 17153 17263 W AudioCapabilities: Unsupported mime audio/x-ms-wma
+12-02 16:49:25.408 17153 17263 W AudioCapabilities: Unsupported mime audio/mpeg-L1
+12-02 16:49:25.408 17153 17263 W AudioCapabilities: Unsupported mime audio/mpeg-L2
+12-02 16:49:25.408 17153 17263 W AudioCapabilities: Unsupported mime audio/ra
+12-02 16:49:25.408 17153 17263 W AudioCapabilities: Unsupported mime audio/alac
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/ape
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/x-ape
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/adpcm
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/x-ms-adpcm
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/pcm
+12-02 16:49:25.409 17153 17263 W AudioCapabilities: Unsupported mime audio/dsd
+12-02 16:49:25.410 17153 17263 W VideoCapabilities: Unsupported mime video/rv
+12-02 16:49:25.411 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv
+12-02 16:49:25.411 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv2
+12-02 16:49:25.412 17153 17263 W VideoCapabilities: Unsupported mime video/divx3
+12-02 16:49:25.412 17153 17263 W VideoCapabilities: Unsupported mime video/flv1
+12-02 16:49:25.412 17153 17263 W VideoCapabilities: Unsupported mime video/x-flv
+12-02 16:49:25.413 17153 17263 W VideoCapabilities: Unsupported mime video/mjpeg
+12-02 16:49:25.414 17153 17263 W VideoCapabilities: Unsupported mime video/x-motion-jpeg
+12-02 16:49:25.414 17153 17263 W AudioCapabilities: Unsupported mime audio/x-adpcm-dvi-ima
+12-02 16:49:25.415 17153 17263 W AudioCapabilities: Unsupported mime audio/x-adpcm-ms
+12-02 16:49:25.415 17153 17263 W AudioCapabilities: Unsupported mime audio/alac
+12-02 16:49:25.422 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.423 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.434 17153 17263 W AudioCapabilities: Unsupported mime audio/x-ms-wma
+12-02 16:49:25.434 17153 17263 W AudioCapabilities: Unsupported mime audio/mpeg-L1
+12-02 16:49:25.435 17153 17263 W AudioCapabilities: Unsupported mime audio/mpeg-L1
+12-02 16:49:25.435 17153 17263 W AudioCapabilities: Unsupported mime audio/ra
+12-02 16:49:25.436 17153 17263 W AudioCapabilities: Unsupported mime audio/alac
+12-02 16:49:25.436 17153 17263 W AudioCapabilities: Unsupported mime audio/ape
+12-02 16:49:25.437 17153 17263 W AudioCapabilities: Unsupported mime audio/ape
+12-02 16:49:25.437 17153 17263 W AudioCapabilities: Unsupported mime audio/pcm
+12-02 16:49:25.438 17153 17263 W AudioCapabilities: Unsupported mime audio/dsd
+12-02 16:49:25.439 17153 17263 W VideoCapabilities: Unsupported mime video/rv
+12-02 16:49:25.440 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv
+12-02 16:49:25.440 17153 17263 W VideoCapabilities: Unsupported mime video/x-ms-wmv
+12-02 16:49:25.441 17153 17263 W VideoCapabilities: Unsupported mime video/divx3
+12-02 16:49:25.441 17153 17263 W VideoCapabilities: Unsupported mime video/flv1
+12-02 16:49:25.442 17153 17263 W VideoCapabilities: Unsupported mime video/flv1
+12-02 16:49:25.442 17153 17263 W VideoCapabilities: Unsupported mime video/mjpeg
+12-02 16:49:25.442 17153 17263 W VideoCapabilities: Unsupported mime video/mjpeg
+12-02 16:49:25.442 17153 17263 W AudioCapabilities: Unsupported mime audio/x-adpcm-dvi-ima
+12-02 16:49:25.443 17153 17263 W AudioCapabilities: Unsupported mime audio/x-adpcm-ms
+12-02 16:49:25.443 17153 17263 W AudioCapabilities: Unsupported mime audio/alac
+12-02 16:49:25.449 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.449 17153 17263 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+12-02 16:49:25.647 17153 17338 I ANDR-VIVO-PERF: vivo inside perf_lock_rel of client
+12-02 16:49:25.648 17153 17338 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.ningbeat.beat
+12-02 16:49:25.694  2683 16411 I HWUI    : [destroy] CanvasContext will be destroyed.
+12-02 16:49:25.702  2683 16411 I HWUI    : [setStopped] CanvasContext will be destroyed.
+12-02 16:49:25.709  2683  2683 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-02 16:49:25.779  2683  2744 I com.tencent.mm: vart_impl, update 67108864, state=92274688
+12-02 16:49:25.834 17153 17159 I m.ningbeat.beat: Compiler allocated 7216KB to compile void android.view.ViewRootImpl.performTraversals()
+12-02 16:49:26.303 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2443): 1 [CONTEXT service_id=168 ]
+12-02 16:49:26.331  3066  4373 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214494192, time interval:210000
+12-02 16:49:27.038 17153 17164 I m.ningbeat.beat: Close vivo delay for GC JIT .
+12-02 16:49:27.157 11484 12271 I m.bbk.launcher2: GC delay 1th
+12-02 16:49:27.157 11484 12271 I m.bbk.launcher2: Delay GC closed, start once background GC to reduce memory consumption
+12-02 16:49:27.157 11484 12271 I m.bbk.launcher2: Close vivo delay for GC JIT .
+12-02 16:49:27.232 11484 11491 I m.bbk.launcher2: Background concurrent copying GC freed 982KB AllocSpace bytes, 2(40KB) LOS objects, 48% free, 25MB(5320KB_988KB)/49MB, 4Bd, itvl 125.249s, cpu 71.775ms, paused 42us,46us total 74.854ms
+12-02 16:49:27.399 26002 16152 I WifiScanner: onFullResults
+12-02 16:49:28.244 17153 17249 E cr_AwSupervisedUserDel: Unable to determine if restricted content blocking is required. Exception: java.util.concurrent.TimeoutException
+12-02 16:49:28.789  2683  2704 I com.tencent.mm: vart_dgc,  GetCoefficient 20
+12-02 16:49:29.217  2683  2704 I com.tencent.mm: CollectorTransition concurrent copying GC freed 29MB AllocSpace bytes, 189(4976KB) LOS objects, 19% free, 100MB(9824KB_1768KB)/124MB, 9Bd, itvl 18.454s, cpu 413.984ms, paused 466us,191us total 428.002ms
+12-02 16:49:31.341  2683 17371 I flutter : [INFO:/data/landun/workspace/wxa_lite_app/wxa_lite_app/third_party/luggage/fml/thread.cc(194)] destroy thread, thread name = wxajs.55.store
+12-02 16:49:31.890 26002 30574 W Auth    : [RequestTokenManager] getToken() -> NETWORK_ERROR. App: com.android.vending, Service: oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=343 ]
+12-02 16:49:31.890 26002 30574 W Auth    : bqvg: Error when calling server using GmsNetworkStack.
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxx.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):1514)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxv.a(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):643)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxu.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):135)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at afet.d(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):971)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amqt.getAuthToken(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):360)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:251)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:254)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.transact(Binder.java:1288)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at ddwj.onTransact(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):8)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.transact(Binder.java:1288)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at cnel.onTransact(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):168)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.execTransactInternal(Binder.java:1441)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.execTransact(Binder.java:1380)
+12-02 16:49:31.890 26002 30574 W Auth    : Caused by: bqvg: Error requesting token.
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxx.d(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):232)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxx.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):47)
+12-02 16:49:31.890 26002 30574 W Auth    : 	... 12 more
+12-02 16:49:31.890 26002 30574 W Auth    : Caused by: java.util.concurrent.TimeoutException: Waited 30 seconds (plus 756925 nanoseconds delay) for ihvn@a2d7b61[status=PENDING, info=[inputFuture=[ihvn@efb4686[status=PENDING, info=[inputFuture=[mqg@21e0b47[status=PENDING, info=[tag=[GmsUrlRequestImpl.startWithFuture()]]]], function=[alzp@e249f74]]]], function=[amxw@5e56c9d]]]
+12-02 16:49:31.890 26002 30574 W Auth    : 	at ihvk.v(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):367)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxx.d(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):217)
+12-02 16:49:31.890 26002 30574 W Auth    : 	... 13 more
+12-02 16:49:31.890 26002 30574 W Auth    : [RequestTokenManager] Message is Error when calling server using GmsNetworkStack. [CONTEXT service_id=343 ]
+12-02 16:49:31.890 26002 30574 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with non recoverable status code: %s 
+12-02 16:49:31.890 26002 30574 W Auth    : [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gms, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+12-02 16:49:31.890 26002 30574 W Auth    : amxp: GetToken failed with status code: NetworkError
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amxu.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):331)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at afet.d(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):971)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at amqt.getAuthToken(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):360)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:251)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:254)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.transact(Binder.java:1288)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at ddwj.onTransact(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):8)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.transact(Binder.java:1288)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at cnel.onTransact(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):168)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.execTransactInternal(Binder.java:1441)
+12-02 16:49:31.890 26002 30574 W Auth    : 	at android.os.Binder.execTransact(Binder.java:1380)
+12-02 16:49:31.890 26002 30574 W Auth    : [GmsAccountAuthenticatorImpl] error status while fetching token:NetworkError [CONTEXT service_id=343 ]
+12-02 16:49:31.893 21849 17372 I Finsky  : [272] Completed 1 account content syncs with 0 successful.
+12-02 16:49:31.894 21849 21849 I Finsky  : [2] [ContentSync] Installation state replication failed, parameters=Id: 12-1, CT: 1796201311237, Constraints: [{ L: 20000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }].
+12-02 16:49:31.894 21849 21849 I Finsky  : [2] [ContentSync] Scheduling replication attempt 1.
+12-02 16:49:31.894 21849 21849 I Finsky  : [2] SCH: jobFinished: 12-1. TimeElapsed: 31844ms.
+12-02 16:49:31.894 21849 21849 I Finsky  : [2] WM::SCH: Logging work end for 12-1
+12-02 16:49:31.894 21849 21849 W Finsky  : [2] SCH: Controller has no job when job 12-1 checks state.
+12-02 16:49:31.894 21849 21849 I Finsky  : [2] SCH: Attempting to reschedule job: Id: 12-1, Constraints: [{ L: 40000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-02 16:49:32.019 21849 21904 I Finsky  : [67] WM::SCH: Logging work initialize for 12-1
+12-02 16:49:32.021 21849 21910 I Finsky  : [71] SCH: Scheduling phonesky job Id: 12-1, CT: 1796201371895, Constraints: [{ L: 40000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-02 16:49:32.023 21849 21911 I Finsky  : [72] SCH: Scheduling 1 system job(s)
+12-02 16:49:32.024 21849 21911 I Finsky  : [72] SCH: Scheduling system job Id: 9688, L: 39872, D: 45398735, C: false, I: false, N: 1
+12-02 16:49:32.249  7369  7707 W Settings: Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-02 16:49:32.790  9900 10457 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] BrowserIOThread heartbeat, pid/tid: 9900/10457, interval/index: 30s/750, ucCoreSoImplVersion: 5.12.14.0_260805183910
+12-02 16:49:32.801  9900 10480 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] NetworkServiceThread heartbeat, pid/tid: 9900/10480, interval/index: 30s/749
+12-02 16:49:35.788  9900 10475 W Settings: Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-02 16:49:41.486 16324 17008 I nt.mm:appbrand1: Explicit concurrent copying GC freed 11MB AllocSpace bytes, 171(45MB) LOS objects, 49% free, 17MB(2160KB_72KB)/35MB, 4, itvl 29.709s, cpu 159.062ms, paused 103us,45us total 165.729ms
+12-02 16:49:41.528 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:41.529 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:41.529 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:41.529 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@9e0690c ipAddress = /224.0.0.251
+12-02 16:49:41.530 26002 30891 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:41.534 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:49:41.534 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@fd69255 ipAddress = /ff02::fb
+12-02 16:49:41.534 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2444): 1 [CONTEXT service_id=168 ]
+12-02 16:49:41.535 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2445): 1 [CONTEXT service_id=168 ]
+12-02 16:49:41.561 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2446): 1 [CONTEXT service_id=168 ]
+12-02 16:49:42.475 28224 28280 I mars::stn: [longlink_connect_monitor.cc:557, OnHeartbeatAlarmReceived]:longlink_progress on_heartbeat_alarm, time: 214510336, is_noop_timeout:false
+12-02 16:49:42.500 28224 25658 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214510361, time interval:210000
+12-02 16:49:42.503 28224 25658 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214510364, time interval:210000
+12-02 16:49:49.711 17153 17160 I m.ningbeat.beat: Forcing GC for allocation-inactive process
+12-02 16:49:49.744 17153 17160 I m.ningbeat.beat: vart_dgc, 8192KB,32MB,0.5
+12-02 16:49:49.744 17153 17160 I m.ningbeat.beat: Background concurrent copying GC freed 3117KB AllocSpace bytes, 16(420KB) LOS objects, 88% free, 3129KB(1652KB_40KB)/27MB, 2Fd, itvl 24.643s, cpu 30.788ms, paused 91us,23us total 32.092ms
+12-02 16:49:49.744 17153 17160 I m.ningbeat.beat: vart_bigdata, last_report_time=1796201389744
+12-02 16:49:51.214 26002 16089 I CastDatabase: Saving the database
+12-02 16:49:51.220 26002 16089 I SQLiteCastStore: [CastNetworkInfo] saved: 0, skipped: 0, [CastDeviceInfo]: saved 0, skipped 0, [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 0, skipped: 0, [Network-Device pairs]: saved: 0
+12-02 16:49:55.462 17245 17273 I ocessService0:0: Forcing GC for allocation-inactive process
+12-02 16:49:55.498 17245 17273 I ocessService0:0: Background concurrent copying GC freed 334KB AllocSpace bytes, 0(0B) LOS objects, 76% free, 1845KB(1652KB_4096B)/7989KB, 2, itvl 30.219s, cpu 33.287ms, paused 128us,11us total 35.077ms
+12-02 16:49:55.628  3066  4373 I mars::stn: [longlink_connect_monitor.cc:551, OnHeartbeatAlarmSet]:longlink_progress on_heartbeat_set, time: 214523489, time interval:210000
+12-02 16:49:55.803  2683  2752 I com.tencent.mm: Waiting for a blocking GC ProfileSaver
+12-02 16:49:55.927  3066  3617 I tencent.mm:push: Explicit concurrent copying GC freed 4230KB AllocSpace bytes, 9(180KB) LOS objects, 49% free, 13MB(1868KB_40KB)/26MB, 4, itvl 45.475s, cpu 126.292ms, paused 118us,61us total 152.560ms
+12-02 16:49:55.974 16324 17008 I nt.mm:appbrand1: Explicit concurrent copying GC freed 876KB AllocSpace bytes, 8(160KB) LOS objects, 49% free, 18MB(2260KB_72KB)/36MB, 4, itvl 14.452s, cpu 165.244ms, paused 123us,40us total 201.813ms
+12-02 16:49:56.372  2683  4090 I com.tencent.mm: Explicit concurrent copying GC freed 5799KB AllocSpace bytes, 5(228KB) LOS objects, 19% free, 101MB(10MB_1768KB)/125MB, 9Bd, itvl 26.977s, cpu 562.355ms, paused 132us,143us total 605.427ms
+12-02 16:49:56.373  2683  2752 I com.tencent.mm: WaitForGcToComplete blocked ProfileSaver on Explicit for 570.040ms
+12-02 16:49:56.373  2683  2706 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.tencent.mm.ipcinvoker.c$$a
+12-02 16:49:56.373  2683  2706 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 16:49:56.374  2683  2706 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.tencent.mm.ipcinvoker.c$$a
+12-02 16:49:56.374  2683  2706 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 16:49:56.374  2683  2706 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.tencent.mm.ipcinvoker.c$$a
+12-02 16:49:56.374  2683  2706 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 16:49:56.374  2683  2706 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.tencent.mm.ipcinvoker.c$$a
+12-02 16:49:56.374  2683  2706 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-02 16:49:56.557 16324 17015 I NativeImage: [WxImageLoader] destruct
+12-02 16:49:56.773  2683  4090 I com.tencent.mm: Explicit concurrent copying GC freed 2032KB AllocSpace bytes, 37(736KB) LOS objects, 18% free, 104MB(9908KB_1768KB)/128MB, 9Bd, itvl 609.546ms, cpu 378.180ms, paused 208us,150us total 396.459ms
+12-02 16:49:56.773  2683  2704 I com.tencent.mm: WaitForGcToComplete blocked NativeAlloc on Explicit for 188.643ms
+12-02 16:49:57.181  2683  2943 I com.tencent.mm: Explicit concurrent copying GC freed 5298KB AllocSpace bytes, 5(100KB) LOS objects, 19% free, 99MB(9808KB_1768KB)/123MB, 9Bd, itvl 397.218ms, cpu 394.426ms, paused 175us,136us total 407.188ms
+12-02 16:49:57.579  2683  2943 I com.tencent.mm: Explicit concurrent copying GC freed 92KB AllocSpace bytes, 0(0B) LOS objects, 19% free, 99MB(9808KB_1768KB)/123MB, 9Bd, itvl 407.887ms, cpu 389.282ms, paused 143us,150us total 397.372ms
+12-02 16:49:58.810  7369  7373 I d.rimet:channel: Background concurrent copying GC freed 427KB AllocSpace bytes, 2(10MB) LOS objects, 62% free, 3723KB(2060KB_12KB)/9867KB, 4, itvl 120.074s, cpu 67.664ms, paused 77us,48us total 70.027ms
+12-02 16:50:01.552 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:01.553 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:01.553 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:01.554 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@59a5437 ipAddress = /224.0.0.251
+12-02 16:50:01.554 26002 30891 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:01.558 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:01.559 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@1e8cda4 ipAddress = /ff02::fb
+12-02 16:50:01.560 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2447): 1 [CONTEXT service_id=168 ]
+12-02 16:50:01.561 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2448): 1 [CONTEXT service_id=168 ]
+12-02 16:50:01.581 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2449): 1 [CONTEXT service_id=168 ]
+12-02 16:50:02.800  9900 10457 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] BrowserIOThread heartbeat, pid/tid: 9900/10457, interval/index: 30s/751, ucCoreSoImplVersion: 5.12.14.0_260805183910
+12-02 16:50:02.824  9900 10480 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] NetworkServiceThread heartbeat, pid/tid: 9900/10480, interval/index: 30s/750
+12-02 16:50:07.791 26002 30574 I WifiScanner: onFullResults
+12-02 16:50:12.493 21849 25662 E PlayCommon: [151] Failed to connect to server for log upload.
+12-02 16:50:12.526 21849 21987 E PlayCommon: [85] Failed to connect to server for server timestamp: java.net.SocketTimeoutException: failed to connect to play.googleapis.com/172.217.115.4 (port 443) from /192.168.0.218 (port 59144) after 40000ms
+12-02 16:50:21.576 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:21.576 26002 11895 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:21.577 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:21.577 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@af6334b ipAddress = /224.0.0.251
+12-02 16:50:21.578 26002 30891 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:21.580 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2450): 1 [CONTEXT service_id=168 ]
+12-02 16:50:21.580 26002 11892 I AOSP-MdnsDiscoveryManag: (REDACTED) %s
+12-02 16:50:21.580 26002 11892 I System.out: DatagramSocket p = java.net.DatagramPacket@576e128 ipAddress = /ff02::fb
+12-02 16:50:21.582 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2451): 1 [CONTEXT service_id=168 ]
+12-02 16:50:21.612 26002 11894 W AOSP-MdnsDiscoveryManag: Error while decoding multicast packet (2452): 1 [CONTEXT service_id=168 ]
+12-02 16:50:27.299 21849 21849 I Finsky  : [2] SCH: job service start with id 9688.
+12-02 16:50:27.303 21849 17487 I Finsky  : [275] SCH: Satisfied jobs for 9688 are: 12-1
+12-02 16:50:27.304 21849 17486 I Finsky  : [274] SCH: Job 12-1 starting
+12-02 16:50:27.304 21849 21849 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+12-02 16:50:27.304 21849 21849 I Finsky  : [2] [ContentSync] job started
+12-02 16:50:27.380 21849 21860 I android.vending: Background young concurrent copying GC freed 4777KB AllocSpace bytes, 0(0B) LOS objects, 22% free, 10MB(1972KB_16KB)/13MB, 2, itvl 67.126s, cpu 25.838ms, paused 222us,41us total 26.760ms
+12-02 16:50:27.451 26002 30574 I WifiScanner: onFullResults
+12-02 16:50:28.026 21849 21860 I android.vending: Background young concurrent copying GC freed 2904KB AllocSpace bytes, 0(0B) LOS objects, 24% free, 10MB(1972KB_16KB)/13MB, 2, itvl 647.820ms, cpu 24.706ms, paused 94us,30us total 25.530ms
+12-02 16:50:28.803  6902  6910 I roid.rimet:push: Background concurrent copying GC freed 630KB AllocSpace bytes, 2(10MB) LOS objects, 58% free, 4285KB(2364KB_28KB)/10MB, 4, itvl 120.077s, cpu 63.707ms, paused 63us,46us total 64.292ms
+12-02 16:50:28.825 21849 21849 I Finsky  : [2] App states replicator found 156 unowned apps
+12-02 16:50:29.190 26002 24816 W Auth    : [TokenResponseCallback] TokenResponse failed with exception [CONTEXT service_id=343 ]
+12-02 16:50:29.190 26002 24816 W Auth    : dpaq: Failed to process request
+12-02 16:50:29.190 26002 24816 W Auth    : 	at dpax.a(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):23)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at dpes.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):15)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at dpev.b(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):22)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at dpfn.onFailed(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):13)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at m1.ik.onFailed(:com.google.android.gms.dynamite_cronetdynamite@264131035@26.41.31 (260400-0):3)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at m1.hh.run(:com.google.android.gms.dynamite_cronetdynamite@264131035@26.41.31 (260400-0):16)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at bsca.c(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):50)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at bsca.run(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):65)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at bsie.run(:com.google.android.gms@264131035@26.41.31 (260400-1002748488):8)
+12-02 16:50:29.190 26002 24816 W Auth    : 	at java.lang.Thread.run(Thread.java:1149)
+12-02 16:50:29.190 26002 24816 W Auth    : Caused by: m1.hu: Exception in CronetUrlRequest: net::ERR_TIMED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+12-02 16:50:29.190 26002 24816 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 16:50:32.522  7369  7705 W Settings: Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-02 16:50:32.815  9900 10457 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] BrowserIOThread heartbeat, pid/tid: 9900/10457, interval/index: 30s/752, ucCoreSoImplVersion: 5.12.14.0_260805183910
+12-02 16:50:32.851  9900 10480 E u4native: [InfoLevelMessage] [INFO:not_a_file.cc(0)] NetworkServiceThread heartbeat, pid/tid: 9900/10480, interval/index: 30s/751

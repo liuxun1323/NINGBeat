@@ -1,0 +1,9 @@
+﻿
+   Id ProcessName MainWindowTitle                         
+   -- ----------- ---------------                         
+10080 electron    N.I.N.G. Beat · Necessary Idol Note Game
+21088 electron                                            
+24440 electron                                            
+27080 electron                                            
+
+

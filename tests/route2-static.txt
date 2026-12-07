@@ -1,0 +1,194 @@
+================================================================================
+Route2 静态评估：官方 Phira APK「外部打开 pez」可行性
+样本：E:\NINGBeat\android\apk-base\Phira-android-arm64-v8a-v0.8.3.apk
+包名：org.flos.phira    versionName 0.8.3    versionCode 40
+minSdk 22 / targetSdk 33 / compileSdk 34
+解析工具：
+  - E:\NINGBeat\.android-sdk\build-tools\35.0.0\aapt2.exe dump xmltree --file AndroidManifest.xml
+  - E:\NINGBeat\.android-sdk\cmdline-tools\latest\bin\apkanalyzer.bat manifest print
+  两路结果一致。原始 xmltree 留存：E:\NINGBeat\tests\phira-manifest-xmltree.txt
+================================================================================
+
+一、所有 <activity> 与 intent-filter 完整清单
+--------------------------------------------------------------------------------
+
+#1  org.flos.phira.MainActivity
+    exported = true
+    launchMode = 3 (singleTask)
+    screenOrientation = 6 (sensorLandscape)
+    configChanges = 0x5a0
+    intent-filter:
+      action:  android.intent.action.MAIN
+      category: android.intent.category.LAUNCHER
+      data:    （无 scheme / host / mimeType 声明）
+
+#2  org.flos.phira.ImportActivity   （label = “导入到 Phira”）
+    exported = true
+    screenOrientation = 0 (unspecified)
+    intent-filter:
+      action:  android.intent.action.VIEW
+      category: android.intent.category.DEFAULT
+      category: android.intent.category.BROWSABLE
+      category: android.intent.category.OPENABLE
+      data:    scheme = file
+      data:    scheme = content
+      data:    mimeType = */*
+      data:    host = *
+      data:    pathPattern = .*
+
+#3  org.flos.phira.ImportRespackActivity   （label = “导入到 Phira（资源包）”）
+    exported = true
+    screenOrientation = 0 (unspecified)
+    intent-filter:
+      action:  android.intent.action.VIEW
+      category: android.intent.category.DEFAULT
+      category: android.intent.category.BROWSABLE
+      category: android.intent.category.OPENABLE
+      data:    scheme = file
+      data:    scheme = content
+      data:    mimeType = */*
+      data:    host = *
+      data:    pathPattern = .*
+
+#4  org.flos.phira.DeepLinkActivity   （label = “DeepLink”）
+    exported = true
+    screenOrientation = 0 (unspecified)
+    intent-filter (A):
+      action:  android.intent.action.VIEW
+      category: android.intent.category.DEFAULT
+      category: android.intent.category.BROWSABLE
+      data:    scheme = phira
+    intent-filter (B, autoVerify=true):
+      action:  android.intent.action.VIEW
+      category: android.intent.category.DEFAULT
+      category: android.intent.category.BROWSABLE
+      data:    scheme = https; host = phira.moe; pathPrefix = /dlink/
+      data:    scheme = http;  host = phira.moe; pathPrefix = /dlink/
+
+非 activity 组件（备查）：
+  - provider  androidx.startup.InitializationProvider  exported=false
+              authorities=org.flos.phira.androidx-startup
+  - receiver  androidx.profileinstaller.ProfileInstallReceiver  exported=true
+              permission=android.permission.DUMP
+              filter: INSTALL_PROFILE / SKIP_FILE / SAVE_PROFILE / BENCHMARK_OPERATION
+
+--------------------------------------------------------------------------------
+二、直接回答三个关键问题
+--------------------------------------------------------------------------------
+
+Q1. 主 activity 是不是 org.flos.phira.MainActivity？
+A1. 是。MainActivity 是 launcher 入口（MAIN + LAUNCHER）。但它只声明了启动入口，
+    没有任何 VIEW / data（scheme、host、mimeType）filter。
+
+Q2. MainActivity 是否声明了 VIEW + content/file scheme + 某个 mimeType？
+A2. 没有。VIEW + content/file scheme 的导入 filter 不在 MainActivity 上，而在：
+      - ImportActivity          （谱面 pez 导入）
+      - ImportRespackActivity   （资源包导入）
+    两个 filter 同构：scheme ∈ {file, content}，mimeType = */*（通配，不限类型），
+    host = *，pathPattern = .*。
+
+Q3. 「adb am start -a VIEW -d content://... -t application/zip」能不能把外部谱面
+    塞进官方 Phira？
+A3. 静态上看【可行】，但路由落点不是 MainActivity，而是 ImportActivity：
+
+    1) 系统按 VIEW + data(scheme=content, mimeType=*/*) 匹配，命中 ImportActivity；
+       ImportRespackActivity 的 filter 同构也会同时命中（谱面/资源包两个入口并列），
+       多命中时系统 Resolver 可能弹出选择，或按优先级/默认处理。
+    2) mimeType 为 */* 通配，`-t application/zip` 能被接受，不要求精确匹配 zip。
+    3) 可行命令形态：
+         # content URI（推荐，走 SAF 授权后的 URI）
+         adb shell am start -a android.intent.action.VIEW \
+             -d content://<authority>/<path> -t application/zip
+         # 本地 file 路径（需路径对目标应用全局可读）
+         adb shell am start -a android.intent.action.VIEW \
+             -d file:///sdcard/xxx.pez -t application/zip
+    4) 注意事项 / 必要条件：
+       - 若显式 `-n org.flos.phira/.MainActivity` 带 data 启动，MainActivity 不消费
+         data（无对应 filter），谱面不会被导入；要导入必须让系统路由到 ImportActivity，
+         或显式 `-n org.flos.phira/.ImportActivity`。
+       - 跨应用 content URI 必须对目标应用可读：shell 的 am start 不会自动授予
+         FLAG_GRANT_READ_URI_PERMISSION；来源若是另一应用的私有 provider，未授权会
+         打开失败。正规路径是 SAF 选取后 takePersistableUriPermission。
+       - filter 收 */* 只代表「能进入导入流程」，文件是否为合法 pez 由 Phira 自身
+         校验，无效/损坏文件会在应用内报错，不在 manifest 层拦截。
+    5) 其它入口：
+       - 资源包 → ImportRespackActivity（filter 同上）。
+       - 在线外链谱面 → DeepLinkActivity（phira://  scheme，或
+         http(s)://phira.moe/dlink/... 深度链接）。
+
+--------------------------------------------------------------------------------
+三、原始 xmltree 关键片段（摘自 phira-manifest-xmltree.txt）
+--------------------------------------------------------------------------------
+
+  E: activity (line=28)
+    A: ...:name="org.flos.phira.MainActivity"
+    A: ...:exported=true
+    A: ...:launchMode=3
+    A: ...:screenOrientation=6
+    A: ...:configChanges=0x000005a0
+      E: intent-filter (line=35)
+        E: action
+          A: ...:name="android.intent.action.MAIN"
+        E: category
+          A: ...:name="android.intent.category.LAUNCHER"
+
+  E: activity (line=41)
+    A: ...:label="导入到 Phira"
+    A: ...:name="org.flos.phira.ImportActivity"
+    A: ...:exported=true
+    A: ...:screenOrientation=0
+      E: intent-filter (line=46)
+        E: action
+          A: ...:name="android.intent.action.VIEW"
+        E: category
+          A: ...:name="android.intent.category.DEFAULT"
+        E: category
+          A: ...:name="android.intent.category.BROWSABLE"
+        E: category
+          A: ...:name="android.intent.category.OPENABLE"
+        E: data  A: ...:scheme="file"
+        E: data  A: ...:scheme="content"
+        E: data  A: ...:mimeType="*/*"
+        E: data  A: ...:pathPattern=".*"
+        E: data  A: ...:host="*"
+
+  E: activity (line=60)
+    A: ...:label="导入到 Phira（资源包）"
+    A: ...:name="org.flos.phira.ImportRespackActivity"
+    A: ...:exported=true
+    A: ...:screenOrientation=0
+      E: intent-filter (line=65)
+        E: action  A: ...:name="android.intent.action.VIEW"
+        E: category A: ...:name="android.intent.category.DEFAULT"
+        E: category A: ...:name="android.intent.category.BROWSABLE"
+        E: category A: ...:name="android.intent.category.OPENABLE"
+        E: data  A: ...:scheme="file"
+        E: data  A: ...:scheme="content"
+        E: data  A: ...:mimeType="*/*"
+        E: data  A: ...:pathPattern=".*"
+        E: data  A: ...:host="*"
+
+  E: activity (line=79)
+    A: ...:label="DeepLink"
+    A: ...:name="org.flos.phira.DeepLinkActivity"
+    A: ...:exported=true
+    A: ...:screenOrientation=0
+      E: intent-filter (line=84)
+        E: action  A: ...:name="android.intent.action.VIEW"
+        E: category A: ...:name="android.intent.category.DEFAULT"
+        E: category A: ...:name="android.intent.category.BROWSABLE"
+        E: data    A: ...:scheme="phira"
+      E: intent-filter (line=92)  autoVerify=true
+        E: action  A: ...:name="android.intent.action.VIEW"
+        E: category A: ...:name="android.intent.category.DEFAULT"
+        E: category A: ...:name="android.intent.category.BROWSABLE"
+        E: data  A: ...:scheme="https" A: ...:host="phira.moe" A: ...:pathPrefix="/dlink/"
+        E: data  A: ...:scheme="http"  A: ...:host="phira.moe" A: ...:pathPrefix="/dlink/"
+
+--------------------------------------------------------------------------------
+四、结论（一句话）
+--------------------------------------------------------------------------------
+外部打开 pez 这条路静态【通】：VIEW + content/file 由 ImportActivity（谱面）/
+ImportRespackActivity（资源包）承接，MainActivity 只是 launcher 入口、不接收 data；
+命令需带 action VIEW 与可读的 content/file URI，mimeType 任意（*/* 通配）；
+显式指定组件时用 org.flos.phira/.ImportActivity，不要用 MainActivity。

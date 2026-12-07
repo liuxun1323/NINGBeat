@@ -1,0 +1,59 @@
+--- Info.plist key fields ---
+CFBundleShortVersionString = 1.5.5
+CFBundleIdentifier = com.ningbeat.rhythm
+CFBundleExecutable = NINGBeat
+LSMinimumSystemVersion = 12.0
+binary 0.1 MB
+magic: CF FA ED FE 0C 00 00 01
+--- frameworks listing (from zip) ---
+NINGBeat.app/Contents/Frameworks/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Electron Framework
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Resources
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/_CodeSignature/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/_CodeSignature/CodeResources
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/id_FEMININE.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/id_FEMININE.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/de.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/de.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/sw_MASCULINE.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/sw_MASCULINE.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/sw_NEUTER.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/sw_NEUTER.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/ur.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/ur.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/he.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/he.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/he_NEUTER.lproj/
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/he_NEUTER.lproj/locale.pak
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/ru_NEUTER.lproj/
+--- python runtime listing (from zip) ---
+NINGBeat.app/Contents/Resources/python-runtime/bin/
+NINGBeat.app/Contents/Resources/python-runtime/bin/pydoc3.13
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/._pydoc3.13
+NINGBeat.app/Contents/Resources/python-runtime/bin/python3
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/._python3
+NINGBeat.app/Contents/Resources/python-runtime/bin/pip3.13
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/._pip3.13
+NINGBeat.app/Contents/Resources/python-runtime/bin/python
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/._python
+NINGBeat.app/Contents/Resources/python-runtime/bin/pip3
+__MACOSX/NINGBeat.app/Contents/Resources/python-runtime/bin/._pip3
+--- app resources ---
+D cuefield 0.3 MB
+D desktop-game 0.1 MB
+D node_modules 115.7 MB
+D public 0.7 MB
+D qishui-audio-decryptor 0.0 MB
+D qishui-auth-v6 0.5 MB
+D tools 0.1 MB
+package name=ning-beat version=1.5.5
+public\game\js\analysis-core.js => True
+server.js => True
+desktop-game\main-game.js => True
+dist\resources\models\htdemucs_fp16weights.onnx => False

@@ -1,0 +1,81 @@
+--- desktop-game 内容 ---
+desktop-game\chartnet-infer.py 13.4 KB
+desktop-game\game-preload.js 3.5 KB
+desktop-game\main-game.js 51.5 KB
+--- chartnet-infer.py 头部（确认模型路径假设） ---
+"""NING Beat ML 写谱 sidecar：PCM(f32 mono 22050) -> v3.6 谱面 JSON。
+
+由 Electron 主进程调用：
+  python chartnet-infer.py --pcm <file.f32> --diff normal --model <chartnet.onnx> [--out <file.json>]
+
+依赖：numpy + onnxruntime（随包 gpu-runtime 已带；无则找系统 python）。
+输出：stdout 打一行 JSON（谱面对象），日志走 stderr。
+"""
+import argparse, json, math, os, sys, time
+import numpy as np
+from scipy.ndimage import median_filter
+
+SR = 22050
+N_FFT = 1024
+HOP = 256
+N_MEL = 80
+FMIN = 20.0
+FMAX = SR / 2.0
+FT = HOP / SR
+TYPE_NAMES = ["click", "hold", "flick", "drag"]
+
+DIFF_CFG = {
+    #         th    subdiv  min_gap  max_per_sec
+    "normal": (0.46, 2,      4,       6.0),
+    "hard":   (0.36, 4,      2,       9.0),
+}
+HOLD_MIN = 0.45   # 长条短于该秒数 → 转点击
+HOLD_DRAG = 1.60  # 长条长于该秒数 → 转拖划
+
+# ---- 人声感知留白（v3.7）----
+VOCAL_SMOOTH_S = 0.50   # 人声能量包络平滑窗
+VOCAL_ACT_THR = 0.35    # 活跃阈值：p20 + 0.35*(p80-p20)
+GAP_CLOSE_S = 0.90      # 句内短间隙闭合（<0.9s 的不活跃视为句内换气，仍算人声段）
+SPIKE_OPEN_S = 0.50     # 短活跃尖刺剔除（<0.5s）
+BREATH_GAP_S = 2.20     # 人声段内不活跃 < 2.2s = 气口 → 整段留白；≥ 2.2s = 间奏 → 恢复鼓点
+DRUM_PF = 0.40          # 鼓点主导判据：pflux 高于
+DRUM_HF = 0.30          # 且 hflux 低于
+DRUM_DIFF = 0.60        # 且 pflux-hflux 差值大于（z 分数）
+
+
+def _fill_short_gaps(mask, max_gap):
+    """把短于 max_gap 的 False 段填成 True（句内换气仍算人声活跃）。"""
+    n = len(mask); out = mask.copy(); i = 0
+    while i < n:
+        if not out[i]:
+            j = i
+            while j < n and not out[j]:
+                j += 1
+            if 0 < i < n and j < n and (j - i) <= max_gap:
+                out[i:j] = True
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def _remove_short_runs(mask, max_run):
+    """把短于 max_run 的 True 段置 False（剔除误检尖刺）。"""
+    n = len(mask); out = mask.copy(); i = 0
+    while i < n:
+--- main-game.js 里 python/chartnet 调用 ---
+/* ---------------- ML 写谱共用的 Python 探测与工具 ---------------- */
+// 本机可用的 Python 解释器：随包 GPU 运行库（gpu-runtime）→ py 启动器登记的版本 → PATH 上的 python
+function pythonCandidates() {
+if (process.resourcesPath) add(path.join(process.resourcesPath, 'python-runtime', 'bin', 'python3'));
+if (!app.isPackaged) add(path.join(app.getAppPath(), 'tmp', 'chartnet-venv', 'bin', 'python3'));
+if (path.isAbsolute(dir)) add(path.join(dir, 'python3'));
+add(path.join(dir, 'python3'));
+// ① 随包 GPU 运行库：解压后放在 exe 同级 gpu-runtime\python\python.exe，零安装即用
+if (base) add(path.join(base, 'gpu-runtime', 'python', 'python.exe'));
+// 系统解释器只做兜底：扫描有 3-4s 超时，绝不允许拖住随包 python 的探测
+if (r && r.stdout) for (const line of r.stdout.split(/\r?\n/)) { const m = line.match(/([A-Za-z]:\\[^\r\n]*?python\.exe)\s*$/i); if (m) add(m[1]); }
+for (const name of ['python', 'python3']) {
+const base = path.join(app.getPath('localAppData'), 'Programs', 'Python');
+for (const d of fs.readdirSync(base)) add(path.join(base, d, 'python.exe'));
+// ① 随包 embeddable Python 3.13（gpu-runtime/python）→ 用 get-pip 装到自带 site-packages，用户零安装；

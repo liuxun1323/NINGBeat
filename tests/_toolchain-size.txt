@@ -1,0 +1,14 @@
+E:\NINGBeat\.toolchain	1,201.3 MB	11876
+E:\NINGBeat\.toolchain\mingw64	923.6 MB	11874
+--- .toolchain top ---
+D mingw64 923.6 MB
+F rustup-init.exe 14.2 MB
+F winlibs.zip 263.6 MB
+--- models/ml ---
+models\htdemucs_folded.onnx	329.1 MB
+models\htdemucs_fp16weights.onnx	157.9 MB
+ml\cache\6324.npz	16.2 MB
+ml\cache\43273.npz	14.0 MB
+ml\cache\39056.npz	9.5 MB
+ml\cache\48273.npz	9.2 MB
+ml\cache\46228.npz	9.1 MB

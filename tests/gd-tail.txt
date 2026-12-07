@@ -1,0 +1,60 @@
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MainActivity.java:97: 错误: <匿名com.ningbeat.beat.MainActivity$1>中的onReceivedError(WebView,WebResourceRequest,WebResourceError)无法覆盖WebViewClientCompat中的onReceivedError(WebView,WebResourceRequest,WebResourceError)
+            public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+                        ^
+  被覆盖的方法为final
+E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:28: 错误: MediaHandler不是抽象的, 并且未覆盖PathHandler中的抽象方法handle(String)
+public class MediaHandler implements WebViewAssetLoader.PathHandler {
+       ^
+E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:40: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:123: 错误: 不兼容的类型: ParcelFileDescriptor无法转换为AssetFileDescriptor
+        android.content.res.AssetFileDescriptor pfd = resolver.openFileDescriptor(uri, "r");
+                                                                                 ^
+E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:127: 错误: 找不到符号
+        long total = pfd.getStatSize();
+                        ^
+  符号:   方法 getStatSize()
+  位置: 类型为AssetFileDescriptor的变量 pfd
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+5 个错误
+[Incubating] Problems report is available at: file:///E:/NINGBeat/android-app/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:40: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:28: 错误: MediaHandler不是抽象的, 并且未覆盖PathHandler中的抽象方法handle(String)
+  public class MediaHandler implements WebViewAssetLoader.PathHandler {
+         ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:123: 错误: 不兼容的类型: ParcelFileDescriptor无法转换为AssetFileDescriptor
+          android.content.res.AssetFileDescriptor pfd = resolver.openFileDescriptor(uri, "r");
+                                                                                   ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MainActivity.java:97: 错误: <匿名com.ningbeat.beat.MainActivity$1>中的onReceivedError(WebView,WebResourceRequest,WebResourceError)无法覆盖WebViewClientCompat中的onReceivedError(WebView,WebResourceRequest,WebResourceError)
+              public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+                          ^
+    被覆盖的方法为final
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java:127: 错误: 找不到符号
+          long total = pfd.getStatSize();
+                          ^
+    符号:   方法 getStatSize()
+    位置: 类型为AssetFileDescriptor的变量 pfd
+  5 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 9s
+15 actionable tasks: 1 executed, 14 up-to-date

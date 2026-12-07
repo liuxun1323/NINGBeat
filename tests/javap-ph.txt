@@ -1,0 +1,4 @@
+Compiled from "WebViewAssetLoader.java"
+public interface androidx.webkit.WebViewAssetLoader$PathHandler {
+  public abstract android.webkit.WebResourceResponse handle(java.lang.String);
+}

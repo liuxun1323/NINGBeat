@@ -1,0 +1,41 @@
+﻿[3.6s] splash hidden: true
+[3.6s] refine info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[]}}
+[6.1s] login overlay: true tabs: netease,qishui,qq
+[6.1s] netease qr img: block len=2670 state: 请使用网易云音乐 App 扫码
+[6.1s] acct btn: {"hasAcct":false,"title":"登录音源账号"}
+SHOT v123-01-login-netease
+[10.2s] qishui qr img: block src=data:image/png;base64,iVBORw0KGgoAAAANSU state: 请使用抖音 / 汽水音乐 App 扫码 loading: 生成中…
+SHOT v123-01-login-qishui
+[10.9s] qq panel: block qr hidden: none status: 未登录
+SHOT v123-01-login-qq
+[11.0s] qq window open: {"ok":true,"data":true}
+[12.0s] qq window url after 1 s: https://y.qq.com/
+[12.0s] qq window info: {"ok":true,"data":{"open":true,"title":"QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！","url":"https://y.qq.com/"}}
+[12.0s] qq window close: {"ok":true,"data":true}
+[13.5s] prov-status after close: 登录窗口已关闭，未检测到登录
+[13.5s] logout btn visible (should be none if not logged): none
+[14.8s] settings: airefine true aigpu true bg custom btn true pick img/video true
+[14.8s] ai hint: 进谱前先用 Demucs 分轨（GPU 优先，8 线程），再按真实鼓点 / 人声重新对齐；首次约 1–3 分钟，之后走缓存。上次 GPU 推理失败（显存不足），已自动回退 CPU；换独显后把 GPU 开关关再开一次即可重试
+[14.8s] bg name: 🖼 test_bg.png
+SHOT v123-02-settings
+[15.5s] bg mode: custom custom layer: fx-layer on img=ok complete=true w=1440
+SHOT v123-03-bg-image
+[25.2s] cards: 30
+[27.2s] audio ready after 1 s
+[28.2s] waiting: {"ov":true,"fill":"8%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · GPU 优先 · 0%","skip":true}
+SHOT v123-05-wait-progress
+[43.5s] waiting: {"ov":true,"fill":"16%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 10% · 约 83s","skip":true}
+[58.7s] waiting: {"ov":true,"fill":"28%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 25% · 约 70s","skip":true}
+[73.9s] waiting: {"ov":true,"fill":"41%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 43% · 约 54s","skip":true}
+[89.0s] waiting: {"ov":true,"fill":"53%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 57% · 约 40s","skip":true}
+[104.2s] waiting: {"ov":true,"fill":"65%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 73% · 约 26s","skip":true}
+[119.3s] waiting: {"ov":true,"fill":"78%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 90% · 约 9s","skip":true}
+[130.7s] stage ready after 102 s
+[130.7s] cost: 103.4 s; final step: 677 个音符 · 133.91 BPM · AI 精修 ; refine info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[]}}
+[130.7s] chart (AI refined): {"version":3,"bpm":133.91,"notes":677,"refined":true,"stems":true}
+[130.7s] game bg (custom img in stage): stage-bg custom media=img
+SHOT v123-04-game-refined
+[136.6s] badge after refine: {"badge":"AI 精修谱面 ✓","desc":"已按分轨对齐：677 音符 · 133.91 BPM（鼓点/人声起音）"}
+[137.7s] 2nd start: stage after 1.0 s; chart: {"notes":677,"refined":true,"stems":{"drums":true,"vocals":true},"version":3}
+SHOT v123-07-game-cached
+ERRORS: 0 

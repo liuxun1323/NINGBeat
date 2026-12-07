@@ -1,0 +1,3 @@
+﻿t+1s CUDA 运行库已就绪（Python 3.13.7 · onnxruntime-gpu 1.22.0 · NVIDIA GeForce RTX 4060 Ti），分轨走显卡
+btn: none
+info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[],"cuda":{"ok":true,"ready":true,"python":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu-runtime\\python\\python.exe","err":"","version":"3.13.7","ort":"1.22.0","device":"NVIDIA GeForce RTX 4060 Ti"}}}

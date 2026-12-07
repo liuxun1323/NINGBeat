@@ -1,0 +1,22 @@
+{"pct": 0.05, "eta": 18.8, "mode": "cuda"}
+{"pct": 0.1, "eta": 12.1, "mode": "cuda"}
+{"pct": 0.15, "eta": 9.7, "mode": "cuda"}
+{"pct": 0.2, "eta": 8.2, "mode": "cuda"}
+{"pct": 0.25, "eta": 7.3, "mode": "cuda"}
+{"pct": 0.3, "eta": 6.5, "mode": "cuda"}
+{"pct": 0.35, "eta": 5.8, "mode": "cuda"}
+{"pct": 0.4, "eta": 5.3, "mode": "cuda"}
+{"pct": 0.45, "eta": 4.7, "mode": "cuda"}
+{"pct": 0.5, "eta": 4.2, "mode": "cuda"}
+{"pct": 0.55, "eta": 3.7, "mode": "cuda"}
+{"pct": 0.6, "eta": 3.3, "mode": "cuda"}
+{"pct": 0.65, "eta": 2.9, "mode": "cuda"}
+{"pct": 0.7, "eta": 2.4, "mode": "cuda"}
+{"pct": 0.75, "eta": 2.0, "mode": "cuda"}
+{"pct": 0.8, "eta": 1.6, "mode": "cuda"}
+{"pct": 0.85, "eta": 1.2, "mode": "cuda"}
+{"pct": 0.9, "eta": 0.8, "mode": "cuda"}
+{"pct": 0.95, "eta": 0.4, "mode": "cuda"}
+{"pct": 1.0, "eta": 0.0, "mode": "cuda"}
+{"done": true, "elapsed": 8363, "mode": "cuda", "samples": 4321800, "sr": 22050, "rtf": 0.043}
+elapsed_total=17.3211876 s

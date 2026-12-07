@@ -1,0 +1,6 @@
+﻿3: + ... hira-main'; & cargo build --target aarch64-linux-android -p getrandom ...
+6:     + FullyQualifiedErrorId : NativeCommandError
+24: error: There are multiple `getrandom` packages in your project, and the specification `getrandom` is ambiguous.
+26:   getrandom@0.2.17
+27:   getrandom@0.3.4
+28:   getrandom@0.4.2

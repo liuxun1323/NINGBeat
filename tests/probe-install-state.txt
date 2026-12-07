@@ -1,0 +1,18 @@
+== installed com.ningbeat.beat ==
+codePath=/data/app/~~EbZldr1b_iRhzdqODDBGbg==/com.ningbeat.beat-HZcfqLnBWP6N1r64qcSRKA==
+versionName=1.0
+lastUpdateTime=2026-12-02 18:23:14
+pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+firstInstallTime=2026-12-02 15:30:42
+firstInstallTime=2026-12-02 15:30:42
+firstInstallTime=2026-12-02 15:30:42
+
+== external APK signer ==
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 1c9ea3e0057e09811fc5ba259e0cd6fbdb6038a69d7ee08e8d0096361a67dbb0
+Signer #1 certificate SHA-1 digest: c30e97f96aeea709687d891de246ff6fbe461536
+Signer #1 certificate MD5 digest: dd1ead320512e1c2ec9d2195eeca6cc2
+
+== installed app signer (via dumpsys) ==
+signatures=PackageSignatures{b4546 version:2, signatures:[b3bcd9f0], past signatures:[]}

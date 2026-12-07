@@ -1,0 +1,5 @@
+Remove-Item: E:\NINGBeat\android-app\copy-assets.ps1:12
+Line |
+  12 |  … e-Object { $_.Name -ne "www" } | Remove-Item -Recurse -Force# 2. 同步 P …
+     |                                                          ~~~~~~~
+     | A parameter cannot be found that matches parameter name 'Force#'.

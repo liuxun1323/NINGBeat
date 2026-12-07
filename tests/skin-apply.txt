@@ -1,0 +1,38 @@
+﻿repo:
+click.ogg
+click.png
+click_mh.png
+drag.ogg
+drag.png
+drag_mh.png
+flick.ogg
+flick.png
+flick_mh.png
+hit_fx.png
+hold.png
+hold_mh.png
+info.yml
+respack:
+click.ogg
+click.png
+click_mh.png
+drag.ogg
+drag.png
+drag_mh.png
+flick.ogg
+flick.png
+flick_mh.png
+hit_fx.png
+hold.png
+hold_mh.png
+info.yml
+sounds:
+button.ogg 5321 03/27/2023 22:05:18
+button_large.ogg 15880 03/27/2023 22:05:18
+cali.ogg 34007 03/27/2023 22:05:18
+cali_hit.ogg 7718 03/27/2023 22:05:18
+click.ogg 11126 06/03/2023 20:12:34
+drag.ogg 16000 06/03/2023 19:46:14
+ending.ogg 1080956 07/24/2026 17:26:05
+flick.ogg 17039 06/03/2023 19:58:22
+switch.ogg 4192 03/27/2023 22:05:18

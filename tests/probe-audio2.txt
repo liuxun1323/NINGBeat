@@ -1,0 +1,6 @@
+== devices
+List of devices attached
+
+== tags check
+E:\NINGBeat\tests\sample.mp3 head=49443304000000000023 tailHex=555555
+E:\NINGBeat\tests\out-chart\7509410307467324.mp3 head=fffbe404000ff0000069 tailHex=555555

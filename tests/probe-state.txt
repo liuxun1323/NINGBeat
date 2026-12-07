@@ -1,0 +1,17 @@
+== mobile-www tree
+__probe.html	649	15:38:41
+home.css	14693	15:36:38
+home.js	25271	15:36:03
+index.html	6630	15:34:26
+assets\stage-bg.jpg	257195	22:44:38
+js\qq-api.js	34267	15:38:44
+== shots phone-c-*
+phone-c-home-1920.png	1313735	2026/12/3 15:30:07
+phone-c-home.png	1564976	2026/12/3 15:29:49
+phone-c-mineradio.png	1693747	2026/12/3 15:30:04
+phone-c-phira.png	1959736	2026/12/3 15:30:01
+== qq-api / tests
+E:\NINGBeat\mobile-www\js\qq-api.js => True
+E:\NINGBeat\tests\qq-port-test.js => False
+E:\NINGBeat\tests\qq-port-result.txt => False
+E:\NINGBeat\tests\qq-dev-relay.js => True

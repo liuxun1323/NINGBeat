@@ -1,0 +1,9 @@
+report 2026/12/3 16:43:22 34032B
+AI-CONTEXT.md 2026/12/3 16:55:16 11943B
+PROJECT-STATE.json 2026/12/3 16:55:31 9525B
+README-FIRST.md 2026/12/3 16:56:01 2780B
+--- apks on disk ---
+android-app\app\build\outputs\apk\debug\app-debug.apk	68.7 MB	12-03 21:04
+tests\ext-apk\ext.apk	59.3 MB	12-03 18:24
+tests\device-base.apk\base.apk	60.0 MB	12-02 18:16
+tests\ref-flos.apk	57.7 MB	12-02 17:20

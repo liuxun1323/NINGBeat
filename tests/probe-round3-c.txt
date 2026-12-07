@@ -1,0 +1,23 @@
+===== 关键下载源可达性 =====
+https://dl.google.com/android/repository/repository2-3.xml                     200
+https://dl.google.com/android/repository/sys-img/google_apis/x86_64-35_r09.zip 200
+https://mirrors.tuna.tsinghua.edu.cn/rustup/                                   200
+https://maven.aliyun.com/repository/public/                                    FAIL Response status code does not indicate success: 404 (Not Found).
+https://repo1.maven.org/maven2/                                                200
+https://pypi.tuna.tsinghua.edu.cn/simple/                                      200
+https://mirrors.aliyun.com/                                                    FAIL Operation is not valid due to the current state of the object.
+https://registry.npmmirror.com/                                                200
+
+===== 可选功能逐项 =====
+Microsoft-Hyper-V-All            Disabled
+HypervisorPlatform               Disabled
+VirtualMachinePlatform           Disabled
+
+===== 是否管理员 =====
+IsAdmin = True
+
+===== pip / npm =====
+pip    MISSING
+npm    C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\npm.ps1
+node   C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\node\node.exe
+git    MISSING

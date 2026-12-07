@@ -1,0 +1,29 @@
+N.I.N.G. BEAT · 粒子背景（#bg-particles）性能实测
+生成时间: 2026/12/3 16:36:57
+环境: 本机无头 Edge (C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe), --headless=new; 页面 mobile-www/index.html?static=1
+目标: 稳定 ≥55fps, 单帧 <8ms; DPR 上限 2; 初始 1200, 自适应下限 300
+口径: 无头 Edge 的 rAF 无垂直同步封顶, fps 读数偏高(不代表真机刷新率); 瓶颈判断以 avgFrameMs(单帧耗时) 为准, 目标 <8ms。
+
+[1] 视口 924×416, force-device-scale-factor=2.6
+  页面上报: innerWidth=901 innerHeight=325 devicePixelRatio=2.5999999046325684
+  canvas 背衬: 1802×650 (CSS 901px × 325px)
+  fps: 240
+  avgFrameMs: 0.57 ms
+  count: 1200
+  dpr(模块封顶后): 2
+  结论: 达标（fps≥55 且单帧≤8ms）
+  截图: tests/shots/phone-c-home-particles.png
+
+[2] 视口 1920×1080, force-device-scale-factor=1
+  页面上报: innerWidth=1896 innerHeight=988 devicePixelRatio=1
+  canvas 背衬: 1896×988 (CSS 1896px × 988px)
+  fps: 240
+  avgFrameMs: 0.55 ms
+  count: 1200
+  dpr(模块封顶后): 1
+  结论: 达标（fps≥55 且单帧≤8ms）
+  截图: tests/shots/phone-c-home-particles-1920.png
+
+说明:
+  [1] 达标: 帧率与单帧耗时均在目标内。
+  [2] 达标: 帧率与单帧耗时均在目标内。

@@ -1,0 +1,13 @@
+﻿{
+  "opened": "sheet",
+  "song": "{\"name\":\"\",\"startDisabled\":true}",
+  "startReady": false,
+  "phiraRunning": true,
+  "shotInGame": "E:\\NINGBeat\\tests\\shots\\flow-ingame.png 1440x900",
+  "view": "phira-mode",
+  "child": "MINIQUADAPP|NING Beat Game\r\nChrome_RenderWidgetHostHWND|Chrome Legacy Window\r\nIntermediate D3D Window|",
+  "afterEscRunning": false,
+  "afterEscView": "{\"phira\":false,\"view\":\"\"}",
+  "shotAfter": "E:\\NINGBeat\\tests\\shots\\flow-after-esc.png 1440x900",
+  "childAfter": "Chrome_RenderWidgetHostHWND|Chrome Legacy Window\r\nIntermediate D3D Window|"
+}

@@ -1,0 +1,247 @@
+{
+   "bpm" : [
+      {
+         "bpm" : 126.0,
+         "time" : [ 0, 0, 1 ]
+      }
+   ],
+   "effects" : [
+      {
+         "end" : [ 153, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 153, 1, 4 ]
+      },
+      {
+         "end" : [ 154, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 154, 1, 4 ]
+      },
+      {
+         "end" : [ 155, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "chromatic",
+         "start" : [ 155, 1, 4 ]
+      },
+      {
+         "end" : [ 83, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 82, 3, 4 ]
+      },
+      {
+         "end" : [ 255, 0, 1 ],
+         "global" : false,
+         "line" : 1,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 254, 3, 4 ]
+      },
+      {
+         "end" : [ 354, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 353, 3, 4 ]
+      },
+      {
+         "end" : [ 172, 1, 4 ],
+         "global" : false,
+         "line" : 25,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 171, 3, 4 ]
+      },
+      {
+         "end" : [ 244, 0, 1 ],
+         "global" : false,
+         "line" : 25,
+         "order" : 0,
+         "shader" : "glitch",
+         "start" : [ 243, 0, 1 ]
+      },
+      {
+         "end" : [ 118, 1, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "grayscale",
+         "start" : [ 117, 3, 4 ]
+      },
+      {
+         "end" : [ 122, 1, 4 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "grayscale",
+         "start" : [ 121, 3, 4 ]
+      },
+      {
+         "end" : [ 92, 0, 1 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 91, 3, 4 ]
+      },
+      {
+         "end" : [ 93, 0, 1 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 92, 3, 4 ]
+      },
+      {
+         "end" : [ 152, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 152, 1, 4 ]
+      },
+      {
+         "end" : [ 319, 1, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 319, 0, 1 ]
+      },
+      {
+         "end" : [ 320, 3, 4 ],
+         "global" : false,
+         "line" : 0,
+         "order" : 0,
+         "shader" : "radialBlur",
+         "start" : [ 320, 1, 2 ]
+      },
+      {
+         "end" : [ 3, 0, 1 ],
+         "global" : false,
+         "line" : 22,
+         "order" : 0,
+         "shader" : "vignette",
+         "start" : [ 1, 0, 1 ],
+         "vars" : {
+            "extend" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.25,
+                  "endTime" : [ 3, 0, 1 ],
+                  "start" : 0.25,
+                  "startTime" : [ 1, 0, 1 ]
+               }
+            ],
+            "radius" : [
+               {
+                  "easingType" : 1,
+                  "end" : 15.0,
+                  "endTime" : [ 3, 0, 1 ],
+                  "start" : 10.0,
+                  "startTime" : [ 1, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 358, 0, 1 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "vignette",
+         "start" : [ 357, 3, 4 ]
+      },
+      {
+         "end" : [ 358, 1, 2 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "vignette",
+         "start" : [ 358, 1, 4 ]
+      },
+      {
+         "clone" : true,
+         "end" : [ 118, 1, 2 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "circleBlur",
+         "start" : [ 118, 1, 4 ]
+      },
+      {
+         "clone" : true,
+         "end" : [ 122, 1, 2 ],
+         "global" : false,
+         "line" : 23,
+         "order" : 0,
+         "shader" : "circleBlur",
+         "start" : [ 122, 1, 4 ]
+      },
+      {
+         "end" : [ 3, 0, 1 ],
+         "global" : false,
+         "line" : 21,
+         "order" : 0,
+         "shader" : "/kaleidoscope_pr.glsl",
+         "start" : [ 1, 0, 1 ],
+         "vars" : {
+            "segments" : [
+               {
+                  "easingType" : 1,
+                  "end" : 6.0,
+                  "endTime" : [ 3, 0, 1 ],
+                  "start" : 6.0,
+                  "startTime" : [ 1, 0, 1 ]
+               }
+            ]
+         }
+      },
+      {
+         "end" : [ 3, 1, 2 ],
+         "global" : false,
+         "line" : 21,
+         "order" : 0,
+         "shader" : "/kaleidoscope_pr.glsl",
+         "start" : [ 3, 0, 1 ]
+      },
+      {
+         "end" : [ 252, 1, 4 ],
+         "global" : false,
+         "line" : 25,
+         "order" : 0,
+         "shader" : "/neon_pr.glsl",
+         "start" : [ 251, 3, 4 ],
+         "vars" : {
+            "color" : [
+               {
+                  "easingType" : 1,
+                  "end" : [ 255, 255, 255, 255 ],
+                  "endTime" : [ 252, 1, 4 ],
+                  "start" : [ 255, 255, 255, 255 ],
+                  "startTime" : [ 251, 3, 4 ]
+               }
+            ],
+            "threshold" : [
+               {
+                  "easingType" : 1,
+                  "end" : 0.89999997615814209,
+                  "endTime" : [ 252, 1, 4 ],
+                  "start" : 0.89999997615814209,
+                  "startTime" : [ 251, 3, 4 ]
+               }
+            ]
+         }
+      }
+   ]
+}

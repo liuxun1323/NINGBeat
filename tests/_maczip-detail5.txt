@@ -1,0 +1,27 @@
+--- Demucs 模型在哪 ---
+--- python site-packages 关键包 ---
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/entry_points.txt
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/INSTALLER
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/METADATA
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/RECORD
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/REQUESTED
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/top_level.txt
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime-1.32.0.dist-info/WHEEL
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/__init__.py
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/backend/
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/backend/__init__.py
+--- app 根文件 ---
+NINGBeat.app/Contents/Resources/app/
+NINGBeat.app/Contents/Resources/app/qishui-qr-login.js
+NINGBeat.app/Contents/Resources/app/LICENSE
+NINGBeat.app/Contents/Resources/app/qishui-api.js
+NINGBeat.app/Contents/Resources/app/server.js
+NINGBeat.app/Contents/Resources/app/dj-analyzer.js
+NINGBeat.app/Contents/Resources/app/kugou-api.js
+NINGBeat.app/Contents/Resources/app/spotify-api.js
+NINGBeat.app/Contents/Resources/app/package.json
+NINGBeat.app/Contents/Resources/app/qishui-auth-v6.js
+NINGBeat.app/Contents/Resources/app/qq-vip-api.js
+NINGBeat.app/Contents/Resources/app/NOTICE.md

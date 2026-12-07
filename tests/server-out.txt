@@ -1,0 +1,48 @@
+======================================================
+ 粒子音乐可视化 v2  →  http://localhost:3999
+ 登录态: 未登录
+======================================================
+[Search] Ditto limit: 1 offset: 0
+[Search] Ditto NewJeans limit: 8 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00OumgxSfy9S2Yp-Ensqbxs-gh9CQ0AAAGiMrSYkw; Max-Age=315360000; Expires=Fri, 28 Nov 2036 17:43:46 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 
+[Search] Ditto NewJeans limit: 8 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00O4Y0-yxCd_U_dMEzlisLhOmIufCIAAAGiMrg1LQ; Max-Age=315360000; Expires=Fri, 28 Nov 2036 17:47:42 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 
+[Search] Ditto NewJeans limit: 8 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00OGXRAObsJ3RCJI05MjIMVyf3TOrIAAAGiMrjYWw; Max-Age=315360000; Expires=Fri, 28 Nov 2036 17:48:24 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 
+[Search] Ditto NewJeans limit: 8 offset: 0
+[SongUrl] id: 2676664123 logged-in: false
+[ERR] {
+  status: 400,
+  body: { code: -460, message: '检测到您的网络环境存在风险，请稍后再试' },
+  cookie: [
+    'NMTID=00ONvRTqGvCm9lZ2kbHrq44KHrsegAAAAGiMsGshw; Max-Age=315360000; Expires=Fri, 28 Nov 2036 17:58:03 GMT; Path=/;'
+  ]
+}
+[SongUrl] hires -> OK 
+[Search] Ditto Areia Remix NewJeans limit: 5 offset: 0
+[Search] Ditto Areia Remix NewJeans limit: 5 offset: 0
+[QQSearch] Whiplash aespa limit: 6 offset: 0

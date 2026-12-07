@@ -1,0 +1,20 @@
+﻿--- pair wrong code
+status=401 Unauthorized
+--- pair right code
+status=0
+--- check no cookie
+status=401
+--- index.html no cookie
+status=403
+--- index.html with cookie
+status=403
+--- app.js/app.css with cookie
+/game/js/app.js status=403
+/game/app.css status=403
+/game/js/android-bridge.js status=403
+/api/search?keywords=aespa&limit=3 status=403
+/api/pair/check status=401
+--- header X-NB-Pair
+status=200
+--- pair info (loopback)
+{"enabled":true,"port":23333,"pairCode":"284108","ips":["192.168.0.194"],"devices":[{"ip":"192.168.0.194","ua":"Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.19041.3031","at":1796197053447}]}

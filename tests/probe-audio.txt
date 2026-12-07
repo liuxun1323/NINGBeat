@@ -1,0 +1,24 @@
+== E:\NINGBeat mp3/m4a/flac/wav (top 30)
+E:\NINGBeat\tests\stems-ditto-25\vocals.wav	34664492
+E:\NINGBeat\tests\stems-ditto-25\drums.wav	34664492
+E:\NINGBeat\tests\stems-ditto\vocals.wav	34664492
+E:\NINGBeat\tests\stems-ditto\drums.wav	34664492
+E:\NINGBeat\.phira-ref\phira-main\target\release\data\charts\custom\whiplash\7509410307467324.mp3	7481280
+E:\NINGBeat\tests\out-chart\7509410307467324.mp3	7481280
+E:\NINGBeat\tests\phira-whiplash\7509410307467324.mp3	7481280
+E:\NINGBeat\tests\pez-sample\audio-mx5uc4ud.wav	5760044
+E:\NINGBeat\tests\sample.mp3	4717758
+E:\NINGBeat\tests\chart-sample\pez\32916\32341255.mp3	4014663
+E:\NINGBeat\tests\short-12s.wav	1058444
+E:\NINGBeat\tests\whiplash.mp3	480813
+E:\NINGBeat\tests\phira-export-out\song.wav	88244
+E:\NINGBeat\.phira-ref\phira-main\target\release\data\charts\custom\testnormal\song.wav	88244
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\test\audiodata\pluck-pcm32.wav	26598
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\test\audiodata\pluck-pcm24.wav	19984
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\test\audiodata\pluck-pcm16.wav	13370
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\test\audiodata\pluck-pcm8.wav	6756
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\test\sndhdrdata\sndhdr.wav	64
+== Music folders
+exists C:\Users\Administrator\Music
+exists D:\
+exists E:\

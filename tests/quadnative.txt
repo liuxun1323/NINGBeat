@@ -1,0 +1,16 @@
+﻿C:\Users\Administrator\.cargo\git\checkouts\prpr-miniquad-43823a28bf246e16\138679c\java\QuadNative.java
+
+Name              
+----              
+add_locale_lang.sh
+generate_icon.py  
+
+
+
+
+Name           
+----           
+auto-offset-cli
+
+
+

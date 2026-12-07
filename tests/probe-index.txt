@@ -1,0 +1,48 @@
+55: <span class="win-divider nb-desktop-only"></span>
+56: <button class="win-btn nb-desktop-only" id="win-min" title="最小化"><svg viewBox="0 0 12 12"><path d="M2 6h8" stroke="currentColor" stroke-width="1.2"/></svg></button>
+57: <button class="win-btn nb-desktop-only" id="win-max" title="最大化"><svg viewBox="0 0 12 12"><rect x="2.4" y="2.4" width="7.2" height="7.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+58: <button class="win-btn close nb-desktop-only" id="win-close" title="关闭"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.2"/></svg></button>
+66: <section class="view is-active" id="view-home">
+146: <button class="mini nb-desktop-only" id="memo-add-photo">+ 照片</button>
+182: <button class="btn primary nb-desktop-only" id="btn-import-files">导入文件</button>
+183: <button class="btn ghost nb-desktop-only" id="btn-import-folder">导入文件夹</button>
+184: <button class="btn ghost nb-desktop-only" id="btn-rescan">重新扫描</button>
+243: <canvas id="stage"></canvas>
+303: <div class="overlay" id="ov-song">
+326: <button class="btn ghost lg nb-desktop-only" id="btn-import-chart">导入曲谱</button>
+329: <button class="mini wide nb-desktop-only" id="btn-phira-chart">Phira 谱面库 · 搜现成谱面</button>
+346: <button class="btn ghost lg nb-desktop-only" id="btn-chart-local">选择本地谱面文件</button>
+457: <button class="btn primary nb-desktop-only" id="btn-qq-window">打开 QQ 音乐登录窗口</button>
+509: <div class="set-ctl seg" id="set-fullscreen"><button data-v="off" class="active">窗口</button><button data-v="on">全屏</button></div>
+514: <select id="set-resolution">
+524: <div class="set-ctl seg" id="set-fps"><button data-v="0">不限</button><button data-v="60">60</button><button data-v="120" class="active">120</button><button data-v="144">144</button></div>
+528: <div class="set-ctl"><input type="range" id="set-bright" min="20" max="120" step="1" /><b id="set-bright-v">70</b></div>
+532: <div class="set-ctl seg" id="set-coverfx"><button data-v="on">开</button><button data-v="off" class="active">关</button></div>
+538: <div class="set-ctl theme-swatches" id="set-accent">
+544: <input type="color" id="set-accent-custom" value="#00F5D4" />
+549: <div class="set-ctl seg" id="set-bgmode">
+557: <div class="set-row nb-desktop-only">
+568: <div class="set-ctl"><input type="range" id="set-pdensity" min="0.2" max="2" step="0.1" /><b id="set-pdensity-v">1.0</b></div>
+572: <div class="set-ctl"><input type="range" id="set-pspeed" min="0.2" max="2.5" step="0.1" /><b id="set-pspeed-v">1.0</b></div>
+578: <div class="set-ctl"><input type="range" id="set-vol-music" min="0" max="1" step="0.02" /><b id="set-vol-music-v">90%</b></div>
+582: <div class="set-ctl"><input type="range" id="set-vol-sfx" min="0" max="1" step="0.02" /><b id="set-vol-sfx-v">80%</b></div>
+586: <div class="set-ctl seg" id="set-sfxstyle"><button data-v="off">关</button><button data-v="minimal" class="active">简约</button><button data-v="crisp">清脆</button></div>
+590: <div class="set-row nb-desktop-only">
+592: <div class="set-ctl seg" id="set-airefine"><button data-v="on" class="active">开</button><button data-v="off">关</button></div>
+596: <div class="set-ctl seg" id="set-autoplay"><button data-v="off" class="active">关</button><button data-v="on">开</button></div>
+598: <div class="set-row nb-desktop-only">
+600: <div class="set-ctl seg" id="set-aigpu"><button data-v="off">关</button><button data-v="on" class="active">开</button></div>
+602: <div class="set-row nb-desktop-only">
+610: <div class="set-ctl"><button class="mini" data-off="-10">−</button><b id="set-offset">0 ms</b><button class="mini" data-off="10">+</button></div>
+614: <div class="set-ctl"><input type="range" id="set-speed" min="0.8" max="2.6" step="0.05" /><b id="set-speed-v">1.30</b></div>
+618: <div class="set-ctl seg" id="set-strict">
+624: <div class="set-ctl seg" id="set-fail"><button data-v="on" class="active">开启</button><button data-v="off">关闭</button></div>
+636: <div class="set-ctl seg" id="set-lan"><button data-v="off" class="active">关</button><button data-v="on">开</button></div>
+671: <script src="js/analysis-core.js"></script>
+672: <script src="js/chart-import.js"></script>
+673: <script src="js/api.js"></script>
+674: <script src="js/lrc.js"></script>
+675: <script src="js/bgfx.js"></script>
+676: <script src="js/engine.js"></script>
+677: <script src="js/android-bridge.js"></script>
+678: <script src="js/app.js"></script>

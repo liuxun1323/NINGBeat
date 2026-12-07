@@ -1,0 +1,37 @@
+size 265.2 MB
+NINGBeat.app/
+NINGBeat.app/Contents/
+NINGBeat.app/Contents/_CodeSignature/
+NINGBeat.app/Contents/_CodeSignature/CodeResources
+__MACOSX/
+__MACOSX/NINGBeat.app/
+__MACOSX/NINGBeat.app/Contents/
+__MACOSX/NINGBeat.app/Contents/_CodeSignature/
+__MACOSX/NINGBeat.app/Contents/_CodeSignature/._CodeResources
+__MACOSX/NINGBeat.app/Contents/.__CodeSignature
+NINGBeat.app/Contents/MacOS/
+NINGBeat.app/Contents/MacOS/NINGBeat
+__MACOSX/NINGBeat.app/Contents/MacOS/
+__MACOSX/NINGBeat.app/Contents/MacOS/._NINGBeat
+__MACOSX/NINGBeat.app/Contents/._MacOS
+NINGBeat.app/Contents/Resources/
+NINGBeat.app/Contents/Resources/electron.icns
+__MACOSX/NINGBeat.app/Contents/Resources/
+__MACOSX/NINGBeat.app/Contents/Resources/._electron.icns
+NINGBeat.app/Contents/Resources/app/
+NINGBeat.app/Contents/Resources/app/desktop-game/
+NINGBeat.app/Contents/Resources/app/desktop-game/main-game.js
+__MACOSX/NINGBeat.app/Contents/Resources/app/
+__MACOSX/NINGBeat.app/Contents/Resources/app/desktop-game/
+__MACOSX/NINGBeat.app/Contents/Resources/app/desktop-game/._main-game.js
+NINGBeat.app/Contents/Resources/app/desktop-game/game-preload.js
+__MACOSX/NINGBeat.app/Contents/Resources/app/desktop-game/._game-preload.js
+NINGBeat.app/Contents/Resources/app/desktop-game/chartnet-infer.py
+__MACOSX/NINGBeat.app/Contents/Resources/app/desktop-game/._chartnet-infer.py
+__MACOSX/NINGBeat.app/Contents/Resources/app/._desktop-game
+NINGBeat.app/Contents/Resources/app/qishui-qr-login.js
+__MACOSX/NINGBeat.app/Contents/Resources/app/._qishui-qr-login.js
+NINGBeat.app/Contents/Resources/app/tools/
+NINGBeat.app/Contents/Resources/app/tools/make-hitfx.js
+__MACOSX/NINGBeat.app/Contents/Resources/app/tools/
+total entries 18222

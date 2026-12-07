@@ -1,0 +1,5 @@
+--------- beginning of main
+12-02 15:33:22.932 23573 23695 I chromium: [1202/153322.931951:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+12-02 15:33:22.932 23573 23695 I chromium: [1202/153322.932674:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+12-02 15:33:22.969 23573 23573 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:143] HTTP Cache size is: 20971520
+12-02 15:33:23.486 23764 23764 E chromium: [1202/153323.486107:ERROR:android_webview/nonembedded/component_updater/aw_component_update_service.cc:286] No directory found for component llkgjffcdpffmhiakmfcdcblohccpfmo

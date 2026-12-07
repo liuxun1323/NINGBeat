@@ -1,0 +1,15 @@
+﻿List of devices attached
+10AE3M03EZ005KZ	device
+
+
+--- foreground
+
+    topResumedActivity=ActivityRecord{17079379 u0 com.ningbeat.beat/.MainActivity t15712 d0}
+
+
+
+shot bytes=658981
+--- wm size
+Physical size: 1080x2400
+
+logcat matched lines=17

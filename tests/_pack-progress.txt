@@ -1,0 +1,40 @@
+zip NINGBeat-handoff-20261203.zip 266.6 MB 2026/12/3 16:43:40
+--- stage composition ---
+.phira-ref	14.6 MB	689
+.toolchain	0.4 MB	127
+android	244.0 MB	10
+android-app	64.7 MB	131
+desktop	0.7 MB	15
+desktop-game	0.1 MB	5
+dist	119.5 MB	2
+docs	1.2 MB	14
+mobile-www	0.4 MB	9
+phira-skin	0.3 MB	10
+phira-skin-xia	3.1 MB	13
+public	7.7 MB	134
+scripts	0.8 MB	21
+tests	492.3 MB	1917
+tools	0.1 MB	14
+.qishui-qr-login.json	0.0 MB
+使用说明.txt	0.0 MB
+CHANGELOG.md	0.0 MB
+dj-analyzer.js	0.0 MB
+electron-builder.internal-beta.json	0.0 MB
+kugou-api.js	0.1 MB
+NOTICE.md	0.0 MB
+package-lock.json	0.2 MB
+package.json	0.0 MB
+PRIVACY.md	0.0 MB
+probe.txt	0.0 MB
+probe2.txt	0.0 MB
+qishui-api.js	0.1 MB
+qishui-auth-v6.js	0.0 MB
+qishui-qr-login.js	0.0 MB
+qq-vip-api.js	0.0 MB
+quick-check.bat	0.0 MB
+README.md	0.0 MB
+RELEASE.md	0.0 MB
+SECURITY.md	0.0 MB
+server.js	0.3 MB
+spotify-api.js	0.1 MB
+start-mineradio.bat	0.0 MB

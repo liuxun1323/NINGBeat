@@ -1,0 +1,17 @@
+ffmpeg => NOT FOUND
+ffprobe => NOT FOUND
+== Music dir
+C:\Users\Administrator\Music\战斗开始.m4a	57846
+C:\Users\Administrator\Music\aespa - LEMONADE.mp3	7482494
+C:\Users\Administrator\Music\aespa-whiplash.mp3	7333762
+C:\Users\Administrator\Music\M5000031tl621GvDhs.mp3	2933079
+C:\Users\Administrator\Music\音频\【穿越火线cf】生化模式倒计时-生化10秒倒计时声音-ten_爱给网_aigei_com.mp3	190054
+C:\Users\Administrator\Music\音频\7635134840974773029.mp3	302414
+C:\Users\Administrator\Music\音频\炸弹已安放.m4a	32749
+C:\Users\Administrator\Music\音频\among-us-role-reveal-sound.mp3	99894
+C:\Users\Administrator\Music\音频\baby-laughing-meme.mp3	106507
+C:\Users\Administrator\Music\音频\cat-laugh-meme-1.mp3	58233
+C:\Users\Administrator\Music\音频\galaxy-meme.mp3	303744
+C:\Users\Administrator\Music\音频\metal-pipe-clang.mp3	45694
+== node
+v22.23.2

@@ -1,0 +1,9 @@
+name: "霞"
+author: XingLuELEC
+description: 使用时记得标注作者哦~（打击音效来自：小赵同学；发布二创前请获得本人（星鹿ELEC）的同意，感谢汐酱起的名字喵）
+hitFx: [8, 8]
+holdAtlas: [50, 50]
+holdAtlasMH: [200, 200]
+hitFxScale: 0.9
+colorPerfect: 0xFFDF99
+colorGood: 0x9CA2C9

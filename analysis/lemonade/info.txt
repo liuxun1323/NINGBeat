@@ -1,0 +1,10 @@
+#
+Name: LEMONADE
+Path: 53034797
+Song: 53034797.ogg
+Picture: 53034797.png
+Chart: 53034797.json
+Level: 4K Normal Lv.21
+Composer: aespa\Zedd
+Charter: Mizukiri
+Illustrator: Convert by MVP

@@ -1,0 +1,31 @@
+== devices -l
+List of devices attached
+
+== start-server
+== devices after
+List of devices attached
+
+== www dir
+E:\NINGBeat\android-app\app\src\main\assets\www\app.css	63911
+E:\NINGBeat\android-app\app\src\main\assets\www\index.html	34130
+E:\NINGBeat\android-app\app\src\main\assets\www\assets\cover-default.jpg	108395
+E:\NINGBeat\android-app\app\src\main\assets\www\assets\stage-bg.jpg	257195
+E:\NINGBeat\android-app\app\src\main\assets\www\js\analysis-core.js	58026
+E:\NINGBeat\android-app\app\src\main\assets\www\js\analysis-worker.js	852
+E:\NINGBeat\android-app\app\src\main\assets\www\js\android-bridge.js	13585
+E:\NINGBeat\android-app\app\src\main\assets\www\js\api.js	7012
+E:\NINGBeat\android-app\app\src\main\assets\www\js\app.js	115175
+E:\NINGBeat\android-app\app\src\main\assets\www\js\bgfx.js	6100
+E:\NINGBeat\android-app\app\src\main\assets\www\js\chart-import.js	8253
+E:\NINGBeat\android-app\app\src\main\assets\www\js\engine.js	47004
+E:\NINGBeat\android-app\app\src\main\assets\www\js\lrc.js	2316
+== public/game mtime
+analysis-core.js	58628	2026/12/3 15:10:29
+analysis-worker.js	852	2026/12/2 2:09:24
+android-bridge.js	13585	2026/12/2 16:11:04
+api.js	7012	2026/12/2 3:35:10
+app.js	115175	2026/12/2 19:57:42
+bgfx.js	6100	2026/12/2 0:02:28
+chart-import.js	8253	2026/12/2 7:51:13
+engine.js	47004	2026/12/2 7:38:52
+lrc.js	2316	2026/12/1 22:42:29

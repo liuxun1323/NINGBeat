@@ -1,0 +1,5 @@
+﻿
+    topResumedActivity=ActivityRecord{25148575 u0 com.ss.android.ugc.aweme/.detail.ui.DetailActivity t15678 d0}
+  ResumedActivity: ActivityRecord{25148575 u0 com.ss.android.ugc.aweme/.detail.ui.DetailActivity t15678 d0}
+
+

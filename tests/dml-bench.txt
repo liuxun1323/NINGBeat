@@ -1,0 +1,25 @@
+﻿node.exe : [1;31m2026-12-02 03:54:42.6378290 [E:onnxruntime:, sequential_executor.cc:677 onnxruntime::ExecuteKernel] N
+on-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\
+onnxruntime\core\providers\dml\DmlExecutionProvider\src\DmlGraphFusionHelper.cpp(1068)\onnxruntime.dll!00007FFA12B42676
+: (caller: 00007FFA12BC5F5F) Exception(2) tid(6f68) 8007000E C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\
+MRBeat\node_modules\onnxruntime-node\dist\backend.js:124
+所在位置 行:1 字符: 82
++ ... -1\MRBeat"; & node tests\dml-bench.js "models\htdemucs_folded.onnx" * ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1;31m2026-12-...\backend.js:124:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    resolve(__classPrivateFieldGet(this, _OnnxruntimeSessionHandler_inferenceSession, "f").run(feeds, f
+etches, options));
+                                                                                                           ^
+
+Error: Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_w
+ork\1\s\onnxruntime\core\providers\dml\DmlExecutionProvider\src\DmlGraphFusionHelper.cpp(1068)\onnxruntime.dll!00007FFA
+12B42676: (caller: 00007FFA12BC5F5F) Exception(2) tid(6f68) 8007000E �ڴ���Դ���㣬�޷���ɴ˲�����
+
+
+    at Immediate.<anonymous> (C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\node_modules\onnxruntime
+-node\dist\backend.js:124:108)
+    at process.processImmediate (node:internal/timers:484:21)
+
+Node.js v22.23.2

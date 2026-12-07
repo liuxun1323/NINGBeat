@@ -1,0 +1,32 @@
+﻿--- components installed (nightly)
+cargo-x86_64-pc-windows-gnu
+clippy-x86_64-pc-windows-gnu
+rust-analyzer-x86_64-pc-windows-gnu
+rust-mingw-x86_64-pc-windows-gnu
+rust-std-aarch64-linux-android
+rust-std-x86_64-pc-windows-gnu
+rustc-x86_64-pc-windows-gnu
+rustfmt-x86_64-pc-windows-gnu
+
+--- self-contained bin
+exists=True
+dlltool.exe
+GCC-WARNING.txt
+ld.exe
+libwinpthread-1.dll
+x86_64-w64-mingw32-gcc.exe
+--- getrandom dir
+benches
+src
+tests
+.cargo-ok
+.cargo_vcs_info.json
+build.rs
+Cargo.lock
+Cargo.toml
+Cargo.toml.orig
+CHANGELOG.md
+LICENSE-APACHE
+LICENSE-MIT
+README.md
+SECURITY.md

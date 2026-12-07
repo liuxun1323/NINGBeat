@@ -1,0 +1,13 @@
+tests entries: 12
+NINGBeat/tests/
+NINGBeat/tests/api-probe.md
+NINGBeat/tests/freeze-note.md
+NINGBeat/tests/handoff-report.md
+NINGBeat/tests/mobile-contract.md
+NINGBeat/tests/pez-build.md
+NINGBeat/tests/qq-api-contract.md
+NINGBeat/tests/qq-port.md
+NINGBeat/tests/state-x86_64�ں�.md
+NINGBeat/tests/state-�ٷ��Ƕ���.md
+NINGBeat/tests/state-ģ����.md
+NINGBeat/tests/state-����.md

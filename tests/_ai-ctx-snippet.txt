@@ -1,0 +1,8 @@
+idx 5927 len 7984
+### 包内已有（不用再找）
+- `dist/NINGBeat-android-debug.apk`（C 线，64,827,316 B，2026-12-03 16:22）— 可装，能看三页 UI，点开始会弹回
+- `dist/NINGBeat-Phira-android-arm64-debug.apk`（A 线，官方壳 + 我们的 so）— 可装，**能真正打歌**
+- `android/apk-base/Phira-android-arm64-v8a-v0.8.3.apk` — 官方原始包（43 MB），A 线重打包的基底
+- `android/libs/arm64-v8a/libphira.so` — 已编好的 arm64 内核（28 MB），可直接用，省一次编译
+- `android/ningbeat-debug.keystore` — debug 签名（口令 `android`）
+

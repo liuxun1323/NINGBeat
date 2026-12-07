@@ -1,0 +1,24 @@
+total real entries 8545
+--- model files ---
+NINGBeat.app/Contents/Resources/models/chartnet.onnx
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/datasets/logreg_iris.onnx
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/datasets/mul_1.onnx
+NINGBeat.app/Contents/Resources/python-runtime/lib/python3.13/site-packages/onnxruntime/datasets/sigmoid.onnx
+NINGBeat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Resources/v8_context_snapshot.arm64.bin
+--- macos helpers ---
+NINGBeat.app/Contents/MacOS/
+NINGBeat.app/Contents/MacOS/NINGBeat
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper.app/Contents/MacOS/
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper.app/Contents/MacOS/NINGBeat Helper
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (Renderer).app/Contents/MacOS/
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (Renderer).app/Contents/MacOS/NINGBeat Helper (Renderer)
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (GPU).app/Contents/MacOS/
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (GPU).app/Contents/MacOS/NINGBeat Helper (GPU)
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (Plugin).app/Contents/MacOS/
+NINGBeat.app/Contents/Frameworks/NINGBeat Helper (Plugin).app/Contents/MacOS/NINGBeat Helper (Plugin)
+--- extensions/native modules ---
+NINGBeat.app/Contents/Resources/app/node_modules/onnxruntime-node/bin/napi-v6/darwin/arm64/onnxruntime_binding.node
+--- resources root ---
+NINGBeat.app/Contents/Resources/
+NINGBeat.app/Contents/Resources/electron.icns
+NINGBeat.app/Contents/Resources/default_app.asar

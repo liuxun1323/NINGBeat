@@ -1,0 +1,9 @@
+﻿[8.5s] gpu-hint: 正在检测 GPU 运行库…
+[8.5s] ai-hint: 进谱前先用 Demucs 分轨（GPU 优先，8 线程），再按真实鼓点 / 人声重新对齐；首次约 1–3 分钟，之后走缓存。上次 GPU 推理失败，已自动回退 CPU；换显卡或装好运行库后把 GPU 开关关再开一次即可重试
+[10.2s] search: 1
+[13.2s] results: 30
+[15.7s] start click
+[36.9s] stage ready: true
+[37.0s] chart: {"version":3.1,"bpm":126,"notes":79,"refined":true,"stems":true,"hold":9,"accent":24,"dur":30}
+[37.0s] approach: 1.6538461538461537
+[37.1s] ERRORS: 0 

@@ -1,0 +1,9 @@
+[31620:1201/224725.434:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 拒绝访问。 (0x5)
+[31620:1201/224725.434:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 拒绝访问。 (0x5)
+[31620:1201/224725.434:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 拒绝访问。 (0x5)
+[31620:1201/224725.435:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[31620:1201/224725.435:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[31620:1201/224725.435:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[31620:1201/224725.435:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[31620:1201/224725.436:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[31620:1201/224725.436:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2

@@ -1,0 +1,34 @@
+// CDP：选「双指」→ 导入 Phira 谱面 → 应生成 2 轨谱面并以双指模式进入
+const fs = require('fs');
+const path = require('path');
+const http = require('http');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const getJson = (p) => new Promise((res, rej) => { http.get({ host: '127.0.0.1', port: 9222, path: p }, (r) => { let b = ''; r.on('data', (d) => (b += d)); r.on('end', () => { try { res(JSON.parse(b)); } catch (e) { rej(e); } }); }).on('error', rej); });
+(async () => {
+  const ts = (await getJson('/json/list')).filter((t) => /game\/index/.test(t.url));
+  const ws = new WebSocket(ts[0].webSocketDebuggerUrl);
+  let id = 0, pending = new Map();
+  const send = (m, p) => new Promise((res) => { const i = ++id; pending.set(i, res); ws.send(JSON.stringify({ id: i, method: m, params: p || {} })); });
+  ws.onmessage = (e) => { const m = JSON.parse(String(e.data)); if (m.id && pending.has(m.id)) { pending.get(m.id)(m.result); pending.delete(m.id); } };
+  await new Promise((r) => ws.addEventListener('open', r));
+  await send('Runtime.enable'); await send('Page.enable');
+  const ev = async (x) => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); return r && r.result ? r.result.value : r; };
+  const shot = async (n) => { const r = await send('Page.captureScreenshot', { format: 'png' }); if (r.data) fs.writeFileSync(path.join(__dirname, 'shots', n + '.png'), Buffer.from(r.data, 'base64')); };
+  await send('Page.reload', { ignoreCache: true });
+  await sleep(4200);
+  await ev(`document.querySelector('#diff-picker .diff-card[data-diff="two"]').click()`);
+  console.log('keysHint', await ev(`document.querySelector('#sdf-keys').textContent`));
+  await ev(`document.querySelector('#btn-import-chart').click()`);
+  await sleep(400);
+  await ev(`(()=>{document.querySelector('#chart-q').value='Whiplash';document.querySelector('#btn-chart-search').click()})()`);
+  await sleep(4500);
+  await ev(`document.querySelector('#chart-list .citem').click()`);
+  await sleep(12000);
+  console.log('chart', await ev(`(()=>{const s=window.__nin.state;return s.chart&&{lanes:s.chart.lanes,notes:s.chart.notes.length,bpm:s.chart.bpm,diff:s.chart.difficulty}})()`));
+  console.log('stage', await ev(`window.__pulseStage&&window.__pulseStage.lanes`));
+  console.log('hud', await ev(`document.querySelector('#hud-diff').textContent`));
+  console.log('keymap', await ev(`JSON.stringify(window.PULSE_KEYS&&window.PULSE_KEYS[2])`));
+  await sleep(1200);
+  await shot('v13-2k-import');
+  ws.close();
+})();

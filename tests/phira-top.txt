@@ -1,0 +1,57 @@
+﻿
+Name                Mode  
+----                ----  
+.github             d-----
+assets              d-----
+data                d-----
+phira               d-----
+phira-main          d-----
+phira-monitor       d-----
+phira.xcodeproj     d-----
+prpr                d-----
+prpr-auto-offset    d-----
+prpr-avc            d-----
+prpr-l10n           d-----
+prpr-pbc            d-----
+scripts             d-----
+target              d-----
+tools               d-----
+xcode               d-----
+.gitattributes      -a----
+.gitignore          -a----
+Cargo.lock          -a----
+Cargo.toml          -a----
+LICENSE             -a----
+README-zh_CN.md     -a----
+README.md           -a----
+rust-toolchain.toml -a----
+rustfmt.toml        -a----
+
+
+
+
+Name        
+----        
+check.yml   
+pr-build.yml
+
+
+
+
+Name      
+----      
+src       
+build.rs  
+Cargo.toml
+
+
+
+java : java version "21.0.10" 2026-01-20 LTS
+所在位置 行:1 字符: 555
++ ... ding utf8 E:\NINGBeat\tests\phira-top.txt; java -version 2>&1 | Out-F ...
++                                                ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (java version "21.0.10" 2026-01-20 LTS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Java(TM) SE Runtime Environment (build 21.0.10+8-LTS-217)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.10+8-LTS-217, mixed mode, sharing)

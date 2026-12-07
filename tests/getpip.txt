@@ -1,0 +1,6 @@
+﻿Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+     ---------------------------------------- 2.0/2.0 MB 12.9 MB/s  0:00:00
+Installing collected packages: pip
+Successfully installed pip-26.3

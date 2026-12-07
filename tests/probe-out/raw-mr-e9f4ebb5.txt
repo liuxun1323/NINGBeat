@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="renderer" content="webkit">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <title>Mineradio音乐播放器 - 沉浸式可视化开源播放器</title>
+  <meta name="keywords" content="Mineradio音乐播放器,Mineradio,Mineradio下载">
+  <meta name="description" content="Mineradio是一款专注沉浸式视听体验的开源音乐播放器，支持粒子光影随节奏律动、全屏歌词舞台与桌面悬浮歌词，可登录主流音乐平台账号同步个人歌单，也支持本地音乐导入、睡眠定时与自定义视觉控制台，所有功能完全免费使用。">
+  <link rel="canonical" href="https://mineradioplay.cn/">
+  <meta name="theme-color" content="#0b0d09">
+  <meta property="og:site_name" content="Mineradio音乐播放器">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mineradio音乐播放器 - 沉浸式可视化开源播放器">
+  <meta property="og:description" content="Mineradio是一款专注沉浸式视听体验的开源音乐播放器，支持粒子光影随节奏律动、全屏歌词舞台与桌面悬浮歌词，可登录主流音乐平台账号同步个人歌单，也支持本地音乐导入、睡眠定时与自定义视觉控制台，所有功能完全免费使用。">
+  <meta property="og:url" content="https://mineradioplay.cn/">
+  <meta property="og:image" content="https://mineradioplay.cn/images/mineradio-share.webp">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/remixicon/4.2.0/remixicon.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mineradioplay.cn/#software",
+      "name": "Mineradio音乐播放器",
+      "url": "https://mineradioplay.cn/",
+      "applicationCategory": "MultimediaApplication",
+      "description": "Mineradio是一款专注沉浸式视听体验的开源音乐播放器，支持粒子可视化、歌词舞台、桌面歌词和本地音乐管理。",
+      "image": "https://mineradioplay.cn/images/mineradio-share.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mineradioplay.cn/#questions",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mineradio 音乐播放器是什么？是完全免费的吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mineradio 是一款开源的可视化音乐播放器，把粒子光影、歌词舞台与音乐播放结合起来。软件完全免费，播放、歌词等全部功能都可以免费使用。第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么同步其他音乐平台的歌单？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在软件内选择对应音乐平台，使用自己的账号扫码登录。登录成功后即可同步个人歌单与收藏曲目，原有收藏无需逐首重新添加。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mineradio 能播放本地音乐吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。支持扫描导入设备内的音频文件，按歌手、专辑和文件夹分类整理。本地曲目与线上歌单可以加入同一个播放队列，在一个播放器里统一管理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日常使用需要付费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要付费。Mineradio 开源且完全免费，使用软件本身不产生费用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么开启悬浮歌词、调节粒子特效？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在播放页或设置中打开桌面歌词开关，再调整显示位置、字号与透明度。粒子特效在视觉控制台中调节，可以修改粒子密度、光影强度、背景配色和歌词样式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在哪里下载 Mineradio？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本页提供安卓、Windows 和 macOS 下载选项，可根据使用设备选择。点击下方对应下载按钮即可下载。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="mr-skip" href="#main">跳到正文</a>
+<header class="mr-masthead">
+  <a class="mr-brand" href="./" aria-label="Mineradio 首页"><img src="images/logo.png" width="36" height="36" alt=""><span>Mineradio<span class="mr-brand-note">音乐播放器</span></span></a>
+  <button class="mr-menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">菜单 <i class="ri-menu-3-line" aria-hidden="true"></i></button>
+  <nav id="navigation" aria-label="主导航"><a href="./">首页</a><a href="#visuals">视听体验</a><a href="#collection">歌单与本地</a><a href="#personal">个性设置</a><a href="#questions">常见问题</a></nav>
+  <a class="mr-header-download" href="/go/android" data-download="auto" rel="nofollow">下载播放器 <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+</header>
+<main id="main">
+  <section class="mr-opening" aria-labelledby="brand-title">
+    <div class="mr-opening-copy mr-wrap">
+      <div><p class="mr-overline"><span class="mr-live-dot"></span> 开源 · 沉浸式 · 音乐可视化</p><h1 id="brand-title">Mineradio<span>音乐播放器</span></h1><p class="mr-opening-line">听见旋律，也<span>看见音乐。</span></p></div>
+      <div class="mr-opening-intro"><p>给每一首歌，一场自己的演出。<br>粒子光影随节奏律动，歌词在舞台中央展开。<br>平台歌单与本地收藏，在这里接着听。</p><div class="mr-actions"><a class="mr-download-action" href="/go/android" data-download="auto" rel="nofollow">下载 Mineradio <i class="ri-download-2-line" aria-hidden="true"></i></a><a class="mr-text-action" href="#visuals">看看播放现场 <i class="ri-arrow-down-line" aria-hidden="true"></i></a></div></div>
+    </div>
+    <figure class="mr-main-stage mr-wrap">
+      <div class="mr-stage-caption"><span><i class="ri-disc-line" aria-hidden="true"></i> 你的私人音乐现场</span><span class="mr-stage-note">粒子音乐舞台</span></div>
+      <a class="mr-zoom-shot" href="images/20261101011f6d984f76c273.webp" data-lightbox><img src="images/20261101011f6d984f76c273.webp" width="960" height="540" alt="Mineradio 播放界面，粒子围绕歌词流动，底部设有播放、歌词和睡眠定时控制" fetchpriority="high"><span class="mr-zoom-hint"><i class="ri-fullscreen-line" aria-hidden="true"></i> 查看大图</span></a>
+      <figcaption><span>旋律有了形状，听歌多了一种感受。</span><span class="mr-signal" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></span><span>粒子律动 / 歌词舞台 / 自由调节</span></figcaption>
+    </figure>
+    <div class="mr-promise-strip mr-wrap"><span><i class="ri-code-s-slash-line" aria-hidden="true"></i> 开源音乐播放器</span><span><i class="ri-headphone-line" aria-hidden="true"></i> 专注音乐播放体验</span><span><i class="ri-music-2-line" aria-hidden="true"></i> 围绕播放，保持简单</span></div>
+  </section>
+
+  <section id="visuals" class="mr-visual-experience mr-wrap" aria-labelledby="visual-title">
+    <div class="mr-chapter"><span>01 / 看见音乐</span><span>从耳边，到眼前</span></div>
+    <div class="mr-visual-layout">
+      <div class="mr-visual-narrative"><h2 id="visual-title">粒子与光影，<br>跟着音乐动起来。</h2><p>鼓点落下，光影随之变化；旋律铺开，粒子也有了流动的方向。Mineradio 把播放画面变成音乐的一部分，适合戴上耳机，留一点时间给自己。</p></div>
+      <div class="mr-visual-proof"><a class="mr-zoom-shot" href="images/20261101011f6d984f76c273.webp" data-lightbox><img src="images/20261101011f6d984f76c273.webp" width="960" height="540" loading="lazy" alt="Mineradio 粒子播放画面"><span class="mr-zoom-hint">查看大图 <i class="ri-fullscreen-line" aria-hidden="true"></i></span></a><div class="mr-particle-caption"><h3 class="mr-particle-title">粒子律动</h3><p>密集的粒子随着歌曲节拍与旋律变化，在屏幕中组成流动的光影。</p></div></div>
+    </div>
+  </section>
+
+  <section class="mr-lyric-room" aria-labelledby="lyric-title">
+    <div class="mr-wrap mr-lyric-top"><div><div class="mr-chapter"><span>02 / 跟随歌词</span></div><h2 id="lyric-title">歌词站到中央，<br>每一句都有回响。</h2></div><p>全屏歌词舞台逐行高亮滚动，跟着歌曲往下读。<br>把其他界面暂时收起，专心听完喜欢的这一段。</p></div>
+    <div class="mr-lyric-typesetting mr-wrap" aria-label="歌词舞台"><span class="mr-lyric-faded">暂时放下忙碌的日常</span><strong>把这一刻，留给喜欢的歌</strong><span class="mr-lyric-faded">旋律继续，心情慢慢舒展</span></div>
+    <div class="mr-floating-lyric mr-wrap"><i class="ri-picture-in-picture-2-line" aria-hidden="true"></i><div><h3>切换窗口，歌词也能接着看</h3><p>开启桌面悬浮歌词，自由拖动到顺手的位置。字号与透明度按需要调整，写东西、浏览网页时，也能跟上正在播放的那一句。</p></div><span class="mr-small-tag">桌面悬浮歌词</span></div>
+  </section>
+
+  <section id="collection" class="mr-music-collection mr-wrap" aria-labelledby="collection-title">
+    <div class="mr-chapter"><span>03 / 收好喜欢的歌</span><span>线上收藏 + 本地曲库</span></div>
+    <div class="mr-collection-title"><h2 id="collection-title">收藏的歌，<br>和本地音乐一起听。</h2><p>熟悉的歌单不用从头整理，设备里保存的音乐也不用另开一个播放器。把不同来源的曲目放进同一个播放队列，按自己的习惯听下去。</p></div>
+    <div class="mr-collection-columns"><article><a class="mr-zoom-shot" href="images/20261101850ed706870bdc4c.webp" data-lightbox><img src="images/20261101850ed706870bdc4c.webp" width="960" height="540" loading="lazy" alt="Mineradio 平台账号登录界面"><span class="mr-zoom-hint">查看界面 <i class="ri-fullscreen-line" aria-hidden="true"></i></span></a><h3><i class="ri-cloud-line" aria-hidden="true"></i> 平台歌单，接着听</h3><p>在软件内选择音乐平台，扫码登录自己的账号，同步个人歌单与收藏曲目。原有的收藏习惯可以延续，省去逐首重新添加的麻烦。</p></article><article><a class="mr-zoom-shot" href="images/20261101059e4ba4029ce37c.webp" data-lightbox><img src="images/20261101059e4ba4029ce37c.webp" width="960" height="540" loading="lazy" alt="Mineradio 我的歌单、本地音乐与本地歌单管理界面"><span class="mr-zoom-hint">查看界面 <i class="ri-fullscreen-line" aria-hidden="true"></i></span></a><h3><i class="ri-folder-music-line" aria-hidden="true"></i> 本地音乐，也有自己的位置</h3><p>一键扫描导入设备中的音频文件，按歌手、专辑或文件夹分类整理。本地曲目与线上歌单可以混合编入队列，下一首想听什么，由你决定。</p></article></div>
+  </section>
+
+  <section id="personal" class="mr-personal-desk" aria-labelledby="personal-title"><div class="mr-wrap"><div class="mr-chapter"><span>04 / 调成自己的样子</span><span>画面与歌词，自由调整</span></div><div class="mr-personal-layout"><div class="mr-console-image"><a class="mr-zoom-shot" href="images/20261101fa1e36d46bac5b58.webp" data-lightbox><img src="images/20261101fa1e36d46bac5b58.webp" width="960" height="540" loading="lazy" alt="Mineradio 视觉控制台与粒子播放画面"><span class="mr-zoom-hint">放大控制台 <i class="ri-fullscreen-line" aria-hidden="true"></i></span></a><p class="mr-image-note">视觉控制台 · 点击放大</p></div><div class="mr-personal-copy"><h2 id="personal-title">播放画面，<br>调成喜欢的样子。</h2><p>从粒子的疏密到歌词的样式，Mineradio 开放了视觉控制台。喜欢安静一点，或希望光影更鲜明，都可以自己调。</p><dl class="mr-tuning-list"><div><dt><i class="ri-equalizer-2-line" aria-hidden="true"></i> DIY 视觉控制台</dt><dd>调整粒子密度、光影强度、背景色调与歌词样式；上传、裁剪专属专辑封面，把播放器换成喜欢的样子。</dd></div><div><dt><i class="ri-moon-clear-line" aria-hidden="true"></i> 睡眠定时与后台播放</dt><dd>睡前设置停止时间，不必一直惦记着关闭音乐。需要处理其他事情时，后台播放继续陪伴。</dd></div></dl></div></div><aside class="mr-quiet-listening"><span><i class="ri-headphone-line" aria-hidden="true"></i> 音乐以外，少一点打扰。</span><p>开源设计，界面围绕听歌本身展开。</p></aside></div></section>
+
+  <section id="questions" class="mr-questions mr-wrap" aria-labelledby="questions-title"><div class="mr-question-lead"><div class="mr-chapter"><span>05 / 常见问题</span></div><h2 id="questions-title">关于 Mineradio</h2><p>开始听歌前，<br>先把几个常见问题说清楚。</p><a class="mr-text-action" href="/go/android" data-download="auto" rel="nofollow">前往下载 <i class="ri-arrow-right-down-line" aria-hidden="true"></i></a></div><div class="mr-question-list">
+    <details open><summary>Mineradio 音乐播放器是什么？是完全免费的吗？</summary><p>Mineradio 是一款开源的可视化音乐播放器，把粒子光影、歌词舞台与音乐播放结合起来。软件完全免费，播放、歌词等全部功能都可以免费使用。第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。</p></details>
+    <details><summary>怎么同步其他音乐平台的歌单？</summary><p>在软件内选择对应音乐平台，使用自己的账号扫码登录。登录成功后即可同步个人歌单与收藏曲目，原有收藏无需逐首重新添加。</p></details>
+    <details><summary>Mineradio 能播放本地音乐吗？</summary><p>可以。支持扫描导入设备内的音频文件，按歌手、专辑和文件夹分类整理。本地曲目与线上歌单可以加入同一个播放队列，在一个播放器里统一管理。</p></details>
+    <details><summary>日常使用需要付费吗？</summary><p>不需要付费。Mineradio 开源且完全免费，使用软件本身不产生费用。</p></details>
+    <details><summary>怎么开启悬浮歌词、调节粒子特效？</summary><p>在播放页或设置中打开桌面歌词开关，再调整显示位置、字号与透明度。粒子特效在视觉控制台中调节，可以修改粒子密度、光影强度、背景配色和歌词样式。</p></details>
+    <details><summary>在哪里下载 Mineradio？</summary><p>本页提供安卓、Windows 和 macOS 下载选项，可根据使用设备选择。点击下方对应下载按钮即可下载。</p></details>
+  </div></section>
+
+  <section id="download" class="mr-download-finale" aria-labelledby="download-title"><div class="mr-wrap"><div class="mr-download-heading"><div><p class="mr-overline">下一首，听你喜欢。</p><h2 id="download-title">把下一首歌，<br>交给 Mineradio。</h2><p>粒子可视化、歌词舞台，还有自己的音乐收藏。<br>下载播放器，开始属于你的视听体验。</p></div><span class="mr-finale-mark" aria-hidden="true">MR<span>♪</span></span></div><div class="mr-download-choices"><a href="/go/android" data-download="android" rel="nofollow"><i class="ri-android-line" aria-hidden="true"></i><span><strong>安卓下载</strong><small>在手机上随时听</small></span><i class="ri-download-2-line" aria-hidden="true"></i></a><a href="/go/windows" data-download="windows" rel="nofollow"><i class="ri-windows-line" aria-hidden="true"></i><span><strong>Windows 下载</strong><small>打开桌面音乐舞台</small></span><i class="ri-download-2-line" aria-hidden="true"></i></a><a href="/go/macos" data-download="macos" rel="nofollow"><i class="ri-apple-line" aria-hidden="true"></i><span><strong>macOS 下载</strong><small>在 Mac 上接着听</small></span><i class="ri-download-2-line" aria-hidden="true"></i></a></div></div></section>
+</main>
+<footer class="mr-footer mr-wrap"><a class="mr-brand" href="./"><img src="images/logo.png" width="32" height="32" alt=""><span>Mineradio</span></a><p>听见旋律，也看见音乐。</p><span>© 2026 Mineradio · mineradioplay.cn</span><button type="button" class="mr-back-top">返回顶部 <i class="ri-arrow-up-line" aria-hidden="true"></i></button><p class="mr-rights-note">第三方音乐平台的曲目播放与音质权限，以对应平台及个人账号的授权情况为准。</p></footer>
+<dialog class="mr-image-viewer" aria-label="产品截图大图"><div class="mr-viewer-toolbar"><span>Mineradio · 产品画面</span><button type="button" class="mr-close-viewer" aria-label="关闭大图">关闭 <i class="ri-close-line" aria-hidden="true"></i></button></div><div class="mr-viewer-scroll"><img alt=""></div><p class="mr-viewer-tip">可滚动查看画面 · 按 Esc 关闭</p></dialog>
+<dialog class="mr-download-dialog" aria-labelledby="qr-title">
+  <div class="mr-download-dialog-bar"><span>Mineradio 下载</span><button type="button" class="mr-close-download" aria-label="关闭下载窗口">关闭 <i class="ri-close-line" aria-hidden="true"></i></button></div>
+  <div class="mr-download-dialog-content"><h2 id="qr-title">扫码下载 Mineradio</h2><p id="qr-platform">安卓下载</p>
+  <div class="mr-qr-options" aria-label="选择下载平台"><button type="button" data-qr-platform="android" aria-pressed="true">安卓</button><button type="button" data-qr-platform="windows" aria-pressed="false">Windows</button><button type="button" data-qr-platform="macos" aria-pressed="false">macOS</button></div>
+  <img class="mr-download-qr" src="images/20261101a589206092eba523.webp" width="296" height="296" alt="扫描二维码下载 Mineradio 安卓版">
+  <p class="mr-qr-instruction">使用手机扫描二维码打开下载地址</p>
+  </div>
+</dialog>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?8eeb02efcec919ab302ba61c793bfe4e";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
+

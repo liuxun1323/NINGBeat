@@ -1,0 +1,28 @@
+==== NINGBeat 写谱链路端到端实测（2026-12-03T08:19:21.001Z）====
+
+[离线段] decodeAudioData → Worker analyze → PezBuild.build
+  输入字节数      : 7481280
+  sampleRate      : 48000
+  声道数          : 2
+  时长(s)         : 187.032
+  解码耗时(ms)    : 336.3
+  分析耗时(ms)    : 645.5
+  引擎 note 数    : 1312
+  RPE note 数     : 1312
+  BPM             : 126.21
+  输出时长(s)     : 187.032
+  chartJson 字节  : 608822
+  进度 label      : 完成
+  总耗时(ms)      : 1123.6
+
+[在线段] relay 搜 aespa → songUrl 取流
+  搜索结果数      : 10
+  首曲            : {"id":"000PfRyA1SWQRJ","mid":"000PfRyA1SWQRJ","name":"KISS N TELL","artist":"aespa","vip":true}
+  取流状态        : blocked
+  reason          : login_required
+  message         : 需要登录 QQ 音乐后才能获取播放地址
+  qqCode          : 104003
+  url 前缀        : (空)
+
+[截图-进行中] tests/shots/phone-c-mineradio-writing.png
+[截图-完成]   tests/shots/phone-c-mineradio-done.png

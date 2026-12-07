@@ -1,0 +1,21 @@
+﻿{
+ "format": "rpe",
+ "name": "Whiplash",
+ "artist": "aespa",
+ "charter": "封茗云冰",
+ "level": "IN Lv.13",
+ "hasCover": true,
+ "audioOk": true,
+ "audioBytes": 7481280,
+ "c4": {
+  "lanes": 4,
+  "notes": 749,
+  "bpm": 126,
+  "dur": 187
+ },
+ "c2": {
+  "lanes": 2,
+  "notes": 744
+ },
+ "coverLen": 2325074
+}

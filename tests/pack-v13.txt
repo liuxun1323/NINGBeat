@@ -1,0 +1,23 @@
+﻿[4.2s] diffCards easy,normal,hard,expert,two
+[4.2s] importBtns true
+[4.2s] keys2Row true
+[4.2s] lySweep none
+[4.7s] ovChartShow true
+[9.9s] phiraResults 1
+[9.9s] firstItem 
+          Whiplashaespa · 谱师 封茗云冰
+          IN Lv.13★ 0.93
+[40.0s] imported {
+  notes: 749,
+  lanes: 4,
+  bpm: 126,
+  dur: 187,
+  name: 'Whiplash',
+  idx: true
+}
+[40.0s] stageLanes 4
+[40.3s] lyricGlass true
+[41.2s] esc { pause: true, settings: true }
+[41.8s] esc2 { pause: true, settings: false }
+[42.4s] twoK { lanes: 2, keys: 'dk' }
+[44.9s] errors []

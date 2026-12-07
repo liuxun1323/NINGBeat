@@ -1,0 +1,102 @@
+{
+  "name": "ning-beat",
+  "productName": "NING Beat",
+  "version": "1.5.5",
+  "description": "N.I.N.G. Beat · Necessary Idol Note Game —— 基于 Mineradio 音源引擎的独立 KPOP 节奏游戏",
+  "author": "N.I.N.G. Beat (built on Mineradio, GPL-3.0)",
+  "license": "GPL-3.0-only",
+  "main": "desktop-game/main-game.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "serve": "node server.js",
+    "build:win": "electron-builder --win dir"
+  },
+  "build": {
+    "appId": "com.ningbeat.rhythm",
+    "productName": "NING Beat",
+    "executableName": "NINGBeat",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "desktop-game/**/*",
+      "tools/**/*",
+      "public/game/**/*",
+      "public/index.html",
+      "server.js",
+      "*-api.js",
+      "dj-analyzer.js",
+      "qishui-*.js",
+      "qishui-auth-v6/**/*",
+      "qishui-audio-decryptor/**/*",
+      "cuefield/**/*",
+      "spotify-api.js",
+      "LICENSE",
+      "NOTICE.md",
+      "package.json",
+      "!node_modules/onnxruntime-node/bin/napi-v6/darwin/**",
+      "!node_modules/onnxruntime-node/bin/napi-v6/linux/**",
+      "!node_modules/onnxruntime-node/bin/napi-v6/win32/arm64/**"
+    ],
+    "extraResources": [
+      {
+        "from": "models",
+        "to": "models",
+        "filter": [
+          "**/*.onnx",
+          "!htdemucs_folded.onnx",
+          "!**/htdemucs_folded.onnx"
+        ]
+      },
+      {
+        "from": "gpu-runtime",
+        "to": "gpu-runtime",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "phira-dist",
+        "to": "phira",
+        "filter": [
+          "phira-main.exe",
+          "assets/**/*",
+          ".seed"
+        ]
+      }
+    ],
+    "asar": false,
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signExecutable": false
+    }
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "music-metadata": "11.14.0",
+    "NeteaseCloudMusicApi": "^4.32.0",
+    "onnxruntime-node": "1.31.1",
+    "qrcode": "^1.5.4"
+  },
+  "overrides": {
+    "axios": "1.18.1",
+    "body-parser": "1.20.6",
+    "music-metadata": "11.14.0"
+  },
+  "devDependencies": {
+    "electron": "^42.4.1",
+    "electron-builder": "^26.15.3",
+    "rcedit": "^5.0.2"
+  }
+}

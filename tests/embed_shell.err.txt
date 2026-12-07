@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\tests\embed_shell.py", line 11, in <module>
+    root = tk.Tk()
+  File "C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\tkinter\__init__.py", line 2491, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: Can't find a usable init.tcl in the following directories: 
+    {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/fa694f517e5995233c80a9a8db5212c2/python/lib/tcl8.6} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/fa694f517e5995233c80a9a8db5212c2/lib/tcl8.6} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/lib/tcl8.6} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/fa694f517e5995233c80a9a8db5212c2/library} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/library} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/bases/tcl8.6.15/library} {C:/Users/Administrator/AppData/Local/Doubao/User Data/sandbox_runtime/tcl8.6.15/library}
+
+
+
+This probably means that Tcl wasn't installed properly.
+

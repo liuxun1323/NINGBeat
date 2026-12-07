@@ -1,0 +1,12 @@
+﻿java => C:\Program Files\Common Files\Oracle\Java\javapath\java.exe
+adb => not found
+gradle => not found
+sdkmanager => not found
+JAVA_HOME=E:\java
+ANDROID_HOME=  ANDROID_SDK_ROOT=
+C:\Users\Administrator\AppData\Local\Android\Sdk exists=False
+C:\Android\Sdk exists=False
+C:\Program Files\Android exists=False
+D:\Android exists=False
+E:\Android exists=False
+node=v22.23.2

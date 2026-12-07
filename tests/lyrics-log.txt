@@ -1,0 +1,4 @@
+﻿2026-12-02T12:15:20.084931600+08:00 DEBUG prpr::scene::game: ningbeat lyrics loaded: 3
+2026-12-02T12:15:21.097863200+08:00 DEBUG prpr::scene::game: ningbeat lyric line "Short Test 鎮诞姝岃瘝": rect Rect { x: -0.73165023, y: -0.076488845, w: 1.4633005, h: 0.15297769 } size 2.3 -> tex 1124x118
+2026-12-02T12:15:24.293640800+08:00 DEBUG prpr::scene::game: ningbeat lyric line "Whiplash 鐩存帴鐖介 Whiplash": rect Rect { x: -0.93, y: -0.067874715, w: 1.86, h: 0.13574943 } size 2.040975 -> tex 1429x105
+2026-12-02T12:15:27.793304+08:00 DEBUG prpr::scene::game: ningbeat lyric line "NING Beat 脳 PHIRA": rect Rect { x: -0.7102301, y: -0.076488845, w: 1.4204602, h: 0.15297769 } size 2.3 -> tex 1091x118

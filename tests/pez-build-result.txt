@@ -1,0 +1,145 @@
+PezBuild 纯 JS 构建器自测结果  2026-12-03T07:51:38.399Z
+汇总: PASS=17 FAIL=0 断言数=17
+
+PASS | chartJson 可被 JSON.parse
+    实测: 顶层字段: BPMList,META,chartTime,judgeLineGroup,judgeLineList
+PASS | notes 数组长度与 note 数吻合(30)
+    实测: notes=30
+PASS | note 类型映射正确(click/hold/flick/drag)
+    实测: type 分布={"1":8,"2":8,"3":7,"4":7}
+PASS | note 字段齐全(startTime/endTime/positionX/type)
+    实测: {"above":1,"alpha":255,"endTime":[0,0,10000],"isFake":0,"positionX":-600,"size":1,"speed":1,"startTime":[0,0,10000],"type":1,"visibleTime":999999,"yOffset":0}
+PASS | infoYml 含 format: rpe
+    实测: 
+PASS | infoYml 含 chart: "chart.json"
+    实测: 
+PASS | infoYml 含 music: 音频文件
+    实测: 
+PASS | infoYml 含 illustration: 曲绘文件
+    实测: 
+PASS | infoYml 含 name:
+    实测: 
+PASS | infoYml 含 level:
+    实测: 
+PASS | infoYml 含 difficulty:
+    实测: 
+PASS | infoYml 含 tags 两项
+    实测: 
+PASS | RPE 字段名/层级/类型与样本一致(缺字段)
+    实测: 无缺失字段
+PASS | RPE 字段名/层级/类型与样本一致(多余字段)
+    实测: 我方多出(源码自带,Phira 忽略未知字段): $.judgeLineList[0].alphaControl[0].alpha:number | $.judgeLineList[0].alphaControl[0].easing:number | $.judgeLineList[0].alphaControl[0].x:number | $.judgeLineList[0].eventLayers[0].alphaEvents[0].linkgroup:number | $.judgeLineList[0].eventLayers[0].moveXEvents[0].linkgroup:n
+PASS | RPE 取值差异清单(旧版样本漂移,已解释)
+    实测: $.BPMList[]:array 样本=[{"bpm":126,"startTime":[0,0,1]}] 我方=[{"bpm":128,"startTime":[0,0,1]}] || $.META.duration:number 样本=30 我方=60 || $.judgeLineList[]:array 样本=[{"Group":0,"Name":"NING AI Line","Texture":"line.png","alphaControl":[],"anchor":[0.5,0.5],"bpmfactor":1,"eventLayers":[{"alphaEvents":[{"b
+PASS | info.yml 键集合与样本一致(缺键)
+    实测: 无缺键
+PASS | info.yml 键集合与样本一致(多余键)
+    实测: 无多余键
+
+--- 我方 info.yml 全文 ---
+id: null
+uploader: null
+name: "spread"
+difficulty: 7
+level: "HD Lv.7"
+charter: "NING"
+composer: "aespa"
+illustrator: "aespa"
+chart: "chart.json"
+format: rpe
+music: "7509410307467324.mp3"
+illustration: "7509410307467324.png"
+unlockVideo: null
+previewStart: 0.0
+previewEnd: null
+aspectRatio: 1.7777778
+backgroundDim: 0.55
+lineLength: 6.0
+offset: 0.0
+tip: null
+tags:
+- ai-generated
+- ning-beat
+intro: "NING Beat AI 生成谱面"
+holdPartialCover: false
+created: null
+updated: null
+chartUpdated: null
+
+
+--- 我方 chartJson 顶层片段 ---
+{
+  "BPMList": [
+    {
+      "bpm": 128,
+      "startTime": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "META": {
+    "RPEVersion": 160,
+    "background": "7509410307467324.png",
+    "charter": "NING",
+    "composer": "aespa",
+    "duration": 60,
+    "id": "ning-ai-normal",
+    "illustration": "7509410307467324.png",
+    "level": "HD Lv.7",
+    "name": "spread",
+    "offset": 0,
+    "song": "7509410307467324.mp3"
+  },
+  "chartTime": 0,
+  "judgeLineGroup": [
+    "Default"
+  ],
+  "lineKeys": [
+    "Group",
+    "Name",
+    "Texture",
+    "alphaControl",
+    "anchor",
+    "bpmfactor",
+    "eventLayers",
+    "extended",
+    "notes",
+    "isCover",
+    "zOrder",
+    "attachUI",
+    "posControl",
+    "sizeControl",
+    "yControl"
+  ],
+  "noteCount": 30,
+  "noteSample": {
+    "above": 1,
+    "alpha": 255,
+    "endTime": [
+      0,
+      0,
+      10000
+    ],
+    "isFake": 0,
+    "positionX": -600,
+    "size": 1,
+    "speed": 1,
+    "startTime": [
+      0,
+      0,
+      10000
+    ],
+    "type": 1,
+    "visibleTime": 999999,
+    "yOffset": 0
+  },
+  "layerKeys": [
+    "alphaEvents",
+    "moveXEvents",
+    "moveYEvents",
+    "rotateEvents",
+    "speedEvents"
+  ]
+}

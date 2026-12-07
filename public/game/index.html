@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>N.I.N.G. Beat · Necessary Idol Note Game</title>
+<link rel="stylesheet" href="app.css" />
+</head>
+<body>
+<!-- ============ 背景粒子 / 氛围层 ============ -->
+<canvas id="bgfx"></canvas>
+<div class="fx-layer" id="fx-aurora"><i></i><i></i><i></i></div>
+<div class="fx-layer" id="fx-cover"></div>
+<div class="fx-layer" id="fx-custom"></div>
+<div class="vignette"></div>
+
+<!-- ============ 开场动画 ============ -->
+<div id="splash">
+  <div class="sp-inner">
+    <div class="sp-mark"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="sp-title"><span>N</span><span>.</span><span>I</span><span>.</span><span>N</span><span>.</span><span>G</span><span>.</span></div>
+    <div class="sp-beat"><b>BEAT</b><em>NECESSARY IDOL NOTE GAME</em></div>
+    <div class="sp-track"><i></i></div>
+    <div class="sp-log" id="sp-log">booting beat engine…</div>
+  </div>
+</div>
+
+<!-- ============ 标题栏 ============ -->
+<header id="titlebar">
+  <div class="tb-left">
+    <div class="logo">
+      <span class="logo-mark"><i></i><i></i><i></i><i></i></span>
+      <span class="logo-text">N.I.N.G.<em>BEAT</em></span>
+    </div>
+    <nav class="tb-nav">
+      <button class="nav-btn active" data-view="home">曲库</button>
+      <button class="nav-btn" data-view="local">本地音乐</button>
+      <button class="nav-btn" data-view="mine">我的歌单</button>
+      <button class="nav-btn" data-view="records">记录</button>
+    </nav>
+  </div>
+  <div class="tb-right">
+    <button class="icon-btn" id="btn-settings" title="设置">
+      <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8.4-2.6.1-1-.1-1 1.9-1.4-1.8-3.1-2.2.8a7.6 7.6 0 0 0-1.7-1L16.3 3h-3.6l-.3 2.2c-.6.2-1.2.6-1.7 1l-2.2-.8L6.7 8.5l1.9 1.4-.1 1 .1 1-1.9 1.4 1.8 3.1 2.2-.8c.5.4 1.1.8 1.7 1l.3 2.2h3.6l.3-2.2c.6-.2 1.2-.6 1.7-1l2.2.8 1.8-3.1-1.9-1.4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="icon-btn acct-btn" id="btn-account" title="登录音源账号">
+      <svg viewBox="0 0 24 24" class="acct-guest"><circle cx="12" cy="8.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.8 20c.7-3.6 3.7-5.6 7.2-5.6s6.5 2 7.2 5.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <img class="acct-mini" id="acct-mini" alt="" style="display:none" />
+      <i class="acct-vip-badge" id="acct-vip-badge" style="display:none">V</i>
+    </button>
+    <button class="icon-btn notice-btn" id="btn-notice" title="公告">
+      <svg viewBox="0 0 24 24"><path d="M4 10v4l3 .01L14 18V6L7 10H4Zm11.5-1.6a4 4 0 0 1 0 7.2M18.2 6.3a7.5 7.5 0 0 1 0 11.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <i class="notice-dot" id="notice-dot"></i>
+    </button>
+    <span class="win-divider nb-desktop-only"></span>
+    <button class="win-btn nb-desktop-only" id="win-min" title="最小化"><svg viewBox="0 0 12 12"><path d="M2 6h8" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    <button class="win-btn nb-desktop-only" id="win-max" title="最大化"><svg viewBox="0 0 12 12"><rect x="2.4" y="2.4" width="7.2" height="7.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    <button class="win-btn close nb-desktop-only" id="win-close" title="关闭"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.2"/></svg></button>
+  </div>
+</header>
+
+<!-- ============ 主视图 ============ -->
+<main id="app">
+
+  <!-- ---------- 曲库 ---------- -->
+  <section class="view is-active" id="view-home">
+    <div class="hero">
+      <p class="hero-eyebrow">RHYTHM STAGE · 听见也看见</p>
+      <h1 class="hero-title">今晚，用指尖跳一支 <em>K-POP</em></h1>
+      <div class="search-wrap">
+        <div class="search-pill" id="search-pill">
+          <svg class="s-ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="search-input" placeholder="搜索歌曲、歌手 —— 回车开始搜索" autocomplete="off" spellcheck="false" />
+          <span class="s-hint">Enter</span>
+        </div>
+        <div class="source-chips" id="source-chips">
+          <button class="chip active" data-src="netease">网易云</button>
+          <button class="chip" data-src="qq">QQ 音乐</button>
+          <button class="chip" data-src="qishui">汽水音乐</button>
+        </div>
+      </div>
+      <div class="quick-tags" id="quick-tags">
+        <span class="qt-label">快速试试</span>
+        <button class="qt" data-q="BLACKPINK">BLACKPINK</button>
+        <button class="qt" data-q="NewJeans">NewJeans</button>
+        <button class="qt" data-q="aespa">aespa</button>
+        <button class="qt" data-q="IVE">IVE</button>
+        <button class="qt" data-q="LE SSERAFIM">LE SSERAFIM</button>
+        <button class="qt" data-q="TWICE">TWICE</button>
+        <button class="qt" data-q="(G)I-DLE">(G)I-DLE</button>
+      </div>
+    </div>
+
+    <!-- 三块自定义模块：今日推荐 / 随听播放器 / 偶像便签墙 -->
+    <div class="home-grid">
+      <section class="panel panel-daily">
+        <div class="panel-head">
+          <div>
+            <h3>Today's Picks</h3>
+            <span id="daily-sub">按你的口味挑的偶像金曲</span>
+          </div>
+          <button class="mini wide" id="btn-daily-refresh">换一批</button>
+        </div>
+        <div class="daily-list" id="daily-list"></div>
+      </section>
+
+      <section class="panel panel-player">
+        <div class="panel-head">
+          <div>
+            <h3>Just Listen</h3>
+            <span>不打歌，也能在主界面听</span>
+          </div>
+          <span class="mp-src" id="mp-src">IDLE</span>
+        </div>
+        <div class="mp-main">
+          <div class="mp-cover"><img id="mp-cover" alt="" /><span class="mp-glow"></span></div>
+          <div class="mp-meta">
+            <div class="mp-title" id="mp-title">还没有播放</div>
+            <div class="mp-artist" id="mp-artist">点卡片上的 ▶ 直接听</div>
+            <div class="mp-eq" id="mp-eq"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="mp-bar"><i id="mp-fill"></i></div>
+        <div class="mp-row">
+          <span class="mp-time" id="mp-cur">0:00</span>
+          <div class="mp-btns">
+            <button class="mp-btn" id="mp-prev" title="上一首"><svg viewBox="0 0 24 24"><path d="M7 5v14M19 5l-9 7 9 7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button>
+            <button class="mp-btn play" id="mp-play" title="播放 / 暂停"><svg viewBox="0 0 24 24"><path d="M8 5.5 19 12 8 18.5z" fill="currentColor"/></svg></button>
+            <button class="mp-btn" id="mp-next" title="下一首"><svg viewBox="0 0 24 24"><path d="M17 5v14M5 5l9 7-9 7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button>
+          </div>
+          <span class="mp-time" id="mp-dur">0:00</span>
+        </div>
+        <div class="mp-vol">
+          <svg viewBox="0 0 24 24"><path d="M5 10v4h3l4 3.5v-11L8 10H5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5a4 4 0 0 1 0 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input type="range" id="mp-volume" min="0" max="1" step="0.02" value="0.85" />
+        </div>
+      </section>
+
+      <section class="panel panel-memo">
+        <div class="panel-head">
+          <div>
+            <h3>Idol Board</h3>
+            <span>拖拽摆位 · 双击写字 · 自定义你的墙</span>
+          </div>
+          <div class="memo-tools">
+            <button class="mini nb-desktop-only" id="memo-add-photo">+ 照片</button>
+            <button class="mini" id="memo-add-note">+ 便签</button>
+            <button class="mini" id="memo-clear">清空</button>
+          </div>
+        </div>
+        <div class="memo-board" id="memo-board">
+          <div class="memo-empty" id="memo-empty">
+            <b>贴上你的偶像</b>
+            <span>专辑封面、演唱会照片、签名都可以放上来</span>
+          </div>
+        </div>
+        <input type="file" id="memo-file" accept="image/*" multiple hidden />
+      </section>
+    </div>
+
+    <div class="content-head" id="home-head">
+      <h2 id="list-title">曲库</h2>
+      <span class="content-sub" id="list-sub">搜索你喜欢的歌，AI 会自动为它写谱</span>
+    </div>
+
+    <div class="cards" id="result-list"></div>
+
+    <div class="empty-state" id="empty-state">
+      <div class="empty-orbit"><span></span><span></span><span></span></div>
+      <p>输入歌名或歌手，选一首开始</p>
+      <span class="empty-sub">选中后 1 秒内生成专属谱面 · Phira 自由 X 判定</span>
+    </div>
+  </section>
+
+  <!-- ---------- 本地音乐 ---------- -->
+  <section class="view" id="view-local">
+    <div class="content-head padded">
+      <h2>本地音乐</h2>
+      <span class="content-sub" id="local-sub">导入电脑里的歌，离线也能玩</span>
+    </div>
+    <div class="local-actions">
+      <button class="btn primary nb-desktop-only" id="btn-import-files">导入文件</button>
+      <button class="btn ghost nb-desktop-only" id="btn-import-folder">导入文件夹</button>
+      <button class="btn ghost nb-desktop-only" id="btn-rescan">重新扫描</button>
+      <span class="scan-status" id="scan-status"></span>
+    </div>
+    <div class="cards" id="local-list"></div>
+    <div class="empty-state" id="local-empty">
+      <div class="empty-orbit"><span></span><span></span><span></span></div>
+      <p>还没有本地曲目</p>
+      <span class="empty-sub">支持 mp3 / flac / m4a / wav / ogg，自动读取封面与内嵌歌词</span>
+    </div>
+  </section>
+
+  <!-- ---------- 我的歌单（登录账号） ---------- -->
+  <section class="view" id="view-mine">
+    <div class="content-head padded">
+      <h2>我的歌单</h2>
+      <span class="content-sub" id="mine-sub">登录音源账号后，这里会列出你账号里的歌单</span>
+    </div>
+    <div class="local-actions">
+      <div class="source-chips" id="mine-prov">
+        <button class="chip active" data-p="netease">网易云</button>
+        <button class="chip" data-p="qq">QQ 音乐</button>
+        <button class="chip" data-p="qishui">汽水音乐</button>
+      </div>
+      <button class="btn ghost" id="btn-mine-refresh">刷新</button>
+      <button class="btn ghost" id="btn-mine-login">登录账号</button>
+      <span class="scan-status" id="mine-status"></span>
+    </div>
+    <div class="pl-grid" id="mine-playlists"></div>
+    <div class="mine-tracks-head" id="mine-tracks-head" style="display:none">
+      <h3 id="mine-pl-name">歌单曲目</h3>
+      <span id="mine-pl-sub"></span>
+    </div>
+    <div class="cards" id="mine-tracks"></div>
+    <div class="empty-state" id="mine-empty">
+      <div class="empty-orbit"><span></span><span></span><span></span></div>
+      <p>还没有歌单</p>
+      <span class="empty-sub">先到右上角登录网易云 / QQ 音乐 / 汽水音乐，账号里的歌单和收藏都会出现在这里</span>
+    </div>
+  </section>
+
+  <!-- ---------- 记录 ---------- -->
+  <section class="view" id="view-records">
+    <div class="content-head padded">
+      <h2>游玩记录</h2>
+      <span class="content-sub">最近 30 场 · 分数与评级</span>
+    </div>
+    <div class="records" id="record-list"></div>
+    <div class="empty-state" id="record-empty">
+      <div class="empty-orbit"><span></span><span></span><span></span></div>
+      <p>还没有战绩</p>
+      <span class="empty-sub">玩一局，这里会留下你的最高分与评级</span>
+    </div>
+  </section>
+
+  <!-- ---------- 游戏（Phira 判定内核整窗嵌入；Chromium 页面保持纯黑，避免表面交替闪现旧版 UI） ---------- -->
+  <section class="view" id="view-game">
+    <div class="game-stage"></div>
+  </section>
+</main>
+
+<!-- ============ 选曲详情 ============ -->
+<div class="overlay" id="ov-song">
+  <div class="sheet song-sheet">
+    <button class="overlay-close" data-close="ov-song"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    <div class="song-left">
+      <div class="cover-frame"><img id="sd-cover" alt="" /><span class="cover-glow"></span></div>
+      <div class="wave" id="sd-wave"></div>
+    </div>
+    <div class="song-right">
+      <div class="sd-source" id="sd-source">网易云音乐</div>
+      <h3 id="sd-title">歌曲名</h3>
+      <p class="sd-artist" id="sd-artist">歌手</p>
+      <div class="sd-meta">
+        <span id="sd-album">专辑</span><i></i><span id="sd-duration">0:00</span>
+      </div>
+      <div class="diff-picker" id="diff-picker">
+        <button class="diff-card active" data-diff="normal"><b>普通</b><span>节奏与旋律</span></button>
+        <button class="diff-card" data-diff="hard"><b>困难</b><span>密集连打</span></button>
+      </div>
+      <div class="sd-lyric" id="sd-lyric">正在读取歌词…</div>
+      <div class="sd-actions">
+        <button class="btn primary lg" id="btn-start">开始游戏 <span class="kbd">Space</span></button>
+        <button class="btn ghost lg" id="btn-preview">试听 20 秒</button>
+        <button class="btn ghost lg nb-desktop-only" id="btn-import-chart">导入曲谱</button>
+      </div>
+      <div class="sd-import-row">
+        <button class="mini wide nb-desktop-only" id="btn-phira-chart">Phira 谱面库 · 搜现成谱面</button>
+      </div>
+      <div class="sd-foot">
+        <div class="sdf-item"><b id="sdf-ai">AI 谱面</b><span id="sdf-ai-desc">双通道拆 kick / hat，音符落在自由 X 坐标上</span></div>
+        <div class="sdf-item"><b id="sdf-keys">AUTO</b><span>Phira 判定 · 键盘 / 触控全局最早命中</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 导入曲谱 / Phira 谱面库 ============ -->
+<div class="overlay" id="ov-chart">
+  <div class="sheet chart-sheet">
+    <button class="overlay-close" data-close="ov-chart"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    <h3>导入曲谱</h3>
+    <p class="chart-sub">支持 Phira 谱面包 <b>.pez</b>、RPE <b>chart.json</b>、PE <b>.pec</b>。导入后交给 Phira 内核按自由 X 判定游玩。</p>
+    <div class="chart-local">
+      <button class="btn ghost lg nb-desktop-only" id="btn-chart-local">选择本地谱面文件</button>
+      <span id="chart-local-hint">.pez 压缩包可直接选中，无需先解压</span>
+    </div>
+    <div class="chart-search">
+      <input id="chart-q" placeholder="搜索 Phira 谱面：Whiplash / aespa / 曲师…" spellcheck="false" />
+      <button class="btn primary" id="btn-chart-search">搜索</button>
+    </div>
+    <div class="chart-list" id="chart-list">
+      <div class="chart-empty">输入关键词，从 Phira 谱面库直接下载现成谱面</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 分析中 ============ -->
+<div class="overlay analyze" id="ov-analyze">
+  <div class="an-box">
+    <div class="an-rings"><span></span><span></span><span></span><i class="an-core"></i></div>
+    <h3 id="an-title">AI 正在听这首歌</h3>
+    <p id="an-step">解析音频波形…</p>
+    <div class="an-track"><i id="an-fill"></i></div>
+    <div class="an-bars" id="an-bars"></div>
+    <div class="an-meta" id="an-meta"></div>
+  </div>
+</div>
+
+<!-- ============ 结算 ============ -->
+<div class="overlay" id="ov-result">
+  <div class="sheet result-sheet">
+    <div class="rank-wrap">
+      <img id="rs-cover" alt="" />
+      <div class="rank" id="rs-rank">S</div>
+      <div class="rank-sub">RANK</div>
+    </div>
+    <div class="rs-main">
+      <div class="rs-song">
+        <div>
+          <div class="rs-title" id="rs-title">—</div>
+          <div class="rs-artist" id="rs-artist">—</div>
+        </div>
+      </div>
+      <div class="rs-score" id="rs-score">0</div>
+      <div class="rs-acc"><span id="rs-acc">0.00%</span><i></i><span id="rs-combo">0 MAX COMBO</span></div>
+      <div class="rs-grid">
+        <div><b id="rs-perfect">0</b><span id="rs-l-perfect">PERFECT</span></div>
+        <div><b id="rs-great">0</b><span id="rs-l-great">GOOD</span></div>
+        <div><b id="rs-good">0</b><span id="rs-l-good">BAD</span></div>
+        <div><b id="rs-miss">0</b><span>MISS</span></div>
+      </div>
+      <div class="rs-actions">
+        <button class="btn primary lg" id="btn-again">再来一次</button>
+        <button class="btn ghost lg" id="btn-back">返回曲库</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 登录 ============ -->
+<div class="overlay" id="ov-login">
+  <div class="sheet login-sheet">
+    <button class="overlay-close" data-close="ov-login"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    <h3>登录音源账号</h3>
+    <p class="login-sub">登录后可播放会员曲目（完整版）并同步歌单</p>
+
+    <!-- 已登录账号卡 -->
+    <div class="acct-card" id="acct-card" style="display:none">
+      <img class="acct-avatar" id="acct-avatar" alt="" />
+      <div class="acct-meta">
+        <b id="acct-name">—</b>
+        <span id="acct-provider">—</span>
+      </div>
+      <span class="acct-vip" id="acct-vip">VIP</span>
+    </div>
+
+    <div class="prov-tabs" id="prov-tabs">
+      <button data-p="netease" class="active">网易云</button>
+      <button data-p="qishui">汽水音乐</button>
+      <button data-p="qq">QQ 音乐</button>
+    </div>
+    <p class="prov-status" id="prov-status"></p>
+
+    <!-- 扫码区（网易云 / 汽水） -->
+    <div class="qr-box" id="qr-box"><img id="qr-img" alt="二维码" /><span class="qr-loading" id="qr-loading">生成中…</span></div>
+    <p class="qr-state" id="qr-state">请使用网易云音乐 App 扫码</p>
+
+    <!-- QQ 音乐：官方登录窗口（扫码 / 密码由官方页面提供） -->
+    <div class="qq-login" id="qq-login" style="display:none">
+      <div class="qq-hero">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 30V20l10-5 10 5v10l-10 5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M24 15v20M14 20l20 10M34 20L14 30" stroke="currentColor" stroke-width="1" opacity=".6"/></svg>
+        <p class="qq-hero-desc">打开 QQ 音乐官方登录页，用手机 QQ <b>扫码</b> 或账号密码登录。<br/>登录成功后窗口会自动关闭并同步到本软件。</p>
+        <p class="qq-sync-hint" hidden>请在电脑端 NING Beat 登录 QQ 音乐，手机会自动同步登录状态。</p>
+      </div>
+      <button class="btn primary nb-desktop-only" id="btn-qq-window">打开 QQ 音乐登录窗口</button>
+      <details class="qq-cookie">
+        <summary>使用 Cookie 登录（备用）</summary>
+        <p class="qq-tip">在浏览器登录 y.qq.com 后，按 F12 → Network → 任意请求的 Cookie 整段复制粘贴：</p>
+        <textarea id="qq-cookie-input" spellcheck="false" placeholder="粘贴包含 uin / qqmusic_key 的 Cookie…"></textarea>
+        <button class="btn ghost" id="btn-qq-cookie">用 Cookie 登录</button>
+      </details>
+    </div>
+
+    <div class="login-actions">
+      <button class="btn ghost" id="btn-qr-refresh">刷新二维码</button>
+      <button class="btn ghost" id="btn-logout">退出当前平台登录</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 公告 ============ -->
+<div class="overlay" id="ov-notice">
+  <div class="sheet notice-sheet">
+    <button class="overlay-close" data-close="ov-notice"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    <h3>公告</h3>
+    <div class="notice-body">
+      <p class="notice-ver"><b>v1.5.5 测试版</b> · 更新日期 2026-12-04</p>
+      <h4>v1.5.5 更新通告（相比 v1.5）</h4>
+      <ul>
+        <li><b>AI 写谱模型全面升级</b>：基于 5000+ 张社区谱面训练的人声优先模型，音块真正卡在歌词人声上，不再被背景鼓点带偏。</li>
+        <li><b>难度重构</b>：精简为「普通 / 困难」两档，差距拉大；普通难度密度明显上调，不再过于休闲。</li>
+        <li><b>判定修复</b>：修复关闭自动打谱后，长条 / 滑键仍会被键盘自动触发的内核 bug。</li>
+        <li><b>白屏修复</b>：部分电脑对局区域整块白屏的问题（DirectComposition 兼容）已解决。</li>
+        <li><b>屏闪根治</b>：内核改为独立窗口渲染，与界面绘制完全隔离，对局不再闪出旧界面。</li>
+        <li><b>瘦身提速</b>：移除 AI 精修与封面粒子特效等旧模块，包体更小；第一版游戏界面遗留代码已彻底清理。</li>
+        <li><b>回归与修复</b>：公告回归；主页播放器失效问题已修复。</li>
+      </ul>
+      <h4>开源基础与致谢</h4>
+      <ul>
+        <li>判定 / 谱面 / 渲染内核：<b>Phira</b>（GPL-3.0）</li>
+        <li>音源引擎：Mineradio（GPL-3.0）</li>
+        <li>二创作者：<b>LIUXUN</b></li>
+        <li>音块皮肤「霞」：星鹿ELEC；打击音效：小赵同学</li>
+      </ul>
+      <h4>告示</h4>
+      <ul>
+        <li>歌词系统目前仅支持 QQ 音乐。</li>
+        <li>「气口留白」写谱规则已回退为默认关闭，后续版本再行打磨。</li>
+        <li>测试版本不代表最终品质。</li>
+      </ul>
+      <p class="notice-afd">爱发电主页：
+        <a href="https://afdian.com/a/NINGame?utm_source=copylink&utm_medium=link" id="notice-afdian" target="_blank" rel="noopener">afdian.com/a/NINGame</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 设置 ============ -->
+<div class="overlay" id="ov-settings">
+  <div class="sheet settings-sheet">
+    <button class="overlay-close" data-close="ov-settings"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+    <h3>设置</h3>
+
+    <div class="set-group">画面</div>
+    <div class="set-row">
+      <label>全屏模式 <small>F11 也可以切换</small></label>
+      <div class="set-ctl seg" id="set-fullscreen"><button data-v="off" class="active">窗口</button><button data-v="on">全屏</button></div>
+    </div>
+    <div class="set-row">
+      <label>窗口分辨率 <small>全屏时由显卡决定</small></label>
+      <div class="set-ctl">
+        <select id="set-resolution">
+          <option value="1280x800">1280 × 800</option>
+          <option value="1440x900" selected>1440 × 900</option>
+          <option value="1600x1000">1600 × 1000</option>
+          <option value="1920x1080">1920 × 1080</option>
+        </select>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>帧率上限 <small>省电或追求丝滑</small></label>
+      <div class="set-ctl seg" id="set-fps"><button data-v="0">不限</button><button data-v="60">60</button><button data-v="120" class="active">120</button><button data-v="144">144</button></div>
+    </div>
+    <div class="set-row">
+      <label>背景亮度</label>
+      <div class="set-ctl"><input type="range" id="set-bright" min="20" max="120" step="1" /><b id="set-bright-v">70</b></div>
+    </div>
+
+    <div class="set-group">主题与动态背景</div>
+    <div class="set-row">
+      <label>主题色 <small>影响强调色、判定线与轨道光</small></label>
+      <div class="set-ctl theme-swatches" id="set-accent">
+        <button data-c="#00F5D4" style="--c:#00F5D4" class="active"></button>
+        <button data-c="#8B7BFF" style="--c:#8B7BFF"></button>
+        <button data-c="#FF5C9D" style="--c:#FF5C9D"></button>
+        <button data-c="#F4D28A" style="--c:#F4D28A"></button>
+        <button data-c="#5CC8FF" style="--c:#5CC8FF"></button>
+        <input type="color" id="set-accent-custom" value="#00F5D4" />
+      </div>
+    </div>
+    <div class="set-row">
+      <label>背景模式</label>
+      <div class="set-ctl seg" id="set-bgmode">
+        <button data-v="particles" class="active">粒子星云</button>
+        <button data-v="aurora">极光流光</button>
+        <button data-v="cover">专辑封面</button>
+        <button data-v="custom">自定义</button>
+        <button data-v="plain">纯色</button>
+      </div>
+    </div>
+    <div class="set-row nb-desktop-only">
+      <label>自定义背景 <small>选一张图片或一段视频做全局背景（视频建议 1080p 以内，较吃性能）</small></label>
+      <div class="set-ctl custombg-ctl">
+        <button class="mini" id="btn-bg-img">选图片</button>
+        <button class="mini" id="btn-bg-video">选视频</button>
+        <button class="mini" id="btn-bg-clear" title="移除自定义背景">清除</button>
+        <span class="custombg-name" id="custombg-name">未设置</span>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>粒子数量 <small>只对粒子星云生效</small></label>
+      <div class="set-ctl"><input type="range" id="set-pdensity" min="0.2" max="2" step="0.1" /><b id="set-pdensity-v">1.0</b></div>
+    </div>
+    <div class="set-row">
+      <label>粒子速度</label>
+      <div class="set-ctl"><input type="range" id="set-pspeed" min="0.2" max="2.5" step="0.1" /><b id="set-pspeed-v">1.0</b></div>
+    </div>
+
+    <div class="set-group">音频</div>
+    <div class="set-row">
+      <label>音乐音量</label>
+      <div class="set-ctl"><input type="range" id="set-vol-music" min="0" max="1" step="0.02" /><b id="set-vol-music-v">90%</b></div>
+    </div>
+    <div class="set-row">
+      <label>音效音量</label>
+      <div class="set-ctl"><input type="range" id="set-vol-sfx" min="0" max="1" step="0.02" /><b id="set-vol-sfx-v">80%</b></div>
+    </div>
+    <div class="set-row">
+      <label>打击音效 <small>轻音 / 重音 / 长按各有不同反馈</small></label>
+      <div class="set-ctl seg" id="set-sfxstyle"><button data-v="off">关</button><button data-v="minimal" class="active">简约</button><button data-v="crisp">清脆</button></div>
+    </div>
+
+    <div class="set-group">谱面</div>
+    <div class="set-row nb-desktop-only">
+      <label>AI 模型写谱 <small id="ml-hint">神经网络听歌写谱：起音更贴真实人声/鼓点，推理约 3–10 秒；失败自动回退普通生成</small></label>
+      <div class="set-ctl seg" id="set-mlchart"><button data-v="on" class="active">开</button><button data-v="off">关</button></div>
+    </div>
+    <div class="set-row">
+      <label>全自动打谱 <small>开启后不用任何操作，音符全部自动 Perfect 触发；适合看谱、录屏和测试</small></label>
+      <div class="set-ctl seg" id="set-autoplay"><button data-v="off" class="active">关</button><button data-v="on">开</button></div>
+    </div>
+
+    <div class="set-group">判定</div>
+    <div class="set-row">
+      <label>判定偏移 <small>觉得音画不同步就调这里</small></label>
+      <div class="set-ctl"><button class="mini" data-off="-10">−</button><b id="set-offset">0 ms</b><button class="mini" data-off="10">+</button></div>
+    </div>
+    <div class="set-row">
+      <label>音符下落速度 <small>越大越靠近</small></label>
+      <div class="set-ctl"><input type="range" id="set-speed" min="0.8" max="2.6" step="0.05" /><b id="set-speed-v">1.30</b></div>
+    </div>
+    <div class="set-row">
+      <label>判定严格度</label>
+      <div class="set-ctl seg" id="set-strict">
+        <button data-v="lenient">宽松</button><button data-v="normal" class="active">标准</button><button data-v="strict">严格</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <label>失败判定 <small>关闭后血量归零也能打完</small></label>
+      <div class="set-ctl seg" id="set-fail"><button data-v="on" class="active">开启</button><button data-v="off">关闭</button></div>
+    </div>
+
+    <div class="set-group">键位</div>
+    <div class="set-row">
+      <label>键盘判定 <small>由 Phira 内核接管：自由 X、全局最早命中</small></label>
+      <div class="set-ctl"><button class="mini wide" disabled>D F J K · Space</button></div>
+    </div>
+
+    <div class="set-group">手机联机</div>
+    <div class="set-row">
+      <label>局域网联机 <small>手机连同一 WiFi 后，在网页界面远程选曲、写谱并下载谱面包</small></label>
+      <div class="set-ctl seg" id="set-lan"><button data-v="off" class="active">关</button><button data-v="on">开</button></div>
+    </div>
+    <div class="set-row">
+      <label>服务端口 <small>默认 23333，被占用时自动 +1 顺延</small></label>
+      <div class="set-ctl"><b id="lan-port">—</b></div>
+    </div>
+    <div class="set-row">
+      <label>配对码 <small>手机首次连接时输入的 6 位数字</small></label>
+      <div class="set-ctl"><b id="lan-code">------</b><button class="mini" id="btn-lan-code" title="重新生成配对码">刷新</button></div>
+    </div>
+    <div class="set-row lan-info-row">
+      <label>连接地址 <small>在手机浏览器 / WebView 打开下面地址完成配对</small></label>
+      <div class="set-ctl lan-ctl" id="lan-addr-list"></div>
+    </div>
+    <div class="set-row lan-info-row">
+      <label>已连接设备</label>
+      <div class="set-ctl lan-ctl" id="lan-devices">暂无设备</div>
+    </div>
+
+    <div class="set-group">数据</div>
+    <div class="set-row">
+      <label>谱面缓存</label>
+      <div class="set-ctl"><button class="mini wide" id="btn-clear-chart">清空已生成谱面</button></div>
+    </div>
+    <div class="set-row">
+      <label>游玩记录</label>
+      <div class="set-ctl"><button class="mini wide" id="btn-clear-records">清空成绩记录</button></div>
+    </div>
+
+    <p class="about">N.I.N.G. Beat · Necessary Idol Note Game —— 基于开源项目 Mineradio（GPL-3.0）音源引擎构建的节奏游戏二创。音源版权归各平台与版权方所有，仅供个人试听与练习。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/analysis-core.js"></script>
+<script src="js/chart-import.js"></script>
+<script src="js/api.js"></script>
+<script src="js/lrc.js"></script>
+<script src="js/bgfx.js"></script>
+<script src="js/android-bridge.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

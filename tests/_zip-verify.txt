@@ -1,0 +1,20 @@
+total 1420
+--- head ---
+android/
+android/apk-base/
+android/build-android.ps1
+android/CONTRACT.md
+android/libs/
+android/ningbeat-debug.keystore
+android/libs/arm64-v8a/
+android/libs/arm64-v8a/libc++_shared.so
+docs/ANDROID-HANDOFF.md => True
+dist/NINGBeat-android-debug.apk => True
+dist/NINGBeat-Phira-android-arm64-debug.apk => True
+android-app/build.ps1 => True
+android-app/app/src/main/java/com/ningbeat/phira/PhiraActivity.java => True
+.phira-ref/phira-main/phira/src/lib.rs => True
+android/apk-base/Phira-android-arm64-v8a-v0.8.3.apk => True
+mobile-www/js/particles.js => True
+public/game/js/app.js => True
+tests/handoff-report.md => False

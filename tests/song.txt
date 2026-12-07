@@ -1,0 +1,22 @@
+﻿{
+ "provider": "netease",
+ "source": "netease",
+ "type": "song",
+ "id": 2676664123,
+ "name": "Ditto (Areia Remix)",
+ "artist": "NewJeans",
+ "artists": [
+  {
+   "id": 53457899,
+   "name": "NewJeans"
+  }
+ ],
+ "artistId": 53457899,
+ "album": "",
+ "albumId": "",
+ "cover": "http://p3.music.126.net/hCke29-1cW1vyAgbIZtsFA==/109951170498390375.jpg",
+ "duration": 196545,
+ "popularity": 100,
+ "searchRank": null,
+ "fee": 0
+}

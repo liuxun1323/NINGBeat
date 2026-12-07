@@ -1,0 +1,5 @@
+﻿{
+    "title":  "N.I.N.G. Beat · Necessary Idol Note Game",
+    "url":  "http://127.0.0.1:5607/game/index.html",
+    "webSocketDebuggerUrl":  "ws://127.0.0.1:9222/devtools/page/72F40F7B546EE122BC2C64F05AF22408"
+}

@@ -1,0 +1,29 @@
+﻿splash hidden: true
+daily items: 8 di-play: 8
+daily sub: 点击卡片开始打歌 · ▶ 直接听
+SHOT v12-01-home
+cards: 30
+acts overlap check: go=412,781,47,28 play=468,782,26,26 overlapArea=0
+SHOT v12-02-results
+audio ready after 1 s
+lyric preview: Woo woo woo woo ooh
+Woo woo woo woo
+Stay in the middle
+Like you a little
+stage ready after 1 s
+chart: {"version":3,"bpm":133.96,"notes":905,"beats":438,"down":1,"beatIv":0.448,"kinds":{"light":689,"accent":195,"hold":21},"stats":{"total":905,"tap":884,"hold":21,"accent":201,"lyric":72,"nps":4.61}}
+sfx settings: {"style":"crisp","audio":"running"}
+t≈ 14.4 visible notes: 9
+lyric stack cur: Woo woo woo woo stack lines: 69
+SHOT v12-03-game-a
+SHOT v12-03-game-b
+stats@70s: {"perfect":298,"great":0,"good":0,"miss":0,"combo":298,"maxCombo":298,"weight":298,"total":905,"acc":100,"score":1000000,"failed":false}
+lyric cur@70s: Ra-ta-ta-ta 울린 심장 (Ra-ta-ta-ta)
+SHOT v12-03-game-c
+coverFx off → {"on":false,"state":"idle"}
+coverFx on → {"on":true,"state":"playing"}
+sfx style → crisp
+settings rows: 21 coverfx seg: true sfx seg: true
+SHOT v12-04-settings
+ERRORS: 0 
+

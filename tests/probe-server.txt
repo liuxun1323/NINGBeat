@@ -1,0 +1,71 @@
+== server.js size/lines
+E:\NINGBeat\server.js bytes=280032 lines=6713
+== listen port / createServer
+L108: handleQishuiReportRecentlyPlayed,
+L122: const PORT = process.env.PORT || 3000;
+L172: port: 23333,
+L173: actualPort: 0,
+L286: accountDurationSync: result.accountDurationSync || 'unsupported',
+L3086: }, { headers: { Referer: 'https://y.qq.com/portal/profile.html' } });
+L3105: }, { headers: { Referer: 'https://y.qq.com/portal/profile.html' } });
+L3956: }, { headers: { Referer: 'https://y.qq.com/portal/player.html' } });
+L4566: function normalizeListenReportProvider(value) {
+L4572: function listenReportSongId(provider, song) {
+L4581: function validateListenReport(body) {
+L4584: const provider = normalizeListenReportProvider(
+== upstream hosts in server.js
+10	https://y.qq.com
+8	https://c.y.qq.com
+2	http://localhost
+2	https://github.com
+2	https://music.163.com
+2	https://u.y.qq.com
+1	http://ip-api.com
+1	https://api.github.com
+1	https://api.open-meteo.com
+1	https://geocoding-api.open-meteo.com
+1	https://q1.qlogo.cn
+1	https://ws.stream.qqmusic.qq.com
+1	https://www.qishui.com
+1	https://y.gtimg.cn
+== /api route definitions (first 40)
+L127: '/api/login/cookie',
+L128: '/api/login/qr/key',
+L129: '/api/login/qr/create',
+L130: '/api/login/qr/check',
+L131: '/api/qq/login/cookie',
+L132: '/api/kugou/login/cookie',
+L133: '/api/qishui/login/qrcode',
+L134: '/api/qishui/login/check',
+L4747: if (pn === '/api/pair/check') {
+L4754: if (pn === '/api/pair/info') {
+L4769: if (pn === '/api/remote/chart') {
+L4832: if (pn === '/api/spotify' || pn.indexOf('/api/spotify/') === 0) {
+L4847: if (pn === '/api/app/version') {
+L4864: if (pn === '/api/platform/capabilities') {
+L4891: if (pn === '/api/listen/report') {
+L4911: if (pn === '/api/listen/total') {
+L4934: if (pn === '/api/update/latest') {
+L4947: pn === '/api/update/download'
+L4948: || pn === '/api/update/download/status'
+L4949: || pn === '/api/update/patch'
+L4950: || pn === '/api/update/patch/status'
+L4961: if (pn === '/api/beatmap/cache/status') {
+L4975: if (pn === '/api/cuefield/transition') {
+L5009: if (pn === '/api/cuefield/feedback') {
+L5032: if (pn === '/api/beatmap/cache') {
+L5076: if (pn === '/api/discover/home') {
+L5086: if (pn === '/api/weather/radio') {
+L5107: if (pn === '/api/weather/ip-location') {
+L5118: if (pn === '/api/search') {
+L5129: if (pn === '/api/qq/search') {
+L5143: if (pn === '/api/kugou/search') {
+L5157: if (pn === '/api/kugou/recommendations') {
+L5168: if (pn === '/api/spotify/status') {
+L5178: if (pn === '/api/spotify/setup/diagnostics') {
+L5195: if (pn === '/api/spotify/config') {
+L5234: if (pn === '/api/spotify/logout') {
+L5244: if (pn === '/api/spotify/user/playlists') {
+L5256: if (pn === '/api/spotify/song/like/check') {
+L5268: if (pn === '/api/spotify/song/like') {
+L5293: if (pn === '/api/spotify/album/like/check') {

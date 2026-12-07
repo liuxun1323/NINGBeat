@@ -1,0 +1,10 @@
+NINGBeat-安卓交接-真机测试版-20261203.zip 252.9 MB 21:44:58
+entries 1445
+NINGBeat/AI-CONTEXT.md => True
+NINGBeat/PROJECT-STATE.json => True
+NINGBeat/README-FIRST.md => True
+NINGBeat/setup-build-env.ps1 => True
+NINGBeat/dist/app-debug.apk => True
+NINGBeat/tests/handoff-report.md => True
+core exit=0 252.9 MB
+

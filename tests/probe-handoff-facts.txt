@@ -1,0 +1,158 @@
+===== APK =====
+E:\NINGBeat\android-app\app\build\outputs\apk\debug\app-debug.apk
+   size=64,827,316 B  time=2026/12/3 16:22:07  sha256=98EDF7DD65036E6DE5348915945A0A0CE1DD42131135D78E92B4F55CA8F6F919
+E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk
+   size=64,827,316 B  time=2026/12/3 16:22:07  sha256=98EDF7DD65036E6DE5348915945A0A0CE1DD42131135D78E92B4F55CA8F6F919
+
+===== jniLibs so =====
+E:\NINGBeat\android-app\app\src\main\jniLibs\arm64-v8a\libc++_shared.so  1,794,776 B  sha256=46B51D661454B9CFAF42C1DC90893B5AD601B7A7FFC2E09D44BB3CC9D20E7AE2
+E:\NINGBeat\android-app\app\src\main\jniLibs\arm64-v8a\libphira.so  28,432,760 B  sha256=BBC50E1FD29F94DCCD0D0DC8B58F83EDC7D5E97CCD29ECAA5D4940A69E0C7905
+
+===== 根目录一级 =====
+DIR  .android-sdk                            0
+DIR  .phira-ref                              0
+DIR  .toolchain                              0
+DIR  .venv                                   0
+DIR  ai-prototype                            0
+DIR  ai-prototype-wgpu                       0
+DIR  analysis                                0
+DIR  android                                 0
+DIR  android-app                             0
+DIR  build                                   0
+DIR  cuefield                                0
+DIR  dataset                                 0
+DIR  desktop                                 0
+DIR  desktop-game                            0
+DIR  dist                                    0
+DIR  docs                                    0
+DIR  gpu-runtime                             0
+DIR  ml                                      0
+DIR  mobile-www                              0
+DIR  models                                  0
+DIR  node_modules                            0
+DIR  phira-dist                              0
+DIR  phira-skin                              0
+DIR  phira-skin-xia                          0
+DIR  public                                  0
+DIR  qishui-audio-decryptor                  0
+DIR  qishui-auth-v6                          0
+DIR  scripts                                 0
+DIR  tests                                   0
+DIR  tools                                   0
+FILE .gitattributes                        149
+FILE .gitignore                            981
+FILE .qishui-qr-login.json                 328
+FILE .qq-cookie                            942
+FILE 使用说明.txt                            1,502
+FILE CHANGELOG.md                       15,351
+FILE dj-analyzer.js                     33,794
+FILE electron-builder.internal-beta.json        1,873
+FILE kugou-api.js                       90,431
+FILE LICENSE                            28,529
+FILE NOTICE.md                           5,356
+FILE package-lock.json                 161,250
+FILE package.json                        2,430
+FILE PRIVACY.md                            974
+FILE probe.txt                           2,039
+FILE probe2.txt                          1,063
+FILE qishui-api.js                     135,652
+FILE qishui-auth-v6.js                  20,224
+FILE qishui-qr-login.js                  4,964
+FILE qq-vip-api.js                      27,539
+FILE quick-check.bat                     1,056
+FILE README.md                           8,631
+FILE RELEASE.md                          2,698
+FILE SECURITY.md                         1,046
+FILE server.js                         280,032
+FILE spotify-api.js                     62,712
+FILE srv.log                             2,270
+FILE start-mineradio.bat                   458
+FILE tiny.onnx                             110
+
+===== 脚本清单 =====
+E:\NINGBeat\.toolchain\mingw64\lib\python3.9\venv\scripts\common\Activate.ps1    8,834 B
+E:\NINGBeat\.venv\Scripts\Activate.ps1                                    9,031 B
+E:\NINGBeat\android\build-android.ps1                                     4,993 B
+E:\NINGBeat\android-app\build.ps1                                         1,289 B
+E:\NINGBeat\android-app\copy-assets.ps1                                   2,174 B
+E:\NINGBeat\android-app\copy-libs.ps1                                       393 B
+E:\NINGBeat\dist\NINGBeat-1.4.1-win64\win-unpacked\resources\app\tools\make-skin.ps1    6,732 B
+E:\NINGBeat\dist\NINGBeat-1.4.1-win64\win-unpacked\resources\app\tools\phira-window.ps1    2,825 B
+E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\app\tools\make-skin.ps1    6,732 B
+E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\app\tools\phira-window.ps1    2,825 B
+E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\app\tools\dump-windows.ps1    2,235 B
+E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\app\tools\make-skin.ps1    6,732 B
+E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\app\tools\phira-window.ps1    2,825 B
+E:\NINGBeat\dist\NINGBeat-1.5.2-win64\resources\app\tools\dump-windows.ps1    2,235 B
+E:\NINGBeat\dist\NINGBeat-1.5.2-win64\resources\app\tools\make-skin.ps1    6,732 B
+E:\NINGBeat\dist\NINGBeat-1.5.2-win64\resources\app\tools\phira-window.ps1    2,825 B
+E:\NINGBeat\dist\win-unpacked\resources\app\tools\dump-windows.ps1        2,235 B
+E:\NINGBeat\dist\win-unpacked\resources\app\tools\make-skin.ps1           6,732 B
+E:\NINGBeat\dist\win-unpacked\resources\app\tools\phira-window.ps1        2,825 B
+E:\NINGBeat\scripts\check-wallpaper-engine-audio-session.ps1             16,165 B
+E:\NINGBeat\scripts\check-wallpaper-engine-dwm-thumbnail.ps1              5,775 B
+E:\NINGBeat\scripts\check-wallpaper-engine-window-list.ps1                3,087 B
+E:\NINGBeat\scripts\check-wallpaper-mode-window-tree.ps1                  3,999 B
+E:\NINGBeat\tests\capture-window.ps1                                      2,316 B
+E:\NINGBeat\tests\check-child.ps1                                         1,285 B
+E:\NINGBeat\tests\check-zorder.ps1                                        3,084 B
+E:\NINGBeat\tests\diag-rect.ps1                                           2,311 B
+E:\NINGBeat\tests\embed-parent.ps1                                        2,197 B
+E:\NINGBeat\tests\form-debug.ps1                                            758 B
+E:\NINGBeat\tests\pack-revert.ps1                                           843 B
+E:\NINGBeat\tests\probe-lyric.ps1                                           842 B
+E:\NINGBeat\tests\probe-py.ps1                                            1,162 B
+E:\NINGBeat\tests\probe.ps1                                                 367 B
+E:\NINGBeat\tests\run-cuda.ps1                                              813 B
+E:\NINGBeat\tests\run-diag.ps1                                              372 B
+E:\NINGBeat\tests\send-esc.ps1                                            1,905 B
+E:\NINGBeat\tests\toggle-chrome-child.ps1                                 1,734 B
+E:\NINGBeat\tests\probe-out\probe-lib.ps1                                 3,001 B
+E:\NINGBeat\tests\probe-out\probe-mineradio1.ps1                            629 B
+E:\NINGBeat\tests\probe-out\probe-mineradio2.ps1                          2,317 B
+E:\NINGBeat\tests\probe-out\probe-mineradio3.ps1                            958 B
+E:\NINGBeat\tests\probe-out\probe-mineradio4.ps1                          1,028 B
+E:\NINGBeat\tests\probe-out\probe-phira.ps1                               1,103 B
+E:\NINGBeat\tests\probe-out\probe-phira2.ps1                              1,226 B
+E:\NINGBeat\tools\dump-windows.ps1                                        2,235 B
+E:\NINGBeat\tools\make-skin.ps1                                           6,732 B
+E:\NINGBeat\tools\phira-window.ps1                                        2,825 B
+
+===== docs 目录 =====
+docs exists = True
+   3D_PLAYLIST_SHELF_MEMORY.md  9443
+   DESKTOP_LYRICS_VISUAL.md  2190
+   GLASS_SVG_TEXTURE.md  8896
+   INSTALLER_STYLE.md  4513
+   LOW_SPEC_OPTIMIZATION_DOCTRINE.md  17022
+   RELEASE_NOTES_v1.1.0.md  2379
+   RELEASE_NOTES_v2.2.0.md  928
+   SUPPORT.md  331
+   THIRD_PARTY_PORTS.md  4060
+   UPDATE_DELIVERY.md  1457
+
+===== handoff-report.md 前后 =====
+size=18193 time=2026/12/2 18:37:41
+--- headings ---
+L1: # NING Beat 真机链路验收报告（2026-12-02 17:55）
+L3: ## 1. 根因结论
+L5: ### 已修复并验证通过
+L9: ### 剩余卡点（未闭环，范围已锁定在壳 Activity/View 胶水层）
+L19: ## 2. 改动清单
+L21: ### 前端静态（手机刷新即生效，无需重建 APK）
+L27: ### 壳工程（需重建安装）
+L36: ### 三轮崩溃修复记录
+L41: ## 3. 截图与日志
+L43: ### 我们壳（com.ningbeat.beat）
+L57: ### 官方参考壳（org.flos.phira，第三版 debug 测试包重装）
+L67: ## 4. 链路每步 PASS / FAIL
+L82: ## 5. 待手测 / 待下一轮排查项
+L84: ### 已知需真人上手
+L89: ### 下一轮壳胶水排查建议（在 3 轮崩溃限额之外，需新授权）
+L96: ### 红线遵守情况
+L100: ## 暂停时的状态（2026-12-02 18:3x，UTC+8）
+L102: ### 一、手机上当前安装的包
+L109: ### 二、本轮已改文件清单（改动以磁盘为准）
+L122: ### 三、当前轮根因判断与已取证据
+L142: ### 四、下一步建议（从哪里继续、预判的坎）
+L148: ### 五、剩余手测项（真人上手）

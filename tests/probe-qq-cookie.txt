@@ -1,0 +1,62 @@
+== L378-400 getQQCookieFile
+}
+function getCookieFile() {
+  return process.env.COOKIE_FILE || DEFAULT_COOKIE_FILE;
+}
+function getQQCookieFile() {
+  return process.env.QQ_COOKIE_FILE || DEFAULT_QQ_COOKIE_FILE;
+}
+function getKugouCookieFile() {
+  return process.env.KUGOU_COOKIE_FILE || DEFAULT_KUGOU_COOKIE_FILE;
+}
+function getQishuiCookieFile() {
+  return process.env.QISHUI_COOKIE_FILE || DEFAULT_QISHUI_COOKIE_FILE;
+}
+function readConfiguredCookieFile(file) {
+  try {
+    if (file && fs.existsSync(file)) return fs.readFileSync(file, 'utf8').trim();
+  } catch (_) {}
+  return '';
+}
+function writeConfiguredCookieFile(file, value) {
+  try {
+    if (!file) return;
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, String(value || ''), 'utf8');
+  } catch (_) {}
+== cookie-ish files in AppData/Roaming/PULSE
+C:\Users\Administrator\AppData\Roaming\PULSE\charts\qq_000NVIwc0ezTOD_normal_187_0_v3_6_ai1.json	75590	2026/12/3 15:22:14
+C:\Users\Administrator\AppData\Roaming\PULSE\charts\stems_qq_000NVIwc0ezTOD_187_0.bin	16493412	2026/12/3 15:22:12
+C:\Users\Administrator\AppData\Roaming\PULSE\Network\Cookies	20480	2026/12/1 22:54:32
+C:\Users\Administrator\AppData\Roaming\PULSE\Network\Cookies-journal	0	2026/12/1 22:54:32
+C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\mineradio-qishui-auth-v6\Network\Cookies	20480	2026/12/2 13:49:16
+C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\mineradio-qishui-auth-v6\Network\Cookies-journal	0	2026/12/2 13:49:16
+C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\qqlogin\Network\Cookies	20480	2026/12/3 15:22:00
+C:\Users\Administrator\AppData\Roaming\PULSE\Partitions\qqlogin\Network\Cookies-journal	0	2026/12/3 15:22:00
+== settings.json keys
+offset
+speed
+strict
+brightness
+sfx
+fail
+volMusic
+volSfx
+sfxStyle
+fps
+fullscreen
+resolution
+accent
+bgMode
+pDensity
+pSpeed
+coverFx
+aiRefine
+aiGpu
+autoplay
+keys2
+keys4
+keys6
+lan
+mig12
+customBg

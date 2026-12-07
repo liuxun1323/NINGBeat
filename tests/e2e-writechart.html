@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>writechart e2e</title>
+</head>
+<body>
+<!-- 一次性端到端测试页（不打包进 APK）：离线解码→Worker 扒谱→PezBuild；在线搜歌取流状态。 -->
+<pre id="result">PENDING</pre>
+<pre id="chart-json" hidden></pre>
+<pre id="info-yml" hidden></pre>
+<script src="/js/analysis-core.js"></script>
+<script src="/js/pez-build.js"></script>
+<script src="/js/qq-api.js"></script>
+<script>
+(function () {
+  'use strict';
+  var R = { offline: {}, online: {} };
+  var out = document.getElementById('result');
+  function report() { out.textContent = JSON.stringify(R, null, 2); }
+
+  function elapsed(t) { return +(performance.now() - t).toFixed(1); }
+
+  async function runOffline() {
+    var t0 = performance.now();
+    var res = await fetch('/tests/out-chart/7509410307467324.mp3');
+    if (!res.ok) throw new Error('mp3 fetch HTTP ' + res.status);
+    var ab = await res.arrayBuffer();
+    R.offline.bytes = ab.byteLength;
+
+    var ctx = new (window.AudioContext || window.webkitAudioContext)();
+    var t1 = performance.now();
+    var buf = await ctx.decodeAudioData(ab.slice(0));
+    ab = null; // 立即释放字节副本
+    R.offline.sampleRate = buf.sampleRate;
+    R.offline.channels = buf.numberOfChannels;
+    R.offline.duration = +buf.duration.toFixed(3);
+    R.offline.decodeMs = elapsed(t1);
+
+    var mono = window.PulseAnalysis.toMono(buf);
+    var t2 = performance.now();
+    var chart = await new Promise(function (resolve, reject) {
+      var w = new Worker('/js/analysis-worker.js');
+      var copy = new Float32Array(mono);
+      mono = null;
+      w.onmessage = function (ev) {
+        var d = ev.data || {};
+        if (d.type === 'progress') {
+          R.offline.progress = Number(d.value) || 0;
+          R.offline.label = d.label || '';
+        } else if (d.type === 'done') {
+          w.terminate();
+          resolve(d.chart);
+        } else if (d.type === 'error') {
+          w.terminate();
+          reject(new Error(d.message || 'worker error'));
+        }
+      };
+      w.onerror = function (e) { reject(new Error(e.message || 'worker onerror')); };
+      w.postMessage(
+        { type: 'analyze', mono: copy, sampleRate: buf.sampleRate, diff: 'hard', lyrics: [] },
+        [copy.buffer]
+      );
+    });
+    R.offline.analyzeMs = elapsed(t2);
+    R.offline.noteCount = Array.isArray(chart.notes) ? chart.notes.length : 0;
+    R.offline.bpm = chart.bpm;
+    R.offline.durationOut = +(chart.duration || 0).toFixed(3);
+
+    var bundle = window.PezBuild.build(chart, {
+      name: 'E2E Offline', artist: 'E2E', charter: 'NING AI',
+      level: 'HD Lv.9', difficulty: 9, diff: 'hard',
+      audioFile: 'song.mp3', coverFile: 'cover.jpg', chartFile: 'chart.json'
+    });
+    R.offline.chartJsonBytes = bundle.chartJson.length;
+    R.offline.infoYml = bundle.infoYml;
+    document.getElementById('chart-json').textContent = bundle.chartJson;
+    document.getElementById('info-yml').textContent = bundle.infoYml;
+    var cj = JSON.parse(bundle.chartJson);
+    R.offline.rpeNoteCount = cj.judgeLineList[0].notes.length;
+    R.offline.totalMs = elapsed(t0);
+  }
+
+  async function runOnline() {
+    if (!window.QQApi) { R.online.error = 'QQApi missing'; return; }
+    window.QQApi.setHttp(function (req) {
+      var h = '';
+      try { h = btoa(JSON.stringify((req && req.headers) || {})); } catch (e) { h = ''; }
+      return fetch('/__qq?u=' + encodeURIComponent(req.url) + '&h=' + encodeURIComponent(h), {
+        method: req.method || 'GET',
+        body: req.body || null
+      }).then(function (r) {
+        return r.text().then(function (t) { return { status: r.status, headers: {}, text: t }; });
+      });
+    });
+    var list = await window.QQApi.search('aespa', 1, 10);
+    R.online.trackCount = list.length;
+    if (!list.length) { R.online.note = 'search returned empty'; return; }
+    var t = list[0];
+    R.online.firstTrack = { id: t.id, mid: t.mid, name: t.name, artist: t.artist, vip: !!t.vip };
+    var info = await window.QQApi.songUrl(t);
+    R.online.urlState = info && info.url ? 'ok' : 'blocked';
+    R.online.reason = info && (info.reason || info.error) || null;
+    R.online.message = info && info.message || null;
+    R.online.code = info && info.qqCode || null;
+    R.online.urlPrefix = info && info.url ? String(info.url).slice(0, 40) : '';
+  }
+
+  (async function () {
+    try { await runOffline(); } catch (e) { R.offline.error = e && e.message ? e.message : String(e); }
+    try { await runOnline(); } catch (e) { R.online.error = e && e.message ? e.message : String(e); }
+    report();
+  })();
+})();
+</script>
+</body>
+</html>

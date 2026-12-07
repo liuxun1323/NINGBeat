@@ -1,0 +1,22 @@
+E:\NINGBeat\tools\phira-export.js bytes=17335 lines=451
+== requires & function defs
+L20: const fs = require('fs');
+L21: const path = require('path');
+L39: function triple(beat) {
+L52: function laneToX(lane, lanes) {
+L58: function noteToRpe(note, bpm, lanes) {
+L84: function ev(startTimeBeat, endTimeBeat, start, end, easingType) {
+L99: function beatsOf(t, bpm) {
+L110: function buildLineEvents(chart, bpm) {
+L165: function buildChart(chart, meta) {
+L227: function yamlString(v) {
+L231: function buildInfo(chart, meta) {
+L270: const CRC_TABLE = (() => {
+L280: function crc32(buf) {
+L286: function dosTime(d) {
+L292: function makeZip(entries) {
+L356: function noteStats(chartJson) {
+L369: function exportChartDir(options) {
+L416: function exportPez(options) {
+L465: function main() {
+L493: module.exports = { exportPez, exportChartDir, buildChart, buildInfo, laneToX, triple, makeZip, NOTE_TYPE, LINE_Y, NOTE_SPEED };

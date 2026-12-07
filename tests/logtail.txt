@@ -1,0 +1,30 @@
+﻿[2026-12-02T10:20:07.497Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T10:22:12.992Z] app start v1.5.1 packaged=true dir=E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\app
+[2026-12-02T10:22:13.306Z] server ready port 7483
+[2026-12-02T10:22:13.467Z] window loaded on port 7483
+[2026-12-02T10:22:16.087Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T10:22:30.236Z] phira launched pid=22960 notes=844 dir=C:\Users\Administrator\AppData\Local\Temp\ningbeat-phira\chart-mx5z8oy2
+[2026-12-02T10:22:54.334Z] phira-window show code=0 SHOWN
+[2026-12-02T10:27:15.746Z] app start v1.5.1 packaged=false dir=E:\NINGBeat
+[2026-12-02T10:27:16.078Z] server ready port 8016
+[2026-12-02T10:27:17.659Z] window loaded on port 8016
+[2026-12-02T10:27:18.772Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T10:29:24.378Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-02T10:29:36.770Z] app start v1.5.1 packaged=false dir=E:\NINGBeat
+[2026-12-02T10:29:37.060Z] server ready port 8150
+[2026-12-02T10:29:38.660Z] window loaded on port 8150
+[2026-12-02T10:29:39.888Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T10:30:34.069Z] app start v1.5.1 packaged=false dir=E:\NINGBeat
+[2026-12-02T10:30:34.375Z] server ready port 8249
+[2026-12-02T10:30:35.911Z] phira launched pid=11936 notes=0 dir=E:\NINGBeat\tests\pez-sample
+[2026-12-02T10:30:35.912Z] AUTO_LAUNCH fired
+[2026-12-02T10:30:35.936Z] window loaded on port 8249
+[2026-12-02T10:30:37.166Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T10:31:11.924Z] phira-window show code=0 SHOWN
+[2026-12-02T10:31:55.541Z] app start v1.5.1 packaged=false dir=E:\NINGBeat
+[2026-12-02T10:31:55.841Z] server ready port 8316
+[2026-12-02T10:31:57.362Z] phira launched pid=30300 notes=0 dir=E:\NINGBeat\tests\pez-sample
+[2026-12-02T10:31:57.362Z] AUTO_LAUNCH fired
+[2026-12-02T10:31:57.427Z] window loaded on port 8316
+[2026-12-02T10:31:58.634Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBeat\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}
+[2026-12-02T10:32:33.312Z] phira-window show code=0 SHOWN

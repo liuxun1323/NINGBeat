@@ -1,0 +1,10 @@
+﻿[2.5s] account chips: [{"p":"netease","active":true,"op":""},{"p":"qq","active":false,"op":""},{"p":"qishui","active":false,"op":""}]
+[2.5s] click mine nav: view is-active
+[14.8s] timeout status: 
+[16.3s] playlist names: 
+[16.3s] empty visible: block | empty text: 还没登录网易云音乐
+SHOT mine-01
+[16.7s] tracks: 0 | head: 歌单曲目 /  | status: 
+[19.7s] after 2nd playlist: 歌单曲目 | tracks: 0 | status: 
+SHOT mine-02
+[20.1s] ERRORS: 0

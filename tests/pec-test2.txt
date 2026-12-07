@@ -1,0 +1,2 @@
+﻿{"lanes":4,"bpm":120,"notes":[{"t":1,"lane":2,"type":"tap","a":0,"dur":0},{"t":2,"lane":1,"type":"hold","a":0,"dur":2},{"t":3,"lane":0,"type":"tap","a":1,"dur":0}]}
+{"lanes":2,"bpm":120,"notes":[{"t":1,"lane":0,"type":"tap","a":0,"dur":0},{"t":2,"lane":1,"type":"hold","a":0,"dur":2},{"t":3,"lane":0,"type":"tap","a":1,"dur":0}]}

@@ -1,0 +1,2 @@
+APK: E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk
+no online device, skipping install

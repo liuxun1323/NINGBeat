@@ -1,0 +1,8 @@
+{
+  "stats": "{\"stats\":{\"total\":37,\"real\":32,\"tap\":30,\"click\":30,\"drag\":0,\"flick\":0,\"hold\":2,\"fake\":5,\"accent\":10,\"lyric\":0,\"nps\":2.67},\"bpm\":120.04}",
+  "launch": "{\"ok\":true,\"data\":{\"pid\":32680,\"notes\":37,\"dir\":\"C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Temp\\\\ningbeat-phira\\\\chart-mx5owv8d\"}}",
+  "shot1": "E:\\NINGBeat\\tests\\shots\\lyrics-1.png 1440x900",
+  "shot2": "E:\\NINGBeat\\tests\\shots\\lyrics-2.png 1440x900",
+  "shot3": "E:\\NINGBeat\\tests\\shots\\lyrics-3.png 1440x900",
+  "ended": "{\"code\":0,\"result\":{\"accuracy\":0.65625,\"autoplay\":true,\"completed\":false,\"counts\":[21,0,0,0],\"early\":0,\"earlyKind\":[0,0,0,0],\"late\":0,\"lateKind\":[0,0,0,0],\"maxCombo\":21,\"numOfNotes\":32,\"score\":656250,\"std\":0}}"
+}

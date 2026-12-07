@@ -1,0 +1,8 @@
+records entries 2125
+NINGBeat/
+NINGBeat/docs/
+NINGBeat/README-�ȶ���.md
+NINGBeat/tests/handoff-report.md => True
+NINGBeat/docs/ANDROID-HANDOFF.md => True
+NINGBeat/README-先读我.md => False
+NINGBeat/tests/shots/phone-c-home.png => True

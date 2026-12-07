@@ -1,0 +1,8 @@
+NINGBeat size 0.1 MB magic CF FA ED FE 0C 00 00 01
+NINGBeat Helper size 0.2 MB magic CF FA ED FE 0C 00 00 01
+--- code signature ---
+CodeResources exists True size 2,331.9 KB
+--- python runtime size (from zip) ---
+python-runtime total 233.4 MB (4920 entries)
+--- chartnet model in main app resources ---
+chartnet.onnx 2.1 MB

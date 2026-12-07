@@ -1,0 +1,88 @@
+﻿TAP version 13
+# Subtest: 桌面环境（无 NbNative）：不定义 pulse 与任何远程钩子，无全局副作用
+ok 1 - 桌面环境（无 NbNative）：不定义 pulse 与任何远程钩子，无全局副作用
+  ---
+  duration_ms: 1.8508
+  type: 'test'
+  ...
+# Subtest: 手机环境：定义 pulse；settings.set/get 走 NbNative prefs 持久化
+ok 2 - 手机环境：定义 pulse；settings.set/get 走 NbNative prefs 持久化
+  ---
+  duration_ms: 1.7615
+  type: 'test'
+  ...
+# Subtest: 手机环境：library 往返；chart 缓存按 key 存 JSON 字符串
+ok 3 - 手机环境：library 往返；chart 缓存按 key 存 JSON 字符串
+  ---
+  duration_ms: 1.3838
+  type: 'test'
+  ...
+# Subtest: refine.info() 返回 { exists: false }；其它 refine 方法为安全空实现
+ok 4 - refine.info() 返回 { exists: false }；其它 refine 方法为安全空实现
+  ---
+  duration_ms: 0.9764
+  type: 'test'
+  ...
+# Subtest: __nbRemoteChart：job done 时返回本地同构 chart，挂上 __nbPezId 与 __nbRemoteLyrics
+ok 5 - __nbRemoteChart：job done 时返回本地同构 chart，挂上 __nbPezId 与 __nbRemoteLyrics
+  ---
+  duration_ms: 807.2541
+  type: 'test'
+  ...
+# Subtest: __nbRemoteChart：result.chart 为对象（非字符串）时同样兼容；顶层 notes/bpm 回退
+ok 6 - __nbRemoteChart：result.chart 为对象（非字符串）时同样兼容；顶层 notes/bpm 回退
+  ---
+  duration_ms: 0.7771
+  type: 'test'
+  ...
+# Subtest: __nbRemoteChart：job error 状态 → reject 并带 error
+ok 7 - __nbRemoteChart：job error 状态 → reject 并带 error
+  ---
+  duration_ms: 1.0768
+  type: 'test'
+  ...
+# Subtest: __nbPhiraEnded：转发给 pulse.phira.onEnded 登记的回调；支持 JSON 字符串入参；退订后不再触发
+ok 8 - __nbPhiraEnded：转发给 pulse.phira.onEnded 登记的回调；支持 JSON 字符串入参；退订后不再触发
+  ---
+  duration_ms: 0.9282
+  type: 'test'
+  ...
+# Subtest: phira.launch：chart 已有 __nbPezId → 直接 NbNative.launch，返回 { ok:true, notes }
+ok 9 - phira.launch：chart 已有 __nbPezId → 直接 NbNative.launch，返回 { ok:true, notes }
+  ---
+  duration_ms: 1.3209
+  type: 'test'
+  ...
+# Subtest: phira.launch：无 pezId → 先 POST /api/remote/chart 导出，再拉起原生内核
+ok 10 - phira.launch：无 pezId → 先 POST /api/remote/chart 导出，再拉起原生内核
+  ---
+  duration_ms: 0.94
+  type: 'test'
+  ...
+# Subtest: openExternal 转发到 NbNative；getPrefs 非法 JSON 时回退默认值
+ok 11 - openExternal 转发到 NbNative；getPrefs 非法 JSON 时回退默认值
+  ---
+  duration_ms: 0.7488
+  type: 'test'
+  ...
+# Subtest: remote.onJob / lan.* / phira.exportPez：签名齐全，行为为安全空实现
+ok 12 - remote.onJob / lan.* / phira.exportPez：签名齐全，行为为安全空实现
+  ---
+  duration_ms: 1.4155
+  type: 'test'
+  ...
+# Subtest: app.js 中出现的所有 pulse.<group>.<name> 在桥里均存在且为函数
+ok 13 - app.js 中出现的所有 pulse.<group>.<name> 在桥里均存在且为函数
+  ---
+  duration_ms: 1.701
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 886.5952

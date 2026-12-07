@@ -1,0 +1,26 @@
+链路分段 1：手机选曲 → 远程写谱 → pez 下载解压（真机 CDP 观测，2026-12-02 16:49 前一轮；16:54 后设备 USB 离线，未能继续）
+
+设备：vivo V2309A，adb 10AE3M03EZ005KZ，Android 16，arm64-v8a。
+桌面 Electron 开发实例在线：CDP 9355；服务端 0.0.0.0:23333，配对码 284108，手机 192.168.0.218。
+
+步骤记录（CDP 读取 window.__nin.state / DOM）：
+1. 搜索 "aespa"：state.results.length = 30；首条 Whiplash / aespa / netease。PASS（搜索走局域网 HTTP，200）。
+2. 打开首条 rcard：#ov-song 显示，state.buffer = true（手机 WebAudio 解码整首预览音频成功），#btn-start 启用。PASS。
+3. 点 #btn-start：#ov-analyze 显示，步骤 "解析音频波形…"。
+4. 远程任务：POST /api/remote/chart → GET /api/remote/job/:id 轮询；分析遮罩结束：
+   - an-step: "61 个音符 · 83.86 BPM"
+   - an-meta: "谱面已生成 · 2.5s"
+   - state.chart.notes = 61，bpm = 83.86，chart.__nbPezId = "job_f5b3e18a4253"
+   远程写谱派发与出包 PASS（服务端出 pez，手机端拿到 pezId）。
+5. pez 下载解压（修复后台线程 getUrl 崩溃后）：壳 files/charts/<sha256前16位>/907aca13ba83b82b/ 内：
+   - audio-mx5vwmjv.wav  5,760,044 字节
+   - chart.json          35,245 字节
+   - cover-default.jpg    108,395 字节
+   - info.yml               502 字节
+   - lyrics.json              2 字节（[]）
+   与本地既有样本 tests/remote-sample.pez 条目结构一致（chart.json/info.yml/audio-*.wav/cover-default.jpg）。
+   pez 下载 + 解压 PASS。
+
+未完成（见 android-flow-2-native-abort.txt / android-flow-3-provider-stdlib.txt）：
+- 首次进入 PhiraActivity 时原生 initializeEnvironment 中止（SIGABRT），原因见原生崩溃日志。
+- 补入 inputbox AAR 后，androidx.startup provider 因 kotlin-stdlib 未入包再次启动崩溃；已在最新 APK 显式补 stdlib，APK 已构建但设备离线，尚未覆盖安装验证。

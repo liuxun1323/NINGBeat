@@ -1,0 +1,73 @@
+notes=1357 fake=0 duration=184.9s nps=7.34 xs=-405,-135,135,405
+types: tap=1181(87.0%) drag=176(13.0%)
+subdivision: 1/2=1082(79.7%) 1/4=273(20.1%) 1/8=2(0.1%) offGrid=0
+timestamps=913 chords: 1notes=529 2notes=345 3notes=18 4notes=21
+IOI: 1/4=438(48.0%) 1/2=364(39.9%) 1beat=72(7.9%) 3/4=33(3.6%) other=5(0.5%)
+lane dist: L1=305(22.5%) L2=353(26.0%) L3=369(27.2%) L4=330(24.3%)
+lane move (single-note steps): adjacent=548 skip1=268 across=58 same(jack)=38
+streams(len>=4, step<=1/2beat): 59 covering 851 notes — stair=7 trill=15 jack=0 mixed=37
+--- density per 2 bars (16 beats @128) ---
+1:68 5:54 9:57 13:61 17:66 21:63 25:66 29:47 33:55 37:56 41:49 45:59 49:57 53:47 57:51 61:58 65:55 69:46
+73:26 77:48 81:45 85:58 89:64 93:58 97:43
+empty 2-bar blocks=0 maxGap=0.70s (1.5 beats)
+--- first 60 notes (t, beat pos, lane, type) ---
+0.225 b1.000 L1 tap
+0.225 b1.000 L4 tap
+0.342 b1.250 L2 tap
+0.342 b1.250 L3 tap
+0.576 b1.750 L1 tap
+0.576 b1.750 L2 tap
+0.694 b2.000 L3 tap
+0.694 b2.000 L4 tap
+0.928 b2.500 L1 tap
+1.045 b2.750 L2 tap
+1.162 b3.000 L4 tap
+1.279 b3.250 L3 tap
+1.397 b3.500 L2 tap
+1.514 b3.750 L1 tap
+1.631 b4.000 L2 tap
+1.631 b4.000 L4 tap
+1.748 b4.250 L3 tap
+1.865 b4.500 L1 tap
+1.983 b4.750 L2 tap
+2.100 b5.000 L1 tap
+2.100 b5.000 L4 tap
+2.217 b5.250 L3 tap
+2.451 b5.750 L2 tap
+2.569 b6.000 L1 tap
+2.569 b6.000 L3 tap
+2.803 b6.500 L4 tap
+2.920 b6.750 L2 tap
+3.037 b7.000 L1 tap
+3.037 b7.000 L3 tap
+3.154 b7.250 L2 tap
+3.272 b7.500 L4 tap
+3.389 b7.750 L3 tap
+3.506 b8.000 L1 tap
+3.506 b8.000 L4 tap
+3.623 b8.250 L2 tap
+3.740 b8.500 L4 tap
+3.858 b8.750 L3 tap
+3.975 b9.000 L1 tap
+3.975 b9.000 L4 tap
+4.092 b9.250 L2 tap
+4.326 b9.750 L3 tap
+4.444 b10.000 L2 tap
+4.444 b10.000 L4 tap
+4.561 b10.250 L1 tap
+4.678 b10.500 L3 tap
+4.795 b10.750 L1 tap
+4.912 b11.000 L2 tap
+4.912 b11.000 L4 tap
+5.029 b11.250 L1 tap
+5.147 b11.500 L3 tap
+5.264 b11.750 L2 tap
+5.381 b12.000 L1 tap
+5.381 b12.000 L4 tap
+5.615 b12.500 L2 tap
+5.733 b12.750 L3 tap
+5.850 b13.000 L2 tap
+5.850 b13.000 L4 tap
+5.967 b13.250 L1 tap
+6.201 b13.750 L3 tap
+6.319 b14.000 L2 tap

@@ -1,0 +1,6 @@
+﻿--------- beginning of main
+12-02 16:25:58.070  5055  5122 I chromium: [1202/162558.069988:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+12-02 16:25:58.119  5055  5055 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:143] HTTP Cache size is: 35318146
+12-02 16:25:59.805  5055  5055 I chromium: [INFO:CONSOLE:539] "[refine] model missing: undefined", source: http://192.168.0.194:23333/game/js/app.js (539)
+12-02 16:27:41.396  5055  5055 I chromium: [INFO:CONSOLE:539] "[refine] model missing: undefined", source: http://192.168.0.194:23333/game/js/app.js (539)
+12-02 16:31:16.764  5055  5055 I chromium: [INFO:CONSOLE:539] "[refine] model missing: undefined", source: http://192.168.0.194:23333/game/js/app.js (539)

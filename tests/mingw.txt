@@ -1,0 +1,5 @@
+﻿mingw64 exists=True
+  gcc.exe : True
+  dlltool.exe : True
+  ld.exe : True
+  ar.exe : True

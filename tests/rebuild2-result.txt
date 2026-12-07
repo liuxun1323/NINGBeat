@@ -1,0 +1,11 @@
+﻿== copied 990 entries from original, skipped: lib/arm64-v8a/libphira.so, META-INF/CERT.SF, META-INF/CERT.RSA, META-INF/MANIFEST.MF
+== final E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk 60482878 bytes
+== BUILD_OK
+entries=994
+resources.arsc size=1141308 comp=1141308
+res/hq.xml size=612 comp=342
+lib/arm64-v8a/libphira.so size=28432760 comp=28432760
+lib/arm64-v8a/libc++_shared.so size=1794776 comp=512203
+AndroidManifest.xml size=9488 comp=2421
+classes.dex size=1318460 comp=658990
+META-INF entries: META-INF/com/android/build/gradle/app-metadata.properties, META-INF/version-control-info.textproto, META-INF/ANDROIDD.SF, META-INF/ANDROIDD.RSA, META-INF/MANIFEST.MF

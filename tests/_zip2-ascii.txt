@@ -1,0 +1,16 @@
+core non-ascii: 2
+records non-ascii: 19
+--- core samples ---
+NINGBeat/README-�ȶ���.md
+NINGBeat/ʹ��˵��.txt
+--- records samples ---
+NINGBeat/README-�ȶ���.md
+NINGBeat/tests/skin-ϼ/
+NINGBeat/tests/state-x86_64�ں�.md
+NINGBeat/tests/state-�ٷ��Ƕ���.md
+NINGBeat/tests/state-ģ����.md
+NINGBeat/tests/state-����.md
+NINGBeat/tests/skin-ϼ/click.ogg
+NINGBeat/tests/skin-ϼ/click.png
+NINGBeat/tests/skin-ϼ/click_mh.png
+NINGBeat/tests/skin-ϼ/drag.ogg

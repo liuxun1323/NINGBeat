@@ -1,0 +1,9 @@
+{
+  "seeded": true,
+  "seedLog": "[2026-12-02T05:33:22.340Z] phira launched pid=32680 notes=37 dir=C:\\Users\\Administrator\\AppData\\Local\\Temp\\ningbeat-phira\\chart-mx5owv8d | [2026-12-02T05:33:34.759Z] phira-window show code=0 SHOWN | [2026-12-02T05:35:28.863Z] app start v1.5.0 packaged=true dir=E:\\NINGBeat\\dist\\win-unpacked\\resources\\app | [2026-12-02T05:35:29.198Z] server ready port 5866 | [2026-12-02T05:35:29.361Z] window loaded on port 5866",
+  "phiraRunning": true,
+  "shot": "E:\\NINGBeat\\tests\\shots\\packaged-ingame.png 1440x900",
+  "child": "MINIQUADAPP|NING Beat Game\r\nChrome_RenderWidgetHostHWND|Chrome Legacy Window\r\nIntermediate D3D Window|",
+  "afterEsc": false,
+  "shotAfter": "E:\\NINGBeat\\tests\\shots\\packaged-after-esc.png 1440x900"
+}

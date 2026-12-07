@@ -1,0 +1,5 @@
+﻿
+    topResumedActivity=ActivityRecord{179684263 u0 com.tencent.mm/.ui.LauncherUI t15704 d0}
+  ResumedActivity: ActivityRecord{179684263 u0 com.tencent.mm/.ui.LauncherUI t15704 d0}
+
+

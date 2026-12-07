@@ -1,0 +1,13 @@
+[2026-12-02T07:36:43.042Z] settings written: C:\Users\Administrator\AppData\Roaming\PULSE\settings.json lan={"enabled":true,"port":23333,"pairCode":"284108"}
+======================================================
+ 粒子音乐可视化 v2  →  http://localhost:0
+ 登录态: 未登录
+======================================================
+[2026-12-02T07:36:43.735Z] lan listening 0.0.0.0:23333  loopback port=12913
+[2026-12-02T07:36:43.736Z] PAIR_INFO {"enabled":true,"port":23333,"pairCode":"284108","ips":["192.168.0.194"],"devices":[]}
+[2026-12-02T07:37:33.422Z] first pair {"ip":"192.168.0.194","ua":"Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.19041.3031","at":1796197053422}
+[Search] aespa limit: 3 offset: 0
+[Search] aespa limit: 3 offset: 0
+[QQSearch] aespa limit: 30 offset: 0
+[QQSearch] aespa limit: 30 offset: 0
+[QQSearch] aespa limit: 30 offset: 0

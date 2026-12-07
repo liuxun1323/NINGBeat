@@ -1,0 +1,10 @@
+URL=https://music.163.com/api/search/get?s=whiplash&type=1&limit=1
+STATUS=200
+ACAO=<none>
+LEN=831
+HEAD={"result":{"songs":[{"album":{"publishTime":1729440000000,"size":6,"artist":{"img1v1Url":"https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg","musicSize":0,"albumSize":0,"img1v1":0
+-----
+URL=https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=whiplash&format=json&n=1
+ERROR=Response status code does not indicate success: 400 (Bad Request).
+RESP=400
+-----

@@ -1,0 +1,46 @@
+﻿apk exists=True
+apk size=59880393 bytes  mtime=12/02/2026 15:14:21
+so exists=True
+so size=28432760 bytes
+--- runner tail
+所在位置 行:1 字符: 120
++ ... ell.exe' }; & $exe -NoProfile -ExecutionPolicy Bypass -File 'E:\NINGB ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (����Ϊ���¶������...��Ϊ 10,000 ��)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+	 CN=NING Beat Debug, O=NING Beat, C=CN
+[���ڴ洢E:\NINGBeat\android\ningbeat-debug.keystore]
+== apksigner
+Signer #1 certificate DN: CN=NING Beat Debug, O=NING Beat, C=CN
+Signer #1 certificate SHA-256 digest: d0c8fa9bf06f70080a79ac71a94c033c7cea25bf7754008bf171f676db0bd162
+Signer #1 certificate SHA-1 digest: 472f8cf0c2e922d789afef5cc7fb8cec066de813
+Signer #1 certificate MD5 digest: 422a16b3975211baa1d1f70131134b78
+== final E:\NINGBeat\android\NINGBeat-Phira-android-arm64-debug.apk 59880393 bytes
+== BUILD_OK
+--- apksigner verify
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=NING Beat Debug, O=NING Beat, C=CN
+Signer #1 certificate SHA-256 digest: d0c8fa9bf06f70080a79ac71a94c033c7cea25bf7754008bf171f676db0bd162
+Signer #1 certificate SHA-1 digest: 472f8cf0c2e922d789afef5cc7fb8cec066de813
+Signer #1 certificate MD5 digest: 422a16b3975211baa1d1f70131134b78
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 16d0f556249e2794aad7f86b36dd8624b61fd56a45dbc1b1909504c3c10b2be6
+Signer #1 public key SHA-1 digest: d9cf3ac9c30642595c5797c8ad3784070fda81a5
+Signer #1 public key MD5 digest: 1ba482f291ea1f0860e5f7be7c659d8e
+
+verify exit=0
+--- zipalign check
+59860272 META-INF/ANDROIDD.RSA (OK - compressed)
+59861390 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+
+zipalign exit=0

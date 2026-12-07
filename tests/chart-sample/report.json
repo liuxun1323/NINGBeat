@@ -1,0 +1,1591 @@
+{
+  "summary": {
+    "all": {
+      "count": 39,
+      "nps": {
+        "mean": 6.876,
+        "median": 6.01
+      },
+      "gapMedian": {
+        "mean": 0.125,
+        "median": 0.115
+      },
+      "typeRatio": {
+        "click": 0.504,
+        "hold": 0.162,
+        "flick": 0.065,
+        "drag": 0.268
+      },
+      "grid": {
+        "on16": 0.871,
+        "on8": 0.129,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.2,
+        "inner": 0.297,
+        "outer": 0.503
+      },
+      "fakeRatio": {
+        "mean": 0.049,
+        "median": 0.005
+      }
+    },
+    "kpop": {
+      "count": 21,
+      "nps": {
+        "mean": 6.893,
+        "median": 5.66
+      },
+      "gapMedian": {
+        "mean": 0.139,
+        "median": 0.13
+      },
+      "typeRatio": {
+        "click": 0.518,
+        "hold": 0.171,
+        "flick": 0.06,
+        "drag": 0.25
+      },
+      "grid": {
+        "on16": 0.839,
+        "on8": 0.161,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.21,
+        "inner": 0.29,
+        "outer": 0.5
+      },
+      "fakeRatio": {
+        "mean": 0.047,
+        "median": 0.002
+      }
+    }
+  },
+  "charts": [
+    {
+      "name": "enchanted love",
+      "composer": "linear ring",
+      "level": "STORY Lv.14",
+      "charter": "百香果",
+      "kw": "EXO",
+      "kpop": true,
+      "bpm": 95,
+      "notes": 700,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 129.5,
+      "nps": 5.4,
+      "gapMedian": 0.105,
+      "gapMin": 0,
+      "type": {
+        "click": 311,
+        "hold": 123,
+        "flick": 52,
+        "drag": 214
+      },
+      "typeRatio": {
+        "click": 0.444,
+        "hold": 0.176,
+        "flick": 0.074,
+        "drag": 0.306
+      },
+      "grid": {
+        "on16": 0.519,
+        "on8": 0.481,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.25,
+        "inner": 0.31,
+        "outer": 0.44
+      }
+    },
+    {
+      "name": "Super Nova Project",
+      "composer": "shadow_bling",
+      "level": "AT Lv.16",
+      "charter": "Green Caviar",
+      "kw": "Supernova",
+      "kpop": true,
+      "bpm": 172,
+      "notes": 1172,
+      "fake": 198,
+      "fakeRatio": 0.145,
+      "duration": 178.9,
+      "nps": 6.55,
+      "gapMedian": 0.087,
+      "gapMin": 0,
+      "type": {
+        "click": 869,
+        "hold": 203,
+        "flick": 71,
+        "drag": 29
+      },
+      "typeRatio": {
+        "click": 0.741,
+        "hold": 0.173,
+        "flick": 0.061,
+        "drag": 0.025
+      },
+      "grid": {
+        "on16": 0.997,
+        "on8": 0.003,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.078,
+        "inner": 0.374,
+        "outer": 0.548
+      }
+    },
+    {
+      "name": "α煩悩",
+      "composer": "有形ランペイジ",
+      "level": "AP Lv.14",
+      "charter": "曾不留神",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 120,
+      "notes": 580,
+      "fake": 1302,
+      "fakeRatio": 0.692,
+      "duration": 195.5,
+      "nps": 2.97,
+      "gapMedian": 0.125,
+      "gapMin": 0,
+      "type": {
+        "click": 237,
+        "hold": 100,
+        "flick": 41,
+        "drag": 202
+      },
+      "typeRatio": {
+        "click": 0.409,
+        "hold": 0.172,
+        "flick": 0.071,
+        "drag": 0.348
+      },
+      "grid": {
+        "on16": 0.978,
+        "on8": 0.022,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.298,
+        "inner": 0.529,
+        "outer": 0.172
+      }
+    },
+    {
+      "name": "DAMIDAMI",
+      "composer": "sihan 、三Z-STUDIO、HOYO-Mix",
+      "level": "14",
+      "charter": "hayabasa",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 260,
+      "notes": 657,
+      "fake": 61,
+      "fakeRatio": 0.085,
+      "duration": 175,
+      "nps": 3.76,
+      "gapMedian": 0.231,
+      "gapMin": 0,
+      "type": {
+        "click": 162,
+        "hold": 237,
+        "flick": 36,
+        "drag": 222
+      },
+      "typeRatio": {
+        "click": 0.247,
+        "hold": 0.361,
+        "flick": 0.055,
+        "drag": 0.338
+      },
+      "grid": {
+        "on16": 1,
+        "on8": 0,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.256,
+        "inner": 0.282,
+        "outer": 0.463
+      }
+    },
+    {
+      "name": "希望有羽毛和翅膀",
+      "composer": "HOYO-MiX",
+      "level": "IN Lv.13",
+      "charter": "Rui and StaticStasis",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 127.9,
+      "notes": 519,
+      "fake": 10,
+      "fakeRatio": 0.019,
+      "duration": 169,
+      "nps": 3.07,
+      "gapMedian": 0.235,
+      "gapMin": 0,
+      "type": {
+        "click": 268,
+        "hold": 154,
+        "flick": 46,
+        "drag": 51
+      },
+      "typeRatio": {
+        "click": 0.516,
+        "hold": 0.297,
+        "flick": 0.089,
+        "drag": 0.098
+      },
+      "grid": {
+        "on16": 0.973,
+        "on8": 0.027,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.131,
+        "inner": 0.204,
+        "outer": 0.665
+      }
+    },
+    {
+      "name": "SUPERNOVA",
+      "composer": "AAAA",
+      "level": "IN Lv.14",
+      "charter": "厂家家家家",
+      "kw": "Supernova",
+      "kpop": true,
+      "bpm": 153.33,
+      "notes": 724,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 121,
+      "nps": 5.98,
+      "gapMedian": 0.13,
+      "gapMin": 0,
+      "type": {
+        "click": 224,
+        "hold": 187,
+        "flick": 25,
+        "drag": 288
+      },
+      "typeRatio": {
+        "click": 0.309,
+        "hold": 0.258,
+        "flick": 0.035,
+        "drag": 0.398
+      },
+      "grid": {
+        "on16": 0.492,
+        "on8": 0.508,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.16,
+        "inner": 0.359,
+        "outer": 0.481
+      }
+    },
+    {
+      "name": "うっせぇわ",
+      "composer": "Ado ",
+      "level": "IN Lv.14",
+      "charter": "YanY",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 178,
+      "notes": 851,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 133.6,
+      "nps": 6.37,
+      "gapMedian": 0.169,
+      "gapMin": 0,
+      "type": {
+        "click": 549,
+        "hold": 149,
+        "flick": 63,
+        "drag": 90
+      },
+      "typeRatio": {
+        "click": 0.645,
+        "hold": 0.175,
+        "flick": 0.074,
+        "drag": 0.106
+      },
+      "grid": {
+        "on16": 0.984,
+        "on8": 0.016,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.122,
+        "inner": 0.268,
+        "outer": 0.61
+      }
+    },
+    {
+      "name": "Future Downloader",
+      "composer": "Kobaryo",
+      "level": "IN  Lv.16",
+      "charter": "SHS Downloader",
+      "kw": "Kobaryo",
+      "kpop": false,
+      "bpm": 225,
+      "notes": 2458,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 203.7,
+      "nps": 12.07,
+      "gapMedian": 0.033,
+      "gapMin": 0,
+      "type": {
+        "click": 1137,
+        "hold": 270,
+        "flick": 103,
+        "drag": 948
+      },
+      "typeRatio": {
+        "click": 0.463,
+        "hold": 0.11,
+        "flick": 0.042,
+        "drag": 0.386
+      },
+      "grid": {
+        "on16": 0.866,
+        "on8": 0.134,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.384,
+        "inner": 0.268,
+        "outer": 0.347
+      }
+    },
+    {
+      "name": "I Really Want to Stay at Your House",
+      "composer": "Rosa Walton & Hallie Coggins",
+      "level": "IN Lv.13",
+      "charter": "Ori",
+      "kw": "STAYC",
+      "kpop": true,
+      "bpm": 125,
+      "notes": 1382,
+      "fake": 200,
+      "fakeRatio": 0.126,
+      "duration": 244,
+      "nps": 5.66,
+      "gapMedian": 0.08,
+      "gapMin": 0,
+      "type": {
+        "click": 444,
+        "hold": 169,
+        "flick": 115,
+        "drag": 654
+      },
+      "typeRatio": {
+        "click": 0.321,
+        "hold": 0.122,
+        "flick": 0.083,
+        "drag": 0.473
+      },
+      "grid": {
+        "on16": 0.844,
+        "on8": 0.156,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.355,
+        "inner": 0.124,
+        "outer": 0.521
+      }
+    },
+    {
+      "name": "One Last Kiss",
+      "composer": "Utada Hikaru",
+      "level": "EVA Lv.14",
+      "charter": "Next Rain",
+      "kw": "KISS OF LIFE",
+      "kpop": true,
+      "bpm": 112,
+      "notes": 905,
+      "fake": 129,
+      "fakeRatio": 0.125,
+      "duration": 176.8,
+      "nps": 5.12,
+      "gapMedian": 0.134,
+      "gapMin": 0,
+      "type": {
+        "click": 602,
+        "hold": 181,
+        "flick": 2,
+        "drag": 120
+      },
+      "typeRatio": {
+        "click": 0.665,
+        "hold": 0.2,
+        "flick": 0.002,
+        "drag": 0.133
+      },
+      "grid": {
+        "on16": 0.865,
+        "on8": 0.135,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.177,
+        "inner": 0.231,
+        "outer": 0.592
+      }
+    },
+    {
+      "name": "Phase Distorter",
+      "composer": "Lchavasse",
+      "level": "IN  Lv.15",
+      "charter": "Ehwaz",
+      "kw": "Ditto",
+      "kpop": true,
+      "bpm": 180,
+      "notes": 1192,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 145.3,
+      "nps": 8.2,
+      "gapMedian": 0.1,
+      "gapMin": 0,
+      "type": {
+        "click": 1058,
+        "hold": 19,
+        "flick": 76,
+        "drag": 39
+      },
+      "typeRatio": {
+        "click": 0.888,
+        "hold": 0.016,
+        "flick": 0.064,
+        "drag": 0.033
+      },
+      "grid": {
+        "on16": 0.979,
+        "on8": 0.021,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.112,
+        "inner": 0.294,
+        "outer": 0.595
+      }
+    },
+    {
+      "name": "如果在冬夜，一个旅人 A Traveler on a Winter's Night",
+      "composer": "HOYO-MiX",
+      "level": "IN Lv.13",
+      "charter": "诶2333",
+      "kw": "STAYC",
+      "kpop": true,
+      "bpm": 82,
+      "notes": 702,
+      "fake": 66,
+      "fakeRatio": 0.086,
+      "duration": 176.3,
+      "nps": 3.98,
+      "gapMedian": 0.183,
+      "gapMin": 0,
+      "type": {
+        "click": 296,
+        "hold": 92,
+        "flick": 9,
+        "drag": 305
+      },
+      "typeRatio": {
+        "click": 0.422,
+        "hold": 0.131,
+        "flick": 0.013,
+        "drag": 0.434
+      },
+      "grid": {
+        "on16": 0.916,
+        "on8": 0.084,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.215,
+        "inner": 0.323,
+        "outer": 0.462
+      }
+    },
+    {
+      "name": "烦死了",
+      "composer": "ado",
+      "level": "IN Lv.15",
+      "charter": "小鱼仔娱乐",
+      "kw": "LE SSERAFIM",
+      "kpop": true,
+      "bpm": 178,
+      "notes": 1448,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 202.5,
+      "nps": 7.15,
+      "gapMedian": 0.042,
+      "gapMin": 0,
+      "type": {
+        "click": 672,
+        "hold": 213,
+        "flick": 122,
+        "drag": 441
+      },
+      "typeRatio": {
+        "click": 0.464,
+        "hold": 0.147,
+        "flick": 0.084,
+        "drag": 0.305
+      },
+      "grid": {
+        "on16": 0.874,
+        "on8": 0.126,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.061,
+        "inner": 0.336,
+        "outer": 0.602
+      }
+    },
+    {
+      "name": "I Really Want to Stay at Your House",
+      "composer": "Samuel Kim / Lorien",
+      "level": "0",
+      "charter": "XKError",
+      "kw": "STAYC",
+      "kpop": true,
+      "bpm": 125,
+      "notes": 691,
+      "fake": 16,
+      "fakeRatio": 0.023,
+      "duration": 176.5,
+      "nps": 3.92,
+      "gapMedian": 0.24,
+      "gapMin": 0,
+      "type": {
+        "click": 389,
+        "hold": 154,
+        "flick": 14,
+        "drag": 134
+      },
+      "typeRatio": {
+        "click": 0.563,
+        "hold": 0.223,
+        "flick": 0.02,
+        "drag": 0.194
+      },
+      "grid": {
+        "on16": 0.913,
+        "on8": 0.087,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.381,
+        "inner": 0.276,
+        "outer": 0.343
+      }
+    },
+    {
+      "name": "Ditto",
+      "composer": "NewJeans",
+      "level": "IN Lv.12",
+      "charter": "封茗云冰",
+      "kw": "NewJeans",
+      "kpop": true,
+      "bpm": 134,
+      "notes": 674,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 183.4,
+      "nps": 3.67,
+      "gapMedian": 0.224,
+      "gapMin": 0,
+      "type": {
+        "click": 195,
+        "hold": 191,
+        "flick": 0,
+        "drag": 288
+      },
+      "typeRatio": {
+        "click": 0.289,
+        "hold": 0.283,
+        "flick": 0,
+        "drag": 0.427
+      },
+      "grid": {
+        "on16": 0.034,
+        "on8": 0.966,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.074,
+        "inner": 0.375,
+        "outer": 0.55
+      }
+    },
+    {
+      "name": "Infinity Heaven",
+      "composer": "HyuN",
+      "level": "AT Lv.17",
+      "charter": "infinite700&&叶新风轻",
+      "kw": "HYUNA",
+      "kpop": true,
+      "bpm": 160,
+      "notes": 1847,
+      "fake": 1,
+      "fakeRatio": 0.001,
+      "duration": 149.6,
+      "nps": 12.35,
+      "gapMedian": 0.094,
+      "gapMin": 0,
+      "type": {
+        "click": 1087,
+        "hold": 334,
+        "flick": 56,
+        "drag": 370
+      },
+      "typeRatio": {
+        "click": 0.589,
+        "hold": 0.181,
+        "flick": 0.03,
+        "drag": 0.2
+      },
+      "grid": {
+        "on16": 1,
+        "on8": 0,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.075,
+        "inner": 0.416,
+        "outer": 0.508
+      }
+    },
+    {
+      "name": "Sacred Play Secret Place",
+      "composer": "Matryoshka",
+      "level": "IN Lv.14",
+      "charter": "陌寒.",
+      "kw": "PLAVE",
+      "kpop": true,
+      "bpm": 65,
+      "notes": 999,
+      "fake": 2,
+      "fakeRatio": 0.002,
+      "duration": 308.5,
+      "nps": 3.24,
+      "gapMedian": 0.231,
+      "gapMin": 0,
+      "type": {
+        "click": 510,
+        "hold": 72,
+        "flick": 97,
+        "drag": 320
+      },
+      "typeRatio": {
+        "click": 0.511,
+        "hold": 0.072,
+        "flick": 0.097,
+        "drag": 0.32
+      },
+      "grid": {
+        "on16": 0.957,
+        "on8": 0.043,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.281,
+        "inner": 0.271,
+        "outer": 0.447
+      }
+    },
+    {
+      "name": "惑星ウェブスター(行星网络之星)",
+      "composer": "Atena",
+      "level": "IN Lv.15",
+      "charter": "Planet XiaoJing Star",
+      "kw": "PLAVE",
+      "kpop": true,
+      "bpm": 166,
+      "notes": 1043,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 161.8,
+      "nps": 6.45,
+      "gapMedian": 0.181,
+      "gapMin": 0,
+      "type": {
+        "click": 644,
+        "hold": 217,
+        "flick": 84,
+        "drag": 98
+      },
+      "typeRatio": {
+        "click": 0.617,
+        "hold": 0.208,
+        "flick": 0.081,
+        "drag": 0.094
+      },
+      "grid": {
+        "on16": 1,
+        "on8": 0,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.095,
+        "inner": 0.329,
+        "outer": 0.576
+      }
+    },
+    {
+      "name": "覆灭重生 Come Alive",
+      "composer": "HOYO-MiX/三Z-STUDIO",
+      "level": "IN Lv.15+",
+      "charter": "帅華",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 160,
+      "notes": 3333,
+      "fake": 37,
+      "fakeRatio": 0.011,
+      "duration": 241.6,
+      "nps": 13.8,
+      "gapMedian": 0,
+      "gapMin": 0,
+      "type": {
+        "click": 876,
+        "hold": 172,
+        "flick": 96,
+        "drag": 2189
+      },
+      "typeRatio": {
+        "click": 0.263,
+        "hold": 0.052,
+        "flick": 0.029,
+        "drag": 0.657
+      },
+      "grid": {
+        "on16": 0.822,
+        "on8": 0.178,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.479,
+        "inner": 0.137,
+        "outer": 0.384
+      }
+    },
+    {
+      "name": "Grin",
+      "composer": "HyuN",
+      "level": "IN Lv.16",
+      "charter": "无水之溪旭 / tikkit",
+      "kw": "HYUNA",
+      "kpop": true,
+      "bpm": 260,
+      "notes": 1508,
+      "fake": 14,
+      "fakeRatio": 0.009,
+      "duration": 161.7,
+      "nps": 9.33,
+      "gapMedian": 0.115,
+      "gapMin": 0,
+      "type": {
+        "click": 1089,
+        "hold": 132,
+        "flick": 3,
+        "drag": 284
+      },
+      "typeRatio": {
+        "click": 0.722,
+        "hold": 0.088,
+        "flick": 0.002,
+        "drag": 0.188
+      },
+      "grid": {
+        "on16": 0.911,
+        "on8": 0.089,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.11,
+        "inner": 0.401,
+        "outer": 0.489
+      }
+    },
+    {
+      "name": "モンストロ",
+      "composer": "Ado",
+      "level": "HD  Lv.11",
+      "charter": "YanY",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 130,
+      "notes": 1209,
+      "fake": 2,
+      "fakeRatio": 0.002,
+      "duration": 187.4,
+      "nps": 6.45,
+      "gapMedian": 0.077,
+      "gapMin": 0,
+      "type": {
+        "click": 409,
+        "hold": 70,
+        "flick": 146,
+        "drag": 584
+      },
+      "typeRatio": {
+        "click": 0.338,
+        "hold": 0.058,
+        "flick": 0.121,
+        "drag": 0.483
+      },
+      "grid": {
+        "on16": 0.798,
+        "on8": 0.202,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.221,
+        "inner": 0.24,
+        "outer": 0.539
+      }
+    },
+    {
+      "name": "朧月",
+      "composer": "Laur vs i7to",
+      "level": "AT Lv.17+",
+      "charter": "FJB Charting Team(ye -srx- & A_ling & 778Y0E)",
+      "kw": "PLAVE",
+      "kpop": true,
+      "bpm": 175,
+      "notes": 2525,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 204.7,
+      "nps": 12.33,
+      "gapMedian": 0.057,
+      "gapMin": 0,
+      "type": {
+        "click": 1927,
+        "hold": 227,
+        "flick": 53,
+        "drag": 318
+      },
+      "typeRatio": {
+        "click": 0.763,
+        "hold": 0.09,
+        "flick": 0.021,
+        "drag": 0.126
+      },
+      "grid": {
+        "on16": 0.869,
+        "on8": 0.131,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.113,
+        "inner": 0.32,
+        "outer": 0.567
+      }
+    },
+    {
+      "name": "唱",
+      "composer": "Ado × Giga × TeddyLoid × TOPHAMHAT-KYO(FAKE TYPE.)",
+      "level": "IN Lv.14",
+      "charter": "READY FOR VIDEOGAME SHOW",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 132,
+      "notes": 1336,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 190.1,
+      "nps": 7.03,
+      "gapMedian": 0.057,
+      "gapMin": 0,
+      "type": {
+        "click": 546,
+        "hold": 176,
+        "flick": 179,
+        "drag": 435
+      },
+      "typeRatio": {
+        "click": 0.409,
+        "hold": 0.132,
+        "flick": 0.134,
+        "drag": 0.326
+      },
+      "grid": {
+        "on16": 0.857,
+        "on8": 0.143,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.163,
+        "inner": 0.368,
+        "outer": 0.469
+      }
+    },
+    {
+      "name": "Silent Echochamber (feat. balxervant & Kobaryo)",
+      "composer": "Srezcat / blaxervant / Kobaryo",
+      "level": "IN  Lv.16",
+      "charter": "Silence, it's coming.",
+      "kw": "Kobaryo",
+      "kpop": false,
+      "bpm": 180,
+      "notes": 1405,
+      "fake": 7,
+      "fakeRatio": 0.005,
+      "duration": 176,
+      "nps": 7.98,
+      "gapMedian": 0.083,
+      "gapMin": 0,
+      "type": {
+        "click": 1000,
+        "hold": 125,
+        "flick": 50,
+        "drag": 230
+      },
+      "typeRatio": {
+        "click": 0.712,
+        "hold": 0.089,
+        "flick": 0.036,
+        "drag": 0.164
+      },
+      "grid": {
+        "on16": 0.991,
+        "on8": 0.009,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.116,
+        "inner": 0.339,
+        "outer": 0.545
+      }
+    },
+    {
+      "name": "Billy Mode",
+      "composer": "三Z-STUDIO、HOYO-MiX",
+      "level": "IN Lv.14.7",
+      "charter": "hayabasa",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 123,
+      "notes": 1134,
+      "fake": 40,
+      "fakeRatio": 0.034,
+      "duration": 188.6,
+      "nps": 6.01,
+      "gapMedian": 0.122,
+      "gapMin": 0,
+      "type": {
+        "click": 495,
+        "hold": 191,
+        "flick": 83,
+        "drag": 365
+      },
+      "typeRatio": {
+        "click": 0.437,
+        "hold": 0.168,
+        "flick": 0.073,
+        "drag": 0.322
+      },
+      "grid": {
+        "on16": 0.948,
+        "on8": 0.052,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.197,
+        "inner": 0.321,
+        "outer": 0.482
+      }
+    },
+    {
+      "name": "下一站",
+      "composer": "HOYO-MiX、小林初郁",
+      "level": "IN  Lv.15",
+      "charter": "早期陈总",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 186,
+      "notes": 2026,
+      "fake": 12,
+      "fakeRatio": 0.006,
+      "duration": 227.8,
+      "nps": 8.89,
+      "gapMedian": 0.054,
+      "gapMin": 0,
+      "type": {
+        "click": 832,
+        "hold": 200,
+        "flick": 94,
+        "drag": 900
+      },
+      "typeRatio": {
+        "click": 0.411,
+        "hold": 0.099,
+        "flick": 0.046,
+        "drag": 0.444
+      },
+      "grid": {
+        "on16": 0.718,
+        "on8": 0.282,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.067,
+        "inner": 0.298,
+        "outer": 0.635
+      }
+    },
+    {
+      "name": "Night Drawmers",
+      "composer": "onoken",
+      "level": "IN Lv.14",
+      "charter": "Cenight Esamers",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 164,
+      "notes": 879,
+      "fake": 14,
+      "fakeRatio": 0.016,
+      "duration": 140,
+      "nps": 6.28,
+      "gapMedian": 0.091,
+      "gapMin": 0,
+      "type": {
+        "click": 258,
+        "hold": 143,
+        "flick": 10,
+        "drag": 468
+      },
+      "typeRatio": {
+        "click": 0.294,
+        "hold": 0.163,
+        "flick": 0.011,
+        "drag": 0.532
+      },
+      "grid": {
+        "on16": 0.86,
+        "on8": 0.14,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.216,
+        "inner": 0.262,
+        "outer": 0.522
+      }
+    },
+    {
+      "name": "何罪之有",
+      "composer": "HOYO-MiX",
+      "level": "MV Lv.15",
+      "charter": "小yu呀",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 190,
+      "notes": 611,
+      "fake": 3,
+      "fakeRatio": 0.005,
+      "duration": 125.5,
+      "nps": 4.87,
+      "gapMedian": 0.158,
+      "gapMin": 0,
+      "type": {
+        "click": 446,
+        "hold": 112,
+        "flick": 53,
+        "drag": 0
+      },
+      "typeRatio": {
+        "click": 0.73,
+        "hold": 0.183,
+        "flick": 0.087,
+        "drag": 0
+      },
+      "grid": {
+        "on16": 0.998,
+        "on8": 0.002,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.054,
+        "inner": 0.273,
+        "outer": 0.673
+      }
+    },
+    {
+      "name": "BANG BANG",
+      "composer": "IVE",
+      "level": "IN  Lv.13",
+      "charter": "ZeroRay-4 F**ked Forest1417 BANGBANG'd",
+      "kw": "IVE",
+      "kpop": true,
+      "bpm": 152,
+      "notes": 1267,
+      "fake": 37,
+      "fakeRatio": 0.028,
+      "duration": 112.3,
+      "nps": 11.28,
+      "gapMedian": 0,
+      "gapMin": 0,
+      "type": {
+        "click": 88,
+        "hold": 86,
+        "flick": 40,
+        "drag": 1053
+      },
+      "typeRatio": {
+        "click": 0.069,
+        "hold": 0.068,
+        "flick": 0.032,
+        "drag": 0.831
+      },
+      "grid": {
+        "on16": 0.754,
+        "on8": 0.246,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.805,
+        "inner": 0.066,
+        "outer": 0.129
+      }
+    },
+    {
+      "name": "Do you wanna kiss angel?",
+      "composer": "Redux / xTOx / 龟娘",
+      "level": "SP Lv.I am",
+      "charter": "Are you gonna save my heart?",
+      "kw": "KISS OF LIFE",
+      "kpop": true,
+      "bpm": 118,
+      "notes": 673,
+      "fake": 2,
+      "fakeRatio": 0.003,
+      "duration": 187.1,
+      "nps": 3.6,
+      "gapMedian": 0.254,
+      "gapMin": 0,
+      "type": {
+        "click": 301,
+        "hold": 262,
+        "flick": 86,
+        "drag": 24
+      },
+      "typeRatio": {
+        "click": 0.447,
+        "hold": 0.389,
+        "flick": 0.128,
+        "drag": 0.036
+      },
+      "grid": {
+        "on16": 0.984,
+        "on8": 0.016,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.187,
+        "inner": 0.16,
+        "outer": 0.652
+      }
+    },
+    {
+      "name": "KiLL∀ DEA7H",
+      "composer": "KrystallizeD",
+      "level": "AT Lv.18",
+      "charter": "NWM ∀ WG",
+      "kw": "TXT",
+      "kpop": true,
+      "bpm": 234.57,
+      "notes": 3121,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 173.9,
+      "nps": 17.95,
+      "gapMedian": 0.032,
+      "gapMin": 0,
+      "type": {
+        "click": 1090,
+        "hold": 387,
+        "flick": 329,
+        "drag": 1315
+      },
+      "typeRatio": {
+        "click": 0.349,
+        "hold": 0.124,
+        "flick": 0.105,
+        "drag": 0.421
+      },
+      "grid": {
+        "on16": 0.82,
+        "on8": 0.18,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.222,
+        "inner": 0.23,
+        "outer": 0.548
+      }
+    },
+    {
+      "name": "不眠之夜",
+      "composer": "张杰/HOYO-MiX",
+      "level": "IN Lv.14",
+      "charter": "小yu呀",
+      "kw": "HOYO-MiX",
+      "kpop": false,
+      "bpm": 120,
+      "notes": 676,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 137.5,
+      "nps": 4.92,
+      "gapMedian": 0.125,
+      "gapMin": 0,
+      "type": {
+        "click": 442,
+        "hold": 97,
+        "flick": 46,
+        "drag": 91
+      },
+      "typeRatio": {
+        "click": 0.654,
+        "hold": 0.143,
+        "flick": 0.068,
+        "drag": 0.135
+      },
+      "grid": {
+        "on16": 0.95,
+        "on8": 0.05,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.164,
+        "inner": 0.25,
+        "outer": 0.586
+      }
+    },
+    {
+      "name": "食通万物 修心修身",
+      "composer": "HOYO-MiX",
+      "level": "0",
+      "charter": "夜空.txt",
+      "kw": "TXT",
+      "kpop": true,
+      "bpm": 144,
+      "notes": 868,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 203.4,
+      "nps": 4.27,
+      "gapMedian": 0.208,
+      "gapMin": 0,
+      "type": {
+        "click": 595,
+        "hold": 88,
+        "flick": 44,
+        "drag": 141
+      },
+      "typeRatio": {
+        "click": 0.685,
+        "hold": 0.101,
+        "flick": 0.051,
+        "drag": 0.162
+      },
+      "grid": {
+        "on16": 0.921,
+        "on8": 0.079,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.15,
+        "inner": 0.313,
+        "outer": 0.537
+      }
+    },
+    {
+      "name": "ルル（rule）",
+      "composer": "Ado/MARETU",
+      "level": "IN Lv.14",
+      "charter": "YanY",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 132,
+      "notes": 619,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 103.5,
+      "nps": 5.98,
+      "gapMedian": 0.114,
+      "gapMin": 0,
+      "type": {
+        "click": 396,
+        "hold": 81,
+        "flick": 73,
+        "drag": 69
+      },
+      "typeRatio": {
+        "click": 0.64,
+        "hold": 0.131,
+        "flick": 0.118,
+        "drag": 0.111
+      },
+      "grid": {
+        "on16": 0.934,
+        "on8": 0.066,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.145,
+        "inner": 0.365,
+        "outer": 0.489
+      }
+    },
+    {
+      "name": "终焉拨奏曲",
+      "composer": "GOC-西蒙Leonardo",
+      "level": "FM  Lv.13",
+      "charter": "Rech瑞炽 & 韵柒 Kawasaki_365",
+      "kw": "loona",
+      "kpop": true,
+      "bpm": 175,
+      "notes": 1000,
+      "fake": 732,
+      "fakeRatio": 0.423,
+      "duration": 205,
+      "nps": 4.88,
+      "gapMedian": 0.171,
+      "gapMin": 0,
+      "type": {
+        "click": 569,
+        "hold": 174,
+        "flick": 125,
+        "drag": 132
+      },
+      "typeRatio": {
+        "click": 0.569,
+        "hold": 0.174,
+        "flick": 0.125,
+        "drag": 0.132
+      },
+      "grid": {
+        "on16": 0.999,
+        "on8": 0.001,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.295,
+        "inner": 0.254,
+        "outer": 0.451
+      }
+    },
+    {
+      "name": "Do you wanna kiss angel",
+      "composer": "何方、xTOx feat.东山奈央",
+      "level": "IN Lv.13",
+      "charter": "Do you wanna kiss Encly",
+      "kw": "KISS OF LIFE",
+      "kpop": true,
+      "bpm": 118,
+      "notes": 322,
+      "fake": 2,
+      "fakeRatio": 0.006,
+      "duration": 93.2,
+      "nps": 3.45,
+      "gapMedian": 0.254,
+      "gapMin": 0,
+      "type": {
+        "click": 148,
+        "hold": 121,
+        "flick": 49,
+        "drag": 4
+      },
+      "typeRatio": {
+        "click": 0.46,
+        "hold": 0.376,
+        "flick": 0.152,
+        "drag": 0.012
+      },
+      "grid": {
+        "on16": 0.981,
+        "on8": 0.019,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.208,
+        "inner": 0.332,
+        "outer": 0.46
+      }
+    },
+    {
+      "name": "踊",
+      "composer": "Ado",
+      "level": "IN Lv.14",
+      "charter": "YanY & Alasy",
+      "kw": "ado",
+      "kpop": false,
+      "bpm": 128,
+      "notes": 1402,
+      "fake": 17,
+      "fakeRatio": 0.012,
+      "duration": 207.2,
+      "nps": 6.77,
+      "gapMedian": 0.117,
+      "gapMin": 0,
+      "type": {
+        "click": 785,
+        "hold": 129,
+        "flick": 80,
+        "drag": 408
+      },
+      "typeRatio": {
+        "click": 0.56,
+        "hold": 0.092,
+        "flick": 0.057,
+        "drag": 0.291
+      },
+      "grid": {
+        "on16": 0.83,
+        "on8": 0.17,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.141,
+        "inner": 0.3,
+        "outer": 0.559
+      }
+    },
+    {
+      "name": "Future Downloader",
+      "composer": "Kobaryo",
+      "level": "AT Lv.17",
+      "charter": "FY_亚当",
+      "kw": "Kobaryo",
+      "kpop": false,
+      "bpm": 225,
+      "notes": 2130,
+      "fake": 143,
+      "fakeRatio": 0.063,
+      "duration": 203.7,
+      "nps": 10.46,
+      "gapMedian": 0.067,
+      "gapMin": 0,
+      "type": {
+        "click": 1364,
+        "hold": 234,
+        "flick": 116,
+        "drag": 416
+      },
+      "typeRatio": {
+        "click": 0.64,
+        "hold": 0.11,
+        "flick": 0.054,
+        "drag": 0.195
+      },
+      "grid": {
+        "on16": 0.901,
+        "on8": 0.099,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.081,
+        "inner": 0.354,
+        "outer": 0.565
+      }
+    },
+    {
+      "name": "Emergence Failure",
+      "composer": "Kobaryo & Matatabi Sound System + DJ NECOJITA + Shinonome I/F + blaxervant",
+      "level": "IN Lv.14",
+      "charter": "him",
+      "kw": "Kobaryo",
+      "kpop": false,
+      "bpm": 140,
+      "notes": 1229,
+      "fake": 0,
+      "fakeRatio": 0,
+      "duration": 214,
+      "nps": 5.74,
+      "gapMedian": 0.107,
+      "gapMin": 0,
+      "type": {
+        "click": 513,
+        "hold": 225,
+        "flick": 141,
+        "drag": 350
+      },
+      "typeRatio": {
+        "click": 0.417,
+        "hold": 0.183,
+        "flick": 0.115,
+        "drag": 0.285
+      },
+      "grid": {
+        "on16": 0.915,
+        "on8": 0.085,
+        "on4": 0,
+        "off": 0
+      },
+      "x": {
+        "center": 0.16,
+        "inner": 0.441,
+        "outer": 0.399
+      }
+    }
+  ]
+}

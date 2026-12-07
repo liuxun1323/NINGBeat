@@ -1,0 +1,6 @@
+﻿List of devices attached
+
+
+--- usb devices (vivo/adb)
+--- latest apk
+62908989 bytes  12/02/2026 16:56:00

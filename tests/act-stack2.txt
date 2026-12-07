@@ -1,0 +1,36 @@
+﻿
+        keysPaused=false inHistory=true idle=true
+    mLastPausedActivity: ActivityRecord{170276461 u0 org.flos.phira/.MainActivity t15746 d0}
+    * Hist  #0: ActivityRecord{170276461 u0 org.flos.phira/.MainActivity t15746 d0}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x30200000 xflg=0x4 cmp=org.fl
+os.phira/.MainActivity bnds=[555,675][771,933] }
+      mActivityComponent=org.flos.phira/.MainActivity
+      keysPaused=false inHistory=true idle=true
+      windows=[Window{c6a07e9 u0 org.flos.phira/org.flos.phira.MainActivity type=1 }]
+      keysPaused=false inHistory=true idle=true
+      keysPaused=false inHistory=true idle=true
+    * Hist  #0: ActivityRecord{243259163 u0 tv.danmaku.bili/.MainActivityV2 t15689 d0}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x30200000 xflg=0x4 cmp=tv.dan
+maku.bili/.MainActivityV2 bnds=[802,921][1018,1179] }
+      mActivityComponent=tv.danmaku.bili/.MainActivityV2
+      keysPaused=false inHistory=true idle=true
+      windows=[Window{3097888 u0 tv.danmaku.bili/tv.danmaku.bili.MainActivityV2 type=1 }]
+      keysPaused=false inHistory=true idle=true
+      keysPaused=false inHistory=true idle=true
+      keysPaused=false inHistory=true idle=false
+  mLastWakeLockObscuringWindow=Window{5d0f729 u0 com.ningbeat.beat/com.ningbeat.beat.MainActivity type=1  EXITING: anim
+atingContainer=null}
+        * ActivityRecord{170276461 u0 org.flos.phira/.MainActivity t15746 d0}
+        * ActivityRecord{243259163 u0 tv.danmaku.bili/.MainActivityV2 t15689 d0}
+    RotationHistory
+        source=ActivityRecord{132468700 u0 org.flos.phira/.MainActivity t15728 d0} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        source=ActivityRecord{132468700 u0 org.flos.phira/.MainActivity t15728 d0} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        source=ActivityRecord{231716296 u0 com.ningbeat.beat/.MainActivity t15732 d0} SCREEN_ORIENTATION_PORTRAIT
+        source=ActivityRecord{132468700 u0 org.flos.phira/.MainActivity t15728 d0} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        source=ActivityRecord{170276461 u0 org.flos.phira/.MainActivity t15746 d0} SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        source=ActivityRecord{168210292 u0 com.ningbeat.beat/.MainActivity t15745 d0} SCREEN_ORIENTATION_PORTRAIT
+        RotationLockHistory
+  mNoHistoryActivities=[ActivityRecord{230309776 u0 com.yozo.vivo.office/com.yozo.office.AppFrameActivity.Alias t-1 d-1
+ f}}]
+
+

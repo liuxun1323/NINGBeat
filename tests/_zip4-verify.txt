@@ -1,0 +1,16 @@
+core entries 1437
+NINGBeat/AI-CONTEXT.md => True
+NINGBeat/PROJECT-STATE.json => True
+NINGBeat/README-FIRST.md => True
+NINGBeat/setup-build-env.ps1 => True
+NINGBeat/tests/handoff-report.md => True
+NINGBeat/tests/state-官方壳对齐.md => False
+NINGBeat/docs/ANDROID-HANDOFF.md => True
+NINGBeat/dist/NINGBeat-android-debug.apk => True
+rec entries 2128, AI-CONTEXT => True
+tc entries 5
+NINGBeat-toolchain/
+NINGBeat-toolchain/README-TOOLCHAIN.md
+NINGBeat-toolchain/toolchain/
+NINGBeat-toolchain/toolchain/rustup-init.exe
+NINGBeat-toolchain/toolchain/winlibs.zip

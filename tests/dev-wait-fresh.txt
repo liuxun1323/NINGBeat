@@ -1,0 +1,24 @@
+﻿CONSOLE-WARNING ["%cElectron Security Warning (Insecure Content-Security-Policy)","font-weight: bold;","This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, cons
+[3.5s] settings: {"aiRefine":true,"aiGpu":true,"coverFx":false,"mig12":1}
+[8.4s] badge (fresh): {"badge":"AI 精修谱面","desc":"首次开始会先分轨（约 1–3 分钟，GPU 更快），之后走缓存；等待时可点「跳过」"}
+[9.4s] fresh-hard wait 1s {"ov":true,"fill":"8%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · GPU 优先 · 0%","skip":true}
+SHOT wait-01-progress
+[10.5s] fresh-hard wait 2s {"ov":true,"fill":"8%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · GPU 优先 · 0%","skip":true}
+[17.6s] fresh-hard wait 9s {"ov":true,"fill":"8%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · GPU 优先 · 0%","skip":true}
+[25.7s] fresh-hard wait 17s {"ov":true,"fill":"10%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 3% · 约 93s","skip":true}
+[33.8s] fresh-hard wait 25s {"ov":true,"fill":"18%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 13% · 约 81s","skip":true}
+[41.9s] fresh-hard wait 33s {"ov":true,"fill":"24%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 20% · 约 74s","skip":true}
+[50.0s] fresh-hard wait 41s {"ov":true,"fill":"31%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 30% · 约 65s","skip":true}
+[58.1s] fresh-hard wait 49s {"ov":true,"fill":"37%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 38% · 约 58s","skip":true}
+[66.1s] fresh-hard wait 57s {"ov":true,"fill":"45%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 48% · 约 49s","skip":true}
+[74.2s] fresh-hard wait 65s {"ov":true,"fill":"51%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 55% · 约 42s","skip":true}
+[82.3s] fresh-hard wait 73s {"ov":true,"fill":"57%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 63% · 约 35s","skip":true}
+[90.4s] fresh-hard wait 81s {"ov":true,"fill":"65%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 73% · 约 26s","skip":true}
+[98.5s] fresh-hard wait 89s {"ov":true,"fill":"70%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 80% · 约 19s","skip":true}
+[106.6s] fresh-hard wait 97s {"ov":true,"fill":"78%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 90% · 约 9s","skip":true}
+[114.7s] fresh-hard wait 105s {"ov":true,"fill":"84%","step":"AI 分轨中（分离鼓 / 人声）…","meta":"Ditto (Areia Remix) · CPU · 98% · 约 2s","skip":true}
+[118.7s] fresh-hard STAGE READY in 110.3 s; chart: {"notes":675,"holds":0,"refined":true,"bpm":133.91,"stems":true} ; final step: 675 个音符 · 133.91 BPM · AI 精修 ; overlay: false
+SHOT wait-02-stage-fresh-hard
+[120.1s] ai hint: 进谱前先用 Demucs 分轨（GPU 优先，8 线程），再按真实鼓点 / 人声重新对齐；首次约 1–3 分钟，之后走缓存。上次 GPU 推理失败（显存不足），已自动回退 CPU；换独显后把 GPU 开关关再开一次即可重试
+[120.1s] settings gpuFallback: {"aiGpu":true,"gpuFallback":true}
+ERRORS: 0 

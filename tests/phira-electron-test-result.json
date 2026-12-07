@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "{\"ready\":\"complete\",\"pulse\":true,\"phira\":true,\"wav\":true}"
+  ],
+  "targets": [
+    "page | N.I.N.G. Beat · Necessary Idol Note Game | http://127.0.0.1:8921/game/index.html"
+  ],
+  "page": "N.I.N.G. Beat · Necessary Idol Note Game | http://127.0.0.1:8921/game/index.html",
+  "preload": {
+    "ready": "complete",
+    "pulse": true,
+    "phira": true,
+    "wav": true
+  },
+  "launch": "{\"ok\":true,\"data\":{\"pid\":20076,\"notes\":31,\"dir\":\"C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Temp\\\\ningbeat-phira\\\\chart-mx5gu0y9\"}}",
+  "info": "{\"ok\":true,\"data\":{\"running\":true,\"root\":\"E:\\\\NINGBeat\\\\.phira-ref\\\\phira-main\\\\target\\\\release\"}}",
+  "shot": "E:\\NINGBeat\\tests\\shots\\electron-embed.png 1440x900",
+  "child": "MINIQUADAPP|NING Beat Game\r\nChrome_RenderWidgetHostHWND|Chrome Legacy Window\r\nIntermediate D3D Window|",
+  "zorder": "host=Chrome_WidgetWin_1|N.I.N.G. Beat · Necessary Idol Note Game|pid=26876|vis=True|rect=(232,90)-(1688,998)\r\n--- children in z-order (top first) ---\r\n  MINIQUADAPP|NING Beat Game|pid=20076|vis=True|rect=(240,90)-(1680,990)\r\n  Chrome_RenderWidgetHostHWND|Chrome Legacy Window|pid=26876|vis=True|rect=(240,90)-(1680,990)\r\n  Intermediate D3D Window||pid=20100|vis=True|rect=(240,90)-(1680,990)\r\ngame=MINIQUADAPP|NING Beat Game|pid=20076|vis=True|rect=(240,90)-(1680,990)\r\nfocus=||pid=0|vis=False|rect=(0,0)-(0,0)\r\nfirst_child=MINIQUADAPP|NING Beat Game|pid=20076|vis=True|rect=(240,90)-(1680,990)"
+}

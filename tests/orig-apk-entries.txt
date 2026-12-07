@@ -1,0 +1,6 @@
+﻿original entries=994
+classes.dex size=1318460 comp=633793
+DebugProbesKt.bin size=1738 comp=782
+kotlin-tooling-metadata.json size=629 comp=283
+AndroidManifest.xml size=9488 comp=2368
+resources.arsc size=1141308 comp=1141308

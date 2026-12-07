@@ -1,0 +1,27 @@
+===== 1. 粒子/可视化相关文件 (public/game) =====
+js\bgfx.js                                               6,100 B
+
+===== 2. grep 粒子关键词 =====
+app.js: 14 hits
+bgfx.js: 2 hits
+engine.js: 3 hits
+index.html: 1 hits
+
+===== 3. 工具链 =====
+jadx       MISSING
+jadx-gui   MISSING
+java       OK  C:\Program Files\Common Files\Oracle\Java\javapath\java.exe
+cargo      MISSING
+rustc      MISSING
+cargo-ndk  MISSING
+apktool    MISSING
+python     OK  
+
+===== 4. Android SDK 组件 =====
+emulator\emulator.exe                          False
+platform-tools\adb.exe                         True
+cmdline-tools\latest\bin\sdkmanager.bat        True
+cmdline-tools\latest\bin\avdmanager.bat        True
+-- system-images:
+-- ndk:
+   android-ndk-r27c

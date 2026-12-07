@@ -1,0 +1,18 @@
+﻿{
+  "A": {
+    "stats": "{\"version\":3.4,\"stats\":{\"total\":587,\"real\":544,\"tap\":354,\"click\":354,\"drag\":137,\"flick\":17,\"hold\":36,\"fake\":43,\"accent\":142,\"lyric\":0,\"nps\":2.91},\"sample\":[{\"t\":1.869,\"x\":-263,\"type\":\"drag\"},{\"t\":2.577,\"x\":438,\"type\":\"flick\",\"a\":1},{\"t\":2.853,\"x\":0,\"type\":\"drag\",\"fake\":1},{\"t\":3.286,\"x\":-438,\"type\":\"flick\",\"a\":1},{\"t\":3.286,\"x\":438,\"type\":\"click\",\"a\":1},{\"t\":3.646,\"x\":88,\"type\":\"click\"},{\"t\":4.005,\"x\":-438,\"type\":\"click\",\"a\":1},{\"t\":4.182,\"x\":-486,\"type\":\"drag\"},{\"t\":4.36,\"x\":88,\"type\":\"click\"},{\"t\":4.537,\"x\":-263,\"type\":\"click\"}]}",
+    "launch": "{\"ok\":true,\"data\":{\"pid\":32364,\"notes\":587,\"dir\":\"C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Temp\\\\ningbeat-phira\\\\chart-mx5ly7bv\"}}",
+    "ingame": "E:\\NINGBeat\\tests\\shots\\result-A-ingame.png 1440x900",
+    "result": "{\"show\":true,\"ended\":{\"code\":0,\"result\":{\"accuracy\":0.029411764705882353,\"autoplay\":true,\"completed\":false,\"counts\":[16,0,0,0],\"early\":0,\"earlyKind\":[0,0,0,0],\"late\":0,\"lateKind\":[0,0,0,0],\"maxCombo\":16,\"numOfNotes\":544,\"score\":29412,\"std\":0}},\"rank\":\"F\",\"score\":\"29,412\",\"acc\":\"2.94%\",\"combo\":\"16 MAX COMBO  ·  544 NOTES  ·  中途退出\",\"perfect\":\"16\",\"good\":\"0\",\"bad\":\"0\",\"miss\":\"0\",\"artist\":\"— · 普通 · PHIRA · AUTOPLAY\",\"labels\":[\"PERFECT\",\"GOOD\",\"BAD\",\"MISS\"],\"phira\":false}",
+    "shot": "E:\\NINGBeat\\tests\\shots\\result-A.png 1440x900"
+  },
+  "B": {
+    "stats": "{\"version\":3.4,\"stats\":{\"total\":37,\"real\":32,\"tap\":32,\"click\":32,\"drag\":0,\"flick\":0,\"hold\":0,\"fake\":5,\"accent\":10,\"lyric\":0,\"nps\":2.67},\"bpm\":120.04}",
+    "launch": "{\"ok\":true,\"data\":{\"pid\":30836,\"notes\":37,\"dir\":\"C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Temp\\\\ningbeat-phira\\\\chart-mx5lykfh\"}}",
+    "ingame": "E:\\NINGBeat\\tests\\shots\\result-B-ingame.png 1440x900",
+    "ingame2": "E:\\NINGBeat\\tests\\shots\\result-B-ingame2.png 1440x900",
+    "running": "{\"ok\":true,\"data\":{\"running\":false,\"root\":\"E:\\\\NINGBeat\\\\.phira-ref\\\\phira-main\\\\target\\\\release\"}}",
+    "result": "{\"show\":true,\"ended\":{\"code\":0,\"result\":{\"accuracy\":1,\"autoplay\":true,\"completed\":true,\"counts\":[32,0,0,0],\"early\":0,\"earlyKind\":[0,0,0,0],\"late\":0,\"lateKind\":[0,0,0,0],\"maxCombo\":32,\"numOfNotes\":32,\"score\":1000000,\"std\":0}},\"rank\":\"S+\",\"score\":\"997,055\",\"acc\":\"100.00%\",\"combo\":\"32 MAX COMBO  ·  32 NOTES\",\"perfect\":\"32\",\"good\":\"0\",\"bad\":\"0\",\"miss\":\"0\",\"artist\":\"— · 普通 · PHIRA · AUTOPLAY\",\"labels\":[\"PERFECT\",\"GOOD\",\"BAD\",\"MISS\"],\"phira\":false}",
+    "shot": "E:\\NINGBeat\\tests\\shots\\result-B.png 1440x900"
+  }
+}

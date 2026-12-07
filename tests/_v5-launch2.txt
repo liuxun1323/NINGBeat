@@ -1,0 +1,5 @@
+
+  mFocusedApp=ActivityRecord{261326668 u0 com.ningbeat.beat/.MainActivity t15857 d0}
+--- after am start ---
+10637
+

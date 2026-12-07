@@ -1,0 +1,5 @@
+﻿keysHint D K
+chart { lanes: 2, notes: 744, bpm: 126, diff: 'IN Lv.13' }
+stage 2
+hud 双指 · 2K
+keymap ["d","k"]

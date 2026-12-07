@@ -1,0 +1,37 @@
+[0.2s] ort version 1.31.1 webgpu: true
+[0.2s] %cElectron Security Warning (Disabled webSecurity) font-weight: bold; This renderer process has "webSecurity" disabled. This
+  exposes users of this app to severe security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[0.2s] %cElectron Security Warning (allowRunningInsecureContent) font-weight: bold; This renderer process has "allowRunningInsecureContent"
+  enabled. This exposes users of this app to severe security risks.
+
+  
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[0.2s] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged.
+[0.3s] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127
+[0.4s] adapter: {"vendor":"nvidia","architecture":"lovelace","device":"","description":""} f16: true
+[0.4s] device assigned
+[0.7s] model bytes 345093350 load 302 ms
+[1.3s] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127
+[1.7s] [0;93m2026-12-02 03:13:41.357399 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[1.7s] [0;93m2026-12-02 03:13:41.358199 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+[2.3s] session ready 1561 ms inputs ["mix"] outputs ["stems"]
+[11.2s] seg 1: 8898 ms  dims=[1,4,2,343980] type=float32 meanAbs=0.0322 peak=0.250 nan=0
+[16.3s] seg 2: 5110 ms  dims=[1,4,2,343980] type=float32 meanAbs=0.0322 peak=0.250 nan=0
+[21.3s] seg 3: 5024 ms  dims=[1,4,2,343980] type=float32 meanAbs=0.0322 peak=0.250 nan=0
+[26.5s] seg 4: 5219 ms  dims=[1,4,2,343980] type=float32 meanAbs=0.0322 peak=0.250 nan=0
+[26.6s] RESULT avg per-seg 5118 ms  → RTF 0.656

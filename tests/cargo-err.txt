@@ -1,0 +1,55 @@
+﻿lines=414
+errorLines=372,387,393,410
+----- first error context
+371:    Compiling macroquad v0.3.25 (https://github.com/Mivik/prpr-macroquad?rev=2150130#21501308)
+372:    Compiling prpr v0.8.3 (E:\NINGBeat\.phira-ref\phira-main\prpr)
+373: error[E0433]: failed to resolve: could not find `windows` in `os`
+374:    --> phira\src\lib.rs:253:32
+375:     |
+376: 253 |     use std::{ffi::c_void, os::windows::ffi::OsStrExt};
+377:     |                                ^^^^^^^ could not find `windows` in `os`
+378:     |
+379: note: found an item that was configured out
+380:    --> /rustc/8d670b93d40737e1b320fd892c6f169ffa35e49e/library/std/src/os/mod.rs:56:4
+381:     |
+382:     = note: the item is gated here
+383: note: found an item that was configured out
+384:    --> /rustc/8d670b93d40737e1b320fd892c6f169ffa35e49e/library/std/src/os/mod.rs:120:9
+385:     |
+386:     = note: the item is gated here
+387: 
+388: error[E0599]: no method named `encode_wide` found for reference `&OsStr` in the current scope
+389:    --> phira\src\lib.rs:286:60
+390:     |
+391: 286 |     let mut title: Vec<u16> = std::ffi::OsStr::new(&title).encode_wide().collect();
+392:     |                                                            ^^^^^^^^^^^ method not found in `&OsStr`
+393: 
+394: error[E0425]: cannot find function `hide_host_surfaces` in this scope
+395:    --> phira\src\lib.rs:331:9
+396:     |
+397: 331 |         hide_host_surfaces(parent as Hwnd, hwnd);
+398:     |         ^^^^^^^^^^^^^^^^^^ not found in this scope
+399:     |
+400: note: found an item that was configured out
+401:    --> phira\src\lib.rs:216:4
+402:     |
+403: 214 | #[cfg(target_os = "windows")]
+404:     |       --------------------- the item is gated behind the `windows` feature
+405: 215 | #[cfg(target_os = "windows")]
+406: 216 | fn hide_host_surfaces(parent: *mut std::ffi::c_void, self_hwnd: *mut std::ffi::c_void) {
+407:     |    ^^^^^^^^^^^^^^^^^^
+408: 
+409: Some errors have detailed explanations: E0425, E0433, E0599.
+410: For more information about an error, try `rustc --explain E0425`.
+411: error: could not compile `phira` (lib) due to 3 previous errors
+412: note: If the build failed due to a missing target, you can run this command:
+413: note: 
+----- tail
+    |    ^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0425, E0433, E0599.
+For more information about an error, try `rustc --explain E0425`.
+error: could not compile `phira` (lib) due to 3 previous errors
+note: If the build failed due to a missing target, you can run this command:
+note: 
+note:     rustup target install aarch64-linux-android

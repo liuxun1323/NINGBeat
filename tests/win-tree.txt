@@ -1,0 +1,51 @@
+﻿[first] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m0] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m1] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m2] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m3] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m4] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m5] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m6] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m7] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m8] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m9] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m10] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m11] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m12] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m13] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m14] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)
+[m15] HOST=3411496
+z= 0 vis=True  MINIQUADAPP                      (240,90)-(1680,990)
+z= 1 vis=False Chrome_RenderWidgetHostHWND      (240,90)-(1680,990)

@@ -1,0 +1,15 @@
+﻿settings.lan = {"enabled":true,"port":23333,"pairCode":"284108"}
+settings mtime = 12/02/2026 15:36:43
+pair/info: {"enabled":true,"port":23333,"pairCode":"284108","ips":["192.168.0.194"],"devices":[{"ip":"192.168.0.194","ua":"node","at":1796197089446}]}
+--- lan-test.log tail
+[2026-12-02T07:35:55.856Z] job job_47ddf724ecaa: running 90% 瀵煎嚭璋遍潰鍖呪€?[2026-12-02T07:35:57.383Z] job job_47ddf724ecaa: done 100% 瀹屾垚
+[2026-12-02T07:35:57.383Z] PASS  杩滅▼鍐欒氨浠诲姟瀹屾垚 鈥?status=done progress=100% notes=97 bpm=83.86
+[2026-12-02T07:35:57.484Z] PASS  GET /api/remote/pez 涓嬭浇骞舵牎楠?鈥?status=200 bytes=6530878 zip=true chart.json=true info.yml=true X-NB-Notes=97
+[2026-12-02T07:35:57.897Z] === 姹囨€? PASS=12 FAIL=0 鍏?12 姝?===
+--- ext resources.arsc method
+AndroidManifest.xml method= size=9488 comp=2421
+res/-1.xml method= size=744 comp=354
+res/-5.xml method= size=352 comp=206
+res/-7.xml method= size=668 comp=361
+res/-B.png method= size=281 comp=282
+res/-B.xml method= size=564 comp=306

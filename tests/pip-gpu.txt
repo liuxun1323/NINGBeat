@@ -1,0 +1,53 @@
+﻿Looking in indexes: https://mirrors.aliyun.com/pypi/simple
+Collecting onnxruntime-gpu==1.22.0
+  Using cached onnxruntime_gpu-1.22.0-cp313-cp313-win_amd64.whl (214.9 MB)
+Collecting nvidia-cuda-runtime-cu12
+  Using cached nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl (3.6 MB)
+Collecting nvidia-cublas-cu12
+  Using cached nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl (553.2 MB)
+Collecting nvidia-cudnn-cu12
+  Using cached nvidia_cudnn_cu12-9.28.1.4-py3-none-win_amd64.whl (696.3 MB)
+Collecting nvidia-cufft-cu12
+  Using cached nvidia_cufft_cu12-11.4.1.4-py3-none-win_amd64.whl (200.1 MB)
+Collecting nvidia-curand-cu12
+  Using cached nvidia_curand_cu12-10.3.10.19-py3-none-win_amd64.whl (68.8 MB)
+Collecting nvidia-cuda-nvrtc-cu12
+  Using cached nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl (76.4 MB)
+Collecting nvidia-nvjitlink-cu12
+  Using cached nvidia_nvjitlink_cu12-12.9.86-py3-none-win_amd64.whl (35.6 MB)
+Collecting nvidia-cusparselt-cu12
+  Using cached nvidia_cusparselt_cu12-0.8.1-py3-none-win_amd64.whl (225.7 MB)
+Collecting coloredlogs (from onnxruntime-gpu==1.22.0)
+  Using cached coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Collecting flatbuffers (from onnxruntime-gpu==1.22.0)
+  Using cached flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting numpy>=1.21.6 (from onnxruntime-gpu==1.22.0)
+  Using cached numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+Collecting packaging (from onnxruntime-gpu==1.22.0)
+  Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Collecting protobuf (from onnxruntime-gpu==1.22.0)
+  Using cached protobuf-7.36.2-cp310-abi3-win_amd64.whl (456 kB)
+Collecting sympy (from onnxruntime-gpu==1.22.0)
+  Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Collecting humanfriendly>=9.1 (from coloredlogs->onnxruntime-gpu==1.22.0)
+  Using cached humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+Collecting pyreadline3 (from humanfriendly>=9.1->coloredlogs->onnxruntime-gpu==1.22.0)
+  Using cached pyreadline3-3.5.6-py3-none-any.whl (85 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->onnxruntime-gpu==1.22.0)
+  Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Installing collected packages: nvidia-cusparselt-cu12, mpmath, flatbuffers, sympy, pyreadline3, protobuf, packaging, nvidia-nvjitlink-cu12, nvidia-curand-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, numpy, nvidia-cufft-cu12, nvidia-cublas-cu12, humanfriendly, nvidia-cudnn-cu12, coloredlogs, onnxruntime-gpu
+Successfully installed coloredlogs-15.0.1 flatbuffers-25.12.19 humanfriendly-10.0 mpmath-1.3.0 numpy-2.5.5 nvidia-cublas-cu12-12.9.2.10 nvidia-cuda-nvrtc-cu12-12.9.86 nvidia-cuda-runtime-cu12-12.9.79 nvidia-cudnn-cu12-9.28.1.4 nvidia-cufft-cu12-11.4.1.4 nvidia-curand-cu12-10.3.10.19 nvidia-cusparselt-cu12-0.8.1 nvidia-nvjitlink-cu12-12.9.86 onnxruntime-gpu-1.22.0 packaging-26.4 protobuf-7.36.2 pyreadline3-3.5.6 sympy-1.14.0
+python.exe : WARNING: Target directory C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\tests\gpu-pack-
+test\python\Lib\site-packages\numpy already exists. Specify --upgrade to force replacement.
+所在位置 行:1 字符: 82
++ ... -1\MRBeat"; & tests\gpu-pack-test\python\python.exe -m pip install -- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: Target...ce replacement.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: Target directory C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\tests\gpu-pack-test\python\L
+ib\site-packages\numpy-2.5.5.dist-info already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\tests\gpu-pack-test\python\L
+ib\site-packages\numpy.libs already exists. Specify --upgrade to force replacement.
+WARNING: Target directory C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\tests\gpu-pack-test\python\L
+ib\site-packages\bin already exists. Specify --upgrade to force replacement.

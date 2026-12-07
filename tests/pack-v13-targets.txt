@@ -1,0 +1,4 @@
+﻿{
+    "title":  "N.I.N.G. Beat · Necessary Idol Note Game",
+    "url":  "http://127.0.0.1:5893/game/index.html"
+}

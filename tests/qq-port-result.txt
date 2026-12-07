@@ -1,0 +1,51 @@
+QQ 音乐移植模块自测结果  2026-12-03T07:44:30.006Z
+汇总: PASS=11 FAIL=0 断言数=11
+
+PASS | sha1("abc") 测试向量
+    实测: got=a9993e364706816aba3e25717850c26c9cd0d89d
+PASS | md5("abc") 测试向量
+    实测: got=900150983cd24fb0d6963f7d28e17f72
+PASS | 匿名搜索 周杰伦 length>0
+    实测: count=10
+PASS | 首条含 mid/name/artist/cover
+    实测: {"id":"0027oMO61wWi55","mid":"0027oMO61wWi55","mediaMid":"002A6j2q1tdUUP","qqId":718475,"name":"发如雪","artist":"周杰伦","album":"十一月的萧邦","cover":"https://y.qq.com/music/photo_new/T002R300x300M0000024bjiL2aocxT.jpg?max_age=2592000","duration":299,"vip":true,"playable":true,"fee":1}
+PASS | duration 为合理秒数(60~900)
+    实测: duration=299
+PASS | 匿名搜索 whiplash length>0
+    实测: count=10 first={"id":"0005Zb7r2jTzEe","mid":"0005Zb7r2jTzEe","mediaMid":"0005Zb7r2jTzEe","qqId":526191277,"name":"Whiplash","artist":"aespa","album":"Whiplash - The 5th Mini Album","cover":"https://y.qq.com/music/photo_new/T002R300x300M000004fDvtA0IopKG.jpg?max_age=2592000","duration":183,"vip":true
+PASS | 假 cookie isLoggedIn()===true
+    实测: isLoggedIn=true
+PASS | getProfile().uin==="123456"
+    实测: profile={"uin":"123456","nickname":""}
+PASS | songUrl 返回对象含 url 字段
+    实测: {"url":"","quality":"","trial":false,"playable":false,"vip":true,"loggedIn":false,"playbackKeyReady":false,"error":"需要登录 QQ 音乐后才能获取播放地址","reason":"login_required","message":"需要登录 QQ 音乐后才能获取播放地址","qqCode":104003,"rawMessage":"","tried":["Hi-Res FLAC · RS01002A6j2q1tdUUP.flac","无损 FLAC · F000002A6j2q1
+PASS | 匿名受限状态可读(vip/error 有值)
+    实测: url="" vip=true error=需要登录 QQ 音乐后才能获取播放地址 reason=login_required qqCode=104003
+PASS | lyric 返回 LRC 文本
+    实测: 前120字="[ti:发如雪]\n[ar:周杰伦]\n[al:十一月的萧邦]\n[by:]\n[offset:0]\n[00:00.00]发如雪 - 周杰伦 (Jay Chou)\n[00:04.41]词：方文山\n[00:08.82]曲：周杰伦\n[00:13.23]"
+
+--- 适配器原始响应片段（最近 12 条，截断 300 字符） ---
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283862555,"start_ts":1796283862307,"traceid":"1c238c937df680f7","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":2317,"value":"杰威尔音乐有限公司","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jum
+[200] https://u.y.qq.com/cgi-bin/musics.fcg?sign=zzc3b11adescwaiaeuect6hnorsdajhbmbh8a9f6e733
+    {"code":0,"ts":1796283863250,"start_ts":1796283862990,"traceid":"7c4f8813f405153d","req":{"code":0,"data":{ "body": { "ambi_group": { "infos": [  ], "title": "" }, "audio_banner": { "bannerType": 1, "bottomDoc": "", "buttonList": [  ], "icon": "", "miscellany": {  }, "pic": "", "replaceInfo": {  }, 
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283864322,"start_ts":1796283864101,"traceid":"40d87e8a3c30e39e","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":302,"value":"SM ENTERTAINMENT","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283865205,"start_ts":1796283864972,"traceid":"4bb3527a0578909a","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":302,"value":"SM ENTERTAINMENT","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283866181,"start_ts":1796283865946,"traceid":"455ed21ba0823c8a","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":302,"value":"SM ENTERTAINMENT","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283866893,"start_ts":1796283866662,"traceid":"7f1b077f5ed72d0e","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":156,"value":"独立发行","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jumpurl":
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283867897,"start_ts":1796283867698,"traceid":"7fb9af3c28a8f0fa","songinfo":{"code":0,"data":{"info":{"company":{"title":"唱片公司","type":"JUMP_TO_COMPANY","content":[{"id":0,"value":"Music.Film","mid":"","type":0,"show_type":0,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jumpu
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283868528,"start_ts":1796283868388,"traceid":"2a036cc3b797fb0e","songinfo":{"code":0,"data":{"info":{"lan":{"title":"歌曲语种","type":"JUMP_TO_CATEGORY","content":[{"id":4,"value":" 韩语","mid":"","type":0,"show_type":2,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jumpurl":"http:
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283869130,"start_ts":1796283868973,"traceid":"3da6960084d0b613","songinfo":{"code":0,"data":{"info":{"lan":{"title":"歌曲语种","type":"JUMP_TO_CATEGORY","content":[{"id":4,"value":" 韩语","mid":"","type":0,"show_type":2,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jumpurl":"http:
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283870040,"start_ts":1796283869907,"traceid":"03b8b819bc7ba642","songinfo":{"code":0,"data":{"info":{"lan":{"title":"歌曲语种","type":"JUMP_TO_CATEGORY","content":[{"id":4,"value":" 韩语","mid":"","type":0,"show_type":2,"is_parent":0,"picurl":"","read_cnt":0,"author":"","jumpurl":"http:
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283870738,"start_ts":1796283870714,"traceid":"4444e5ef6f142a4f","req_0":{"code":0,"data":{"uin":"","retcode":0,"verify_type":0,"login_key":"","msg":"223.93.109.52;fnameHitCache_200","sip":["http://aqqmusic.tc.qq.com/","http://sjy6.stream.qqmusic.qq.com/"],"thirdip":["",""],"testfi
+[200] https://u.y.qq.com/cgi-bin/musicu.fcg
+    {"code":0,"ts":1796283871284,"start_ts":1796283871273,"traceid":"1db1723e9a46a937","lyric":{"code":0,"data":{"songID":718475,"songName":"","songType":0,"singerName":"","qrc":0,"crypt":0,"lyric":"W3RpOuWPkeWmgumbql0KW2FyOuWRqOadsOS8pl0KW2FsOuWNgeS4gOaciOeahOiQp+mCpl0KW2J5Ol0KW29mZnNldDowXQpbMDA6MDAuM

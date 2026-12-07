@@ -1,0 +1,15 @@
+﻿peaks 128 frames 2580 frameTime 0.011609977324263039
+bpm 83.86 firstBeat 1.44 beats0-3 [ 0.035, 0.731, 1.44, 2.148 ] down 2
+notes[0..8] [
+  { t: 1.44, lane: 0, type: 'tap', a: 1 },
+  { t: 2.148, lane: 3, type: 'tap', a: 1 },
+  { t: 2.926, lane: 0, type: 'tap' },
+  { t: 3.704, lane: 3, type: 'tap' },
+  { t: 4.528, lane: 0, type: 'tap', a: 1 },
+  { t: 5.248, lane: 3, type: 'tap', a: 1 },
+  { t: 5.956, lane: 0, type: 'hold', dur: 0.56 },
+  { t: 6.664, lane: 1, type: 'tap' },
+  { t: 7.384, lane: 3, type: 'tap' }
+]
+dist quantiles [ '0.000', '0.000', '0.000', '0.012', '0.174' ]
+peak gaps median 0.23219954648525842

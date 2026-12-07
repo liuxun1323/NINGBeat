@@ -1,0 +1,12 @@
+APK: E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk
+no online device, skipping install
+APK: E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk  64,827,316 B  2026/12/3 16:22:07
+www files=8 bytes=420,267
+   home.css  15519
+   home.js  35924
+   index.html  6718
+   assets\stage-bg.jpg  257195
+   js\analysis-core.js  58628
+   js\analysis-worker.js  852
+   js\pez-build.js  11164
+   js\qq-api.js  34267

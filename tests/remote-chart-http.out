@@ -1,0 +1,7 @@
+﻿POST /api/remote/chart: 200 {"ok":true,"jobId":"job_771548cd1200"}
+job: running 5% 读取歌词…
+job: running 15% 解码音频…
+job: done 100% 完成
+result: notes=97 bpm=83.86 pezId=job_771548cd1200 lyrics=0
+GET pez: 200 bytes=5919561 X-NB-Notes=97 zip=true
+saved: E:\NINGBeat\tests\remote-sample.pez

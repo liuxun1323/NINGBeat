@@ -1,0 +1,2 @@
+--------- beginning of main
+12-02 15:47:44.354 23573 23573 I chromium: [INFO:CONSOLE:1005] "Uncaught (in promise) TypeError: window.pulse.remote.onJob is not a function", source: http://192.168.0.194:23333/game/js/app.js (1005)

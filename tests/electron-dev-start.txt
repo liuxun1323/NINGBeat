@@ -1,0 +1,17 @@
+﻿headless stopped: True
+electron exists=True
+electron pid=13368
+alive=True
+pair/info: {"enabled":true,"port":23333,"pairCode":"284108","ips":["192.168.0.194"],"devices":[]}
+cdp targets: page|N.I.N.G. Beat · Necessary Idol Note Game|http://127.0.0.1:14142/game/index.html
+--- electron err tail
+DevTools listening on ws://127.0.0.1:9355/devtools/browser/129415c5-e4fa-4e83-8ca3-ab8c70aec629
+[13368:1202/160422.051:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 鎷掔粷璁块棶銆?(0x5)
+[13368:1202/160422.051:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 鎷掔粷璁块棶銆?(0x5)
+[13368:1202/160422.051:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: 鎷掔粷璁块棶銆?(0x5)
+[13368:1202/160422.057:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[13368:1202/160422.057:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[13368:1202/160422.057:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[13368:1202/160422.058:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[13368:1202/160422.058:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[13368:1202/160422.058:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2

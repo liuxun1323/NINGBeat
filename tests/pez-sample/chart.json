@@ -1,0 +1,2488 @@
+{
+  "BPMList": [
+    {
+      "bpm": 83.86,
+      "startTime": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "META": {
+    "RPEVersion": 160,
+    "background": "cover-default.jpg",
+    "charter": "NING Beat AI",
+    "composer": "aespa",
+    "duration": 30,
+    "id": "ning-ai-hard",
+    "illustration": "cover-default.jpg",
+    "level": "IN Lv.11",
+    "name": "Whiplash",
+    "offset": 0,
+    "song": "audio-mx5uc4ud.wav"
+  },
+  "chartTime": 0,
+  "judgeLineGroup": [
+    "Default"
+  ],
+  "judgeLineList": [
+    {
+      "Group": 0,
+      "Name": "NING AI Line",
+      "Texture": "line.png",
+      "alphaControl": [
+        {
+          "alpha": 1,
+          "easing": 1,
+          "x": 0
+        },
+        {
+          "alpha": 1,
+          "easing": 1,
+          "x": 9999999
+        }
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bpmfactor": 1,
+      "eventLayers": [
+        {
+          "alphaEvents": [
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 255,
+              "endTime": [
+                9999999,
+                0,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 255,
+              "startTime": [
+                0,
+                0,
+                10000
+              ]
+            }
+          ],
+          "moveXEvents": [
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                43,
+                3277,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                0,
+                0,
+                10000
+              ]
+            }
+          ],
+          "moveYEvents": [
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                2,
+                126,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                0,
+                0,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                10,
+                3204,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                2,
+                126,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                18,
+                3206,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                10,
+                3204,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                26,
+                2873,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                18,
+                3206,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                34,
+                2876,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                26,
+                2873,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": -270,
+              "endTime": [
+                9999999,
+                0,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": -270,
+              "startTime": [
+                34,
+                2876,
+                10000
+              ]
+            }
+          ],
+          "rotateEvents": [
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                2,
+                126,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                0,
+                0,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                10,
+                3204,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                2,
+                126,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                18,
+                3206,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                10,
+                3204,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                26,
+                2873,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                18,
+                3206,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                34,
+                2876,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                26,
+                2873,
+                10000
+              ]
+            },
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 0,
+              "endTime": [
+                9999999,
+                0,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 0,
+              "startTime": [
+                34,
+                2876,
+                10000
+              ]
+            }
+          ],
+          "speedEvents": [
+            {
+              "bezier": 0,
+              "bezierPoints": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "easingLeft": 0,
+              "easingRight": 1,
+              "easingType": 1,
+              "end": 10,
+              "endTime": [
+                9999999,
+                0,
+                10000
+              ],
+              "linkgroup": 0,
+              "start": 10,
+              "startTime": [
+                0,
+                0,
+                10000
+              ]
+            }
+          ]
+        }
+      ],
+      "extended": {},
+      "notes": [
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            2,
+            126,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            2,
+            126,
+            10000
+          ],
+          "type": 3,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            2,
+            5074,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            2,
+            5074,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            3,
+            22,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            3,
+            22,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            3,
+            2733,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -427,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            3,
+            2733,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            3,
+            5459,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -489,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            3,
+            5459,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            4,
+            1,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": -113,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            4,
+            1,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            4,
+            3607,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            4,
+            3607,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            4,
+            6333,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            4,
+            6333,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            5,
+            1770,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            5,
+            1770,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            5,
+            4998,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": 0,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            5,
+            4998,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            6,
+            407,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            6,
+            407,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            6,
+            3286,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            6,
+            3286,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            6,
+            7493,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": -87,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            6,
+            7493,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            7,
+            3350,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            7,
+            3350,
+            10000
+          ],
+          "type": 3,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            7,
+            8297,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            7,
+            8297,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            8,
+            3245,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            8,
+            3245,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            8,
+            5719,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -164,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            8,
+            5719,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            8,
+            8193,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -226,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            8,
+            8193,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            9,
+            667,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -274,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            9,
+            667,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            9,
+            3141,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -378,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            9,
+            3141,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            9,
+            5656,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            9,
+            5656,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            10,
+            688,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            10,
+            688,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            10,
+            5720,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            10,
+            5720,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            11,
+            751,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            11,
+            751,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            11,
+            3267,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            11,
+            3267,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            11,
+            5783,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            11,
+            5783,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            12,
+            4,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": -43,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            12,
+            4,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            12,
+            2505,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            12,
+            2505,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            12,
+            7495,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": 220,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            12,
+            7495,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            13,
+            752,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            13,
+            752,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            14,
+            9019,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            13,
+            3226,
+            10000
+          ],
+          "type": 2,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            14,
+            647,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            14,
+            647,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            14,
+            3121,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 279,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            14,
+            3121,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            14,
+            7496,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": -36,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            14,
+            7496,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            15,
+            3184,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            15,
+            3184,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            15,
+            8300,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            15,
+            8300,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            16,
+            3401,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            16,
+            3401,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            16,
+            5875,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            16,
+            5875,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            16,
+            8349,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 192,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            16,
+            8349,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            17,
+            3297,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            17,
+            3297,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            18,
+            732,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            18,
+            732,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            18,
+            3206,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 237,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            18,
+            3206,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            18,
+            5722,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 285,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            18,
+            5722,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            19,
+            754,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            19,
+            754,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            19,
+            3255,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            19,
+            3255,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            19,
+            7504,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            19,
+            7504,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            20,
+            3319,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            20,
+            3319,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            22,
+            1237,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 0,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            20,
+            5723,
+            10000
+          ],
+          "type": 2,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            21,
+            2893,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            21,
+            2893,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            23,
+            1523,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            21,
+            5450,
+            10000
+          ],
+          "type": 2,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            22,
+            3124,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            22,
+            3124,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            22,
+            5639,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            22,
+            5639,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            23,
+            3187,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -526,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            23,
+            3187,
+            10000
+          ],
+          "type": 3,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            23,
+            8204,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 0,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            23,
+            8204,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            24,
+            3236,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            24,
+            3236,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            24,
+            8184,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            24,
+            8184,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            25,
+            3145,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            25,
+            3145,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            26,
+            441,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            26,
+            441,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            26,
+            2873,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 223,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            26,
+            2873,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            26,
+            5389,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            26,
+            5389,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            27,
+            421,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            27,
+            421,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            27,
+            2936,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 339,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            27,
+            2936,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            27,
+            5494,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 401,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            27,
+            5494,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            27,
+            8052,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 449,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            27,
+            8052,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            28,
+            3153,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            28,
+            3153,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            28,
+            5599,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            28,
+            5599,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            29,
+            463,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            29,
+            463,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            29,
+            2895,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -237,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            29,
+            2895,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            29,
+            5327,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -285,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            29,
+            5327,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            29,
+            7759,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -389,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            29,
+            7759,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            30,
+            2637,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            30,
+            2637,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            30,
+            5153,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 164,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            30,
+            5153,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            31,
+            2686,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -526,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            31,
+            2686,
+            10000
+          ],
+          "type": 3,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            31,
+            7718,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 526,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            31,
+            7718,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            32,
+            2749,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 0,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            32,
+            2749,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            32,
+            5349,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -90,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            32,
+            5349,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            34,
+            4022,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            32,
+            7949,
+            10000
+          ],
+          "type": 2,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            33,
+            5566,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            33,
+            5566,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            34,
+            444,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 0,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            34,
+            444,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            34,
+            2876,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 104,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            34,
+            2876,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            34,
+            5308,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 194,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            34,
+            5308,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            35,
+            171,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -351,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            35,
+            171,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            35,
+            2603,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -413,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            35,
+            2603,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            35,
+            5161,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            35,
+            5161,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            36,
+            2834,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            36,
+            2834,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            36,
+            5308,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 263,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            36,
+            5308,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            37,
+            2730,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -175,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            37,
+            2730,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            37,
+            7496,
+            10000
+          ],
+          "isFake": 1,
+          "positionX": 132,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            37,
+            7496,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            38,
+            2793,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            38,
+            2793,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            40,
+            1060,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            38,
+            5267,
+            10000
+          ],
+          "type": 2,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            39,
+            2688,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 526,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            39,
+            2688,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            39,
+            5246,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 436,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            39,
+            5246,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            39,
+            7804,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            39,
+            7804,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            40,
+            2919,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -438,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            40,
+            2919,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            40,
+            5351,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": -486,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            40,
+            5351,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            40,
+            7783,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 88,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            40,
+            7783,
+            10000
+          ],
+          "type": 1,
+          "visibleTime": 999999,
+          "yOffset": 0
+        },
+        {
+          "above": 1,
+          "alpha": 255,
+          "endTime": [
+            41,
+            215,
+            10000
+          ],
+          "isFake": 0,
+          "positionX": 178,
+          "size": 1,
+          "speed": 1,
+          "startTime": [
+            41,
+            215,
+            10000
+          ],
+          "type": 4,
+          "visibleTime": 999999,
+          "yOffset": 0
+        }
+      ],
+      "isCover": 0,
+      "zOrder": 0,
+      "attachUI": null,
+      "posControl": [],
+      "sizeControl": [],
+      "yControl": []
+    }
+  ]
+}

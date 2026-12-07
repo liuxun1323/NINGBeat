@@ -1,0 +1,105 @@
+# QQ 音乐原生侧交付说明（android-app）
+
+生成时间：2026-12-03。本轮只构建、未装机（设备离线）。
+
+## 一、改动文件清单（绝对路径 + 改动点）
+
+### 新增
+- `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\QqLoginActivity.java`
+  - 独立登录 Activity，`exported=false`，横屏 `sensorLandscape`，沿用 `@android:style/Theme.NoTitleBar.Fullscreen`。
+  - 内嵌 WebView 加载 `https://y.qq.com/`；顶部 48dp 窄栏：左「← 返回」、右「完成」。
+  - WebView 开启 JS / DOM storage / 第三方 Cookie（`setAcceptThirdPartyCookies`）；UA 保持默认（未改桌面 UA）。
+  - 点「完成」：`CookieManager.flush()` → 依次取 `y.qq.com` / `u.y.qq.com` / `c.y.qq.com` Cookie 合并去重 → 解析 `uin`（键 `uin`/`p_uin`/`qqmusic_uin`，去前缀 `o`）→ `setResult(RESULT_OK, cookie/uin/nickname)` 后 `finish()`；Activity 内不调 JS。
+
+### 修改
+- `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java`
+  - `httpFetch(String reqId, String reqJson)`：`@JavascriptInterface`，丢到 `Executors.newSingleThreadExecutor()` 串行化；`HttpURLConnection` connect 8s / read 15s、followRedirects；Cookie = CookieManager 已有 + 显式 `headers.Cookie`（显式优先）；解码先按 Content-Type charset，缺省 UTF-8，UTF-8 出现 U+FFFD 时 GBK 兜底；成功回调 `window.__nbHttp(reqId, respJson)`，失败 `{"error":"..."}`；仅放行 http/https；每次请求把 url(截断 120 字符)/状态码/耗时写入 `nb-bridge.log`。
+  - `qqLogin()`：UI 线程起 `QqLoginActivity`，requestCode 1003。
+  - `qqLogout()`：逐条过期清 `.qq.com` 域 Cookie + `removeSessionCookies`，并清 `prefs.qq`。
+  - `onQqLoginResult(resultCode, data)`：1003 结果转交 `window.__nbQqLogin(json)`。
+- `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MainActivity.java`
+  - 新增常量 `REQUEST_QQ_LOGIN = 1003`；`onActivityResult` 加 1003 分支（原有 1001 Phira / 1002 选音频分支未动）。
+- `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\MediaHandler.java`
+  - 新增 `/media/proxy?u=<urlencode>&h=<base64url(json)>`：base64url 解码请求头对象；SSRF 防护（仅 http/https；`InetAddress.getByName` 拒绝 loopback/any-local/site-local/link-local，显式拒 localhost）；Range 透传上游，上游 206 直接转发，上游忽略 Range 回 200 时本地按区间流式切片 206；`Content-Type` 透传；CORS 头 `Allow-Origin: *` / `Allow-Headers: *` / `Expose-Headers: Content-Length, Content-Range, Accept-Ranges` / `Accept-Ranges: bytes` / `Cache-Control: no-store`；失败 502 + JSON `{"error":"..."}` + CORS 头；流式转发不整体入内存。
+- `E:\NINGBeat\android-app\app\src\main\AndroidManifest.xml`
+  - 注册 `com.ningbeat.beat.QqLoginActivity`（exported=false、sensorLandscape、configChanges、NoTitleBar.Fullscreen）。
+
+### 未改动（按约束）
+- `public/game/**`、`mobile-www/**`、`server.js`、`PhiraActivity.java`、`QuadNative.java`、`jniLibs/**`；NbBridge 既有本地曲库 / MediaHandler 既有 audio/cover/lrc 保留未删。
+
+## 二、构建结果（2026-12-03）
+
+- Gradle：`BUILD SUCCESSFUL in 17s`，`EXIT=0`。
+- APK：`E:\NINGBeat\android-app\app\build\outputs\apk\debug\app-debug.apk`
+- APK 体积：64,827,028 字节（约 61.82 MB）。
+- `assets/www`：5 个文件，共 307,024 字节：
+  - `index.html` 6,630
+  - `home.css` 14,693
+  - `home.js` 25,271
+  - `__online-test.html` 3,235
+  - `assets/stage-bg.jpg` 257,195
+- 构建日志末尾 20 行（`tests/gradle-direct.log`）：
+  ```
+  > Task :app:validateSigningDebug UP-TO-DATE
+  > Task :app:writeDebugAppMetadata UP-TO-DATE
+  > Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+  > Task :app:processDebugManifestForPackage
+  > Task :app:processDebugResources
+  > Task :app:compileDebugJavaWithJavac
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  > Task :app:dexBuilderDebug
+  > Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+  > Task :app:mergeProjectDexDebug
+  > Task :app:packageDebug
+  > Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+  > Task :app:assembleDebug
+  [Incubating] Problems report is available at: file:///E:/NINGBeat/android-app/build/reports/problems/problems-report.html
+  BUILD SUCCESSFUL in 17s
+  34 actionable tasks: 10 executed, 24 up-to-date
+  ```
+
+## 三、上线前必须真机验证的点（设备连上后逐条过）
+
+1. **登录 Cookie 是否真能取到**：登录完成点「完成」后，`__nbQqLogin` 回传的 `cookie` 非空；对比 `CookieManager` 原始返回，确认三个 host（y/u/c.y.qq.com）都查到了。
+2. **关键鉴权字段是否在 Cookie 里**：返回串是否含 `qqmusic_key`（或备选 `qm_keyst` / `skey` / `p_skey`）；仅 `uin` 不算登录成功。
+3. **`uin` 解析**：`o123456` → `123456`；`p_uin` / `qqmusic_uin` 分支也要覆盖。
+4. **httpFetch 绕 CORS**：在页面触发一次 `NbNative.httpFetch` 打 QQ 搜索接口，确认 `status=200`、`text` 为合法 JSON（不是空体/乱码）；日志 `nb-bridge.log` 有状态码与耗时。
+5. **GBK 兜底解码**：找一个 QQ 返回 GBK 的接口（如部分歌词/旧接口），确认中文不乱码。
+6. **代理 Range 206**：对一首 10MB+ 音频，`/media/proxy?u=...` 带 `Range: bytes=0-...`，确认回 `206` + `Content-Range`；再确认不带 Range 时回 `200` 全量。
+7. **代理流式 / 内存**：播放长音频不 OOM；`Content-Type` 与上游一致。
+8. **SSRF 拦截**：`u=http://127.0.0.1/`、`http://localhost/`、`http://192.168.x/` 应回 403；`file://` / `content://` / `javascript:` / `intent:` 应被拒（httpFetch 与 proxy 两侧都测）。
+9. **登出**：`qqLogout()` 后再次进登录页不应仍是登录态；`prefs.qq` 被清空。
+10. **结果码/取消路径**：登录页按返回（取消）时，页面收到 `{"ok":false,"error":"cancelled"}`，不崩。
+11. **第三方 Cookie 持久化**：退出 App 冷启动后，登录态是否还在（取决于 Cookie 持久化与 prefs.qq 双保险）。
+12. **1001 / 1002 回归**：选音频、拉起 Phira 既有流程未被 1003 改动影响。
+
+## 四、HttpOnly Cookie 结论（已知坑）
+
+- **结论**：Android `android.webkit.CookieManager.getCookie(url)` **能读到 HttpOnly Cookie**。HttpOnly 标志只禁止 JS 经 `document.cookie` 读取，不禁止原生 `CookieManager` API；因此登录后的取 Cookie 路径必须走 `CookieManager`（本实现已这么做），不能依赖页面 `document.cookie`。
+- **真机必须复核**：`qqmusic_key` 若被服务端标 HttpOnly，页面 `document.cookie` 拿不到，但 `CookieManager.getCookie` 应能拿到；需在真机上确认它确实出现在回传串里。
+- **注意作用域**：`getCookie(host)` 只返回域名匹配该 host 的 Cookie；部分鉴权 Cookie 挂在 `u.y.qq.com` / `c.y.qq.com` 或 `.qq.com` 上，只查 `y.qq.com` 会漏。实现已对三个 host 合并去重，真机核对是否还缺其它域（如 `node.y.qq.com`、`i.y.qq.com`）。
+- **备选方案**：
+  1. 若某关键字段 `CookieManager` 也取不到（极端情况：服务端只种在 JS 可读 Cookie，或 SameSite/Partitioned Cookie 导致隔离），让登录页在「完成」前调一段 JS 把 `document.cookie` 拼进回传——但这拿不到 HttpOnly，只能作为非 HttpOnly 字段的补充，不能替代 CookieManager。
+  2. 若仍缺字段，可在 `QqLoginActivity` 内通过 `WebView.evaluateJavascript("document.cookie", ...)` 再取一次 JS 可见 Cookie，与 CookieManager 结果合并（两者互补）。
+  3. 长期备选：抓包对比登录前后 Set-Cookie 全集，把缺失域补进 `getCookie` host 列表。
+
+## 五、pez / Intent（官方 Phira 第二条路）
+
+### 静态自查结论（本轮已过）
+- **zip 条目名与 info.yml 对齐**：`parseInfoYml` 解析 info.yml 的 `chart` / `music` / `illustration`，下载文件与 zip 条目均用解析出的名字（缺省 `chart.json` / `<id>.mp3` / `<id>.png`），未写死；`info.yml` 单独打包为 `info.yml` 条目。
+- **音频流式写盘**：`streamDownload` 8KB 缓冲循环写 `FileOutputStream`，未整体读进内存；connect 10s / read 60s；带 `Referer: https://y.qq.com/` + 浏览器 UA + 已有 Cookie。
+- **FileProvider 只注册一次**：合并后 Manifest 中 `androidx.core.content.FileProvider` 计数 = 1；authority `com.ningbeat.beat.fileprovider`；`file_paths.xml` 暴露 `cache-path name="pez" path="pez/"`；`exported=false`、`grantUriPermissions=true`。
+- **目标类名与官方包一致**：`setClassName("org.flos.phira", "org.flos.phira.ImportActivity")`（依据 `tests/route2-static.txt` 静态证据；MainActivity 不接 data，不向它发）。
+- **未安装不崩**：`ActivityNotFoundException` → 回调 `code=phira_not_installed`；其它启动异常 `code=launch_failed`；打包异常 `code=build_failed`，均经 `__nbPez` 回传，不抛未捕获异常。
+- **缓存复用**：id = `nb_` + sha256(chartJson|audioUrl|coverUrl) 前 16 位；已有非空 `<id>.pez` 时跳过下载与打包。
+
+### 真机待验清单
+1. **POSIX / 文件权限**：cache 目录内 `.pez` 与临时音频/曲绘可读；FileProvider 生成的 content URI 能被 Phira 打开（不报 `Permission Denial` / `open failed: EACCES`）。
+2. **content URI 授权**：`FLAG_GRANT_READ_URI_PERMISSION` 生效，跨应用读盘不被拦；确认 `application/zip` mime 被 `ImportActivity` 接受。
+3. **Phira 解包正确性**：导入后谱面、音频、曲绘三者都能识别；info.yml 引用的文件名与包内条目一致（无「找不到 music / illustration」报错）。
+4. **大文件耗时**：>30MB 音频的下载 + 打包 + 跳转耗时；确认不 OOM、不触发 read 超时（60s）；进度期间 App 不卡死。
+5. **重复点击缓存命中**：同一谱面二次进入应复用已有 `.pez`，日志不再出现 `streamDownload`；改任一输入（音频/曲绘/谱面）后 hash 变化、重新打包。
+6. **未安装场景**：真机卸载官方 Phira 后调用，应收到 `phira_not_installed` 错误码且 App 不崩。
+7. **代理/直链校验**：QQ 音频 CDN 若校验 Referer/UA，确认带头后 200；曲绘直链同样可下载。
+8. **回传字段**：`__nbPez` 的 `reqId / ok / code / msg / pezPath / bytes` 与页面 pending 表对齐。

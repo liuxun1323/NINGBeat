@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ningbeat.beat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.ningbeat.beat"
+        minSdk 26
+        targetSdk 35
+        versionCode 6
+        versionName "1.5"
+
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+}
+
+dependencies {
+    // inputbox-android AAR：libphira.so 在 initializeEnvironment 里按 JNI 类名
+    // moe/mivik/inputbox/InputBox 查找并缓存全局引用；缺少该类会在原生侧 unwrap 中止。
+    implementation 'moe.mivik:inputbox:0.1.4@aar'
+    // AAR 的 Initializer 由 androidx.startup 提供，补齐运行时类避免 provider 类缺失。
+    implementation 'androidx.startup:startup-runtime:1.1.1'
+    // AAR/startup 为 Kotlin 编译产物，显式带入 stdlib，避免 CollectionsKt 等类缺失。
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.25'
+    // WebViewAssetLoader：把 APK assets 映射到 https://appassets.androidplatform.net 同源域。
+    implementation 'androidx.webkit:webkit:1.11.0'
+    // WindowInsetsControllerCompat：沉浸全屏、粘性隐藏系统栏。
+    implementation 'androidx.core:core:1.13.1'
+}

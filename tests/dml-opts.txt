@@ -1,0 +1,8 @@
+﻿FAIL dml baseline | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml opt=extended | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml opt=basic | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml opt=disabled | Non-zero status code returned while running MemcpyToHost node. Name:'Memcpy_token_685' Status Message: N:\_work\1\s\onnxruntime\core\provide
+FAIL dml mempattern off | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml deviceid 0 | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml + cpu (fallback list) | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro
+FAIL dml sequential + no arena | Non-zero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\pro

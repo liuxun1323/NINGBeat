@@ -1,0 +1,15 @@
+/pair 错码: 401
+/pair 对码: 302 set-cookie=nb_pair=284108; Path=/; HttpOnly; SameSite=Lax location=/game/index.html
+/api/pair/check 无凭证: 401
+/api/pair/check cookie: 200 {"ok":true,"app":"NING Beat","version":"1.5.0","lanName":"RE5DOWJW8EO1LXR"}
+/game/index.html 无凭证: 403
+/game/index.html cookie: 200 len=30451 hasBridge=true
+/game/js/app.js cookie: 200 len=107407
+/game/app.css cookie: 200 len=58583
+/game/js/android-bridge.js cookie: 200 len=11501
+/game/js/api.js cookie: 200 len=6778
+/api/search?keywords=aespa&limit=3 cookie: 200 len=1174
+/api/search X-NB-Pair: 200 len=1174
+/api/search 无凭证: 403
+/api/remote/job/:x cookie: 404 {"ok":false,"error":"NOT_FOUND"}
+POST /api/remote/chart: 200 {"ok":true,"jobId":"job_9625168c7444"}

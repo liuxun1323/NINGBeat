@@ -1,0 +1,3 @@
+dll C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\nvidia\cublas\bin
+dll C:\Users\Administrator\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages\nvidia\cudnn\bin
+PROVIDERS ['CPUExecutionProvider']

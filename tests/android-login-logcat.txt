@@ -1,0 +1,40 @@
+﻿
+12-02 15:51:33.417 26002 24815 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:52:03.460 26002 18459 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:52:33.487 26002 24815 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:53:03.505 26002 18459 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:53:33.714 26002 18459 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:53:42.035  7829  7942 I chromium: [1202/155342.035810:INFO:mm_cronet_network_change_notify.cc(59)] remain size
+: 1
+12-02 15:54:26.427 26002 18459 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:54:33.330 18981 18981 W Finsky  : [2] HC: Self-update check failed with error: com.android.volley.NoConnection
+Error: android.net.connectivity.org.chromium.net.impl.NetworkExceptionImpl: Exception in CronetUrlRequest: net::ERR_TIM
+ED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+12-02 15:54:33.575 18981 18981 W Finsky  : [2] HC: Self-update check failed with error: com.android.volley.NoConnection
+Error: android.net.connectivity.org.chromium.net.impl.NetworkExceptionImpl: Exception in CronetUrlRequest: net::ERR_TIM
+ED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+12-02 15:55:47.109 26002 24816 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:56:18.223 18981 18981 W Finsky  : [2] HC: Self-update check failed with error: com.android.volley.NoConnection
+Error: android.net.connectivity.org.chromium.net.impl.NetworkExceptionImpl: Exception in CronetUrlRequest: net::ERR_TIM
+ED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+12-02 15:57:17.536  9739  9804 I chromium: [1202/155717.536170:INFO:mm_cronet_network_change_notify.cc(59)] remain size
+: 1
+12-02 15:58:35.627 26002 24816 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 15:58:35.960 26002 18459 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 16:00:48.001 26002 24815 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 16:02:26.335 26002 24815 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+12-02 16:02:56.076 26002 24816 W Auth    : 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.d
+ynamite_cronetdynamite@264131035@26.41.31 (260400-0):83)
+
+

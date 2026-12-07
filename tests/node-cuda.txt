@@ -1,0 +1,9 @@
+﻿node.exe : The requested API version [31] is not available, only API versions [1, 22] are supported in this build. Curr
+ent ORT Version is: 1.22.0
+所在位置 行:5 字符: 1
++ & node tests\node-cuda-test.js "models\htdemucs_folded.onnx" 343980 * ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The requested A...sion is: 1.22.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+removing requested execution provider "cuda" from session options because it is not available: backend not found.

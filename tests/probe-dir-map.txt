@@ -1,0 +1,66 @@
+[ai-prototype]  files=578 dirs=1 totalMB=294.9
+   dirs : node_modules
+   files: package-lock.json, package.json, separate.js
+[ai-prototype-wgpu]  files=1118 dirs=1 totalMB=150.3
+   dirs : node_modules
+   files: index.html, main.js, package-lock.json, package.json
+[analysis]  files=11 dirs=1 totalMB=53.5
+   dirs : lemonade
+   files: 
+[cuefield]  files=19 dirs=0 totalMB=0.3
+   dirs : 
+   files: adapter-mineradio.js, boundary-evidence.js, bridge-planner.js, cue-profile.js
+[dataset]  files=7952 dirs=3 totalMB=15,446.7
+   dirs : extracted, raw, samples
+   files: download-report.json, index.json, manifest-all.json, manifest-hangul.json
+[desktop]  files=15 dirs=0 totalMB=0.7
+   dirs : 
+   files: app-memory.js, built-in-playlist-library.js, desktop-icon-shape-runtime.js, desktop-native-icon-layer-runtime.js
+[desktop-game]  files=5 dirs=0 totalMB=0.1
+   dirs : 
+   files: cuda-probe.py, demucs-cuda.py, demucs-process.js, game-preload.js
+[gpu-runtime]  files=3909 dirs=1 totalMB=3,134.3
+   dirs : python
+   files: get-pip.py
+[ml]  files=1005 dirs=1 totalMB=3,878.7
+   dirs : cache
+   files: chart_parse.py, check_parity.py, dataset.py, debug_parse.py
+[models]  files=2 dirs=0 totalMB=487.0
+   dirs : 
+   files: htdemucs_folded.onnx, htdemucs_fp16weights.onnx
+[phira-dist]  files=100 dirs=1 totalMB=65.8
+   dirs : assets
+   files: .seed, phira-main.exe
+[phira-skin]  files=10 dirs=0 totalMB=0.3
+   dirs : 
+   files: click_mh.png, click.png, drag_mh.png, drag.png
+[public]  files=134 dirs=5 totalMB=7.7
+   dirs : assets, css, game, js, vendor
+   files: default-user-fx-archive.json, desktop-lyrics.html, index.html, sonic-topography-preset.js
+[scripts]  files=21 dirs=0 totalMB=0.8
+   dirs : 
+   files: check-desktop-icon-lock-live.js, check-desktop-keyboard-focus-live.js, check-wallpaper-engine-audio-session.ps1, check-wallpaper-engine-dwm-thumbnail.ps1
+[tools]  files=14 dirs=0 totalMB=0.1
+   dirs : 
+   files: audio-inventory.mjs, collect-charts.mjs, dataset-index.mjs, dataset-qc.mjs
+[android]  files=148 dirs=2 totalMB=308.2
+   dirs : apk-base, libs
+   files: build-android.ps1, CONTRACT.md, ningbeat-debug.keystore, NINGBeat-Phira-android-arm64-debug.apk
+[android-app]  files=673 dirs=4 totalMB=348.3
+   dirs : .gradle, app, build, tests
+   files: build.gradle, build.ps1, copy-assets.ps1, copy-libs.ps1
+[mobile-www]  files=9 dirs=2 totalMB=0.4
+   dirs : assets, js
+   files: home.css, home.js, index.html
+[tests]  files=2636 dirs=23 totalMB=1,757.9
+   dirs : aar-inspect, apk-inspect, apk-inspect2, chart-sample, device-base.apk, fixtures
+   files: _handoff-check.txt, _handoff-docs.txt, _handoff-size.txt, _handoff-size2.txt
+[docs]  files=13 dirs=2 totalMB=1.1
+   dirs : assets, update
+   files: 3D_PLAYLIST_SHELF_MEMORY.md, DESKTOP_LYRICS_VISUAL.md, GLASS_SVG_TEXTURE.md, INSTALLER_STYLE.md
+[build]  files=7 dirs=0 totalMB=0.3
+   dirs : 
+   files: after-pack.js, icon.ico, icon.png, installer-internal-beta.nsh
+[dist]  files=32423 dirs=5 totalMB=22,756.0
+   dirs : NINGBeat-1.4.1-win64, NINGBeat-1.5.0-win64, NINGBeat-1.5.1-win64, NINGBeat-1.5.2-win64, win-unpacked
+   files: builder-debug.yml, NINGBeat-1.1.0-win64.zip, NINGBeat-1.2.0-win64.zip, NINGBeat-1.2.1-win64.zip

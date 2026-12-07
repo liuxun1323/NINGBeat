@@ -1,0 +1,7 @@
+﻿song: Super Shy (KyoU Remix) NewJeans fee 0 trial false
+audio bytes: 4098969
+decoded 7528448 sr 44100 dur 170.7s
+[easy] bpm=138.4 notes=318 nps=1.86 holds=17 lanes=85/70/77/86 medianGap=434ms minGap=325ms cost=730ms
+[normal] bpm=138.4 notes=589 nps=3.45 holds=42 lanes=159/137/131/162 medianGap=217ms minGap=209ms cost=722ms
+[hard] bpm=138.4 notes=683 nps=4 holds=26 lanes=159/166/169/189 medianGap=217ms minGap=156ms cost=695ms
+[expert] bpm=138.4 notes=815 nps=4.77 holds=53 lanes=110/210/88/86/NaN/NaN medianGap=217ms minGap=104ms cost=727ms

@@ -1,0 +1,23 @@
+﻿model: C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\models\htdemucs_fp16weights.onnx 157.9MB threads 8
+EP: dml
+session ready in 7693 ms
+inputs ["mix"] outputs ["stems"]
+audio 8666112 samples 196.5s
+segments: 35 hop 257985
+node : [1;31m2026-12-02 02:02:34.4694697 [E:onnxruntime:, sequential_executor.cc:677 onnxruntime::ExecuteKernel] Non-z
+ero status code returned while running DmlFusedNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnx
+runtime\core\providers\dml\DmlExecutionProvider\src\DmlGraphFusionHelper.cpp(1068)\onnxruntime.dll!00007FFA18412676: (c
+aller: 00007FFA18495F5F) Exception(2) tid(7018) 8007000E ERR Error: Non-zero status code returned while running DmlFuse
+dNode_0_1 node. Name:'DmlFusedNode_0_1' Status Message: N:\_work\1\s\onnxruntime\core\providers\dml\DmlExecutionProvide
+r\src\DmlGraphFusionHelper.cpp(1068)\onnxruntime.dll!00007FFA18412676: (caller: 00007FFA18495F5F) Exception(2) tid(7018
+) 8007000E �ڴ���Դ���㣬�޷���ɴ˲�����
+所在位置 行:1 字符: 95
++ ... prototype"; node separate.js ..\tests\sample.mp3 ..\tests\stems-ditto ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1;31m2026-12-...��㣬�޷���ɴ˲�����:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+    at Immediate.<anonymous> (C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\ai-prototype\node_module
+s\onnxruntime-node\dist\backend.js:124:108)
+    at process.processImmediate (node:internal/timers:484:21)

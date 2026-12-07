@@ -1,0 +1,5 @@
+﻿
+    topResumedActivity=ActivityRecord{65674055 u0 com.ningbeat.beat/.MainActivity t15748 d0}
+  ResumedActivity: ActivityRecord{65674055 u0 com.ningbeat.beat/.MainActivity t15748 d0}
+
+

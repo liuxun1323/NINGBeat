@@ -1,0 +1,15 @@
+﻿v0.8.3 2026-11-04T06:22:05Z
+  Phira-android-arm64-v8a-v0.8.3.apk 41.8MB https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-arm64-v8a-v0.8.3.apk
+  Phira-android-armeabi-v7a-v0.8.3.apk 40.2MB https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-armeabi-v7a-v0.8.3.apk
+v0.8.2 2026-07-30T09:11:55Z
+  Phira-android-arm64-v8a-v0.8.2.apk 40.8MB https://github.com/TeamFlos/phira/releases/download/v0.8.2/Phira-android-arm64-v8a-v0.8.2.apk
+  Phira-android-armeabi-v7a-v0.8.2.apk 39.5MB https://github.com/TeamFlos/phira/releases/download/v0.8.2/Phira-android-armeabi-v7a-v0.8.2.apk
+v0.8.1 2026-07-19T16:06:13Z
+  Phira-android-arm64-v8a-v0.8.1.apk 40.3MB https://github.com/TeamFlos/phira/releases/download/v0.8.1/Phira-android-arm64-v8a-v0.8.1.apk
+  Phira-android-armeabi-v7a-v0.8.1.apk 39.2MB https://github.com/TeamFlos/phira/releases/download/v0.8.1/Phira-android-armeabi-v7a-v0.8.1.apk
+v0.8.0 2026-07-17T05:50:04Z
+  Phira-android-arm64-v8a-v0.8.0.apk 40.3MB https://github.com/TeamFlos/phira/releases/download/v0.8.0/Phira-android-arm64-v8a-v0.8.0.apk
+  Phira-android-armeabi-v7a-v0.8.0.apk 39.2MB https://github.com/TeamFlos/phira/releases/download/v0.8.0/Phira-android-armeabi-v7a-v0.8.0.apk
+v0.7.1 2026-04-08T12:46:30Z
+  Phira-v0.7.1-arm64-v8a.apk 40.2MB https://github.com/TeamFlos/phira/releases/download/v0.7.1/Phira-v0.7.1-arm64-v8a.apk
+  Phira-v0.7.1-armeabi-v7a.apk 39MB https://github.com/TeamFlos/phira/releases/download/v0.7.1/Phira-v0.7.1-armeabi-v7a.apk

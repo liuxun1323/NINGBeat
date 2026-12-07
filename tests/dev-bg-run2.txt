@@ -1,0 +1,13 @@
+﻿[3.5s] bg mode: custom | video: none
+[6.0s] video after 2.5s: none
+SHOT dev-10-bg-video
+[13.1s] image bg: complete=true 1440x900
+SHOT dev-11-bg-image
+[23.2s] ai badge: AI 精修谱面 ✓ | 已按分轨对齐：676 音符 · 133.91 BPM（鼓点/人声起音）
+SHOT dev-12-song-ai-badge
+[24.4s] stage chart: {"notes":676,"refined":true,"stems":{"drums":true,"vocals":true}}
+[24.4s] ai chip hidden: none
+[24.4s] sfx render: {"minimal":{"light":{"peakDb":-39.2,"ms":48,"rms":0.0004},"accent":{"peakDb":-33.6,"ms":81,"rms":0.0013},"holdStart":{"peakDb":-33.6,"ms":65,"rms":0.0007},"holdEnd":{"peakDb":-40.5,"ms":76,"rms":0.0007},"empty":{"peakDb":-45.1,"ms":46,"rms":0.0002}},"crisp":{"light":{"peakDb":-34.9,"ms":48,"rms":0.0006},"accent":{"peakDb":-28.7,"ms":81,"rms":0.002},"holdStart":{"peakDb":-29.1,"ms":66,"rms":0.0011},"holdEnd":{"peakDb":-35.9,"ms":76,"rms":0.0011},"empty":{"peakDb":-40.6,"ms":46,"rms":0.0003}},"style":"crisp"}
+[24.4s] chord: {"chordPeakDb":-20.9}
+SHOT dev-13-game-image-bg
+ERRORS: 0 

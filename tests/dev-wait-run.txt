@@ -1,0 +1,22 @@
+﻿CONSOLE-WARNING ["%cElectron Security Warning (Insecure Content-Security-Policy)","font-weight: bold;","This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, cons
+[3.5s] settings: {"aiRefine":true,"aiGpu":true,"coverFx":false,"mig12":1}
+[8.4s] badge (first): {"badge":"AI 精修谱面 ✓","desc":"已按分轨对齐：675 音符 · 133.91 BPM（鼓点/人声起音）"}
+SHOT wait-00-badge-first
+[9.5s] first/hard STAGE READY in 1.0 s; chart: {"notes":675,"holds":0,"refined":true,"bpm":133.91,"stems":true} ; final step: 675 个音符 · 133.91 BPM · AI 精修 ; overlay: false
+SHOT wait-02-stage-first-hard
+[11.0s] chart files: netease_2676664123_hard_196_5_v3_2_ai1.json | stems_netease_2676664123_196_5.bin
+[11.0s] stems size: 17332236 bytes
+[17.3s] badge (cached): {"badge":"AI 精修谱面 ✓","desc":"已按分轨对齐：675 音符 · 133.91 BPM（鼓点/人声起音）"}
+SHOT wait-03-badge-cached
+[18.5s] cached/hard STAGE READY in 1.0 s; chart: {"notes":675,"holds":0,"refined":true,"bpm":133.91,"stems":true} ; final step: 675 个音符 · 133.91 BPM · AI 精修 ; overlay: false
+SHOT wait-02-stage-cached-hard
+[26.4s] badge (normal): {"badge":"AI 精修谱面","desc":"分轨已缓存，开始时约 5–10 秒完成对齐后进谱"}
+[27.4s] stems-cached/normal wait 1s {"ov":true,"fill":"90%","step":"按鼓点与人声重新对齐节拍…","meta":"Ditto (Areia Remix) · 普通","skip":false}
+[28.4s] stems-cached/normal wait 2s {"ov":true,"fill":"100%","step":"565 个音符 · 133.91 BPM · AI 精修","meta":"谱面已生成 · 1.8s","skip":false}
+[29.5s] stems-cached/normal STAGE READY in 3.0 s; chart: {"notes":565,"holds":0,"refined":true,"bpm":133.91,"stems":true} ; final step: 565 个音符 · 133.91 BPM · AI 精修 ; overlay: false
+SHOT wait-02-stage-stems-cached-normal
+[37.3s] badge (easy): {"badge":"AI 精修谱面","desc":"分轨已缓存，开始时约 5–10 秒完成对齐后进谱"}
+[40.3s] skip test: skipped=false stage after 3.1 s; chart: {"notes":326,"refined":true,"bpm":133.91} ; an-step: 326 个音符 · 133.91 BPM · AI 精修
+[40.3s] refine info after skip: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[]}}
+[43.3s] refine info 3s later: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[]}}
+ERRORS: 0 

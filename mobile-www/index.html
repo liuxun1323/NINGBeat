@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>N.I.N.G. BEAT</title>
+<link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <!-- ============ 共享背景层 ============ -->
+  <canvas id="bg-particles"></canvas>
+  <div class="bg-vignette"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- ============ L1 入口 ============ -->
+  <section class="scr is-active" id="scr-home">
+    <div class="home-top">
+      <p class="home-eyebrow">选择你的入口</p>
+      <button class="gear-btn" id="btn-settings" aria-label="设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3.2"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.03-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1.03 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.56 1.03Z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="home-cards">
+      <button class="entry-card card-phira" data-goto="phira" type="button">
+        <span class="ec-icon">
+          <!-- 钢琴键盘 + 音符 -->
+          <svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="12" y="26" width="64" height="34" rx="4"/>
+            <path d="M28 26v18M44 26v18M60 26v18"/>
+            <path d="M24 26v12M36 26v12M52 26v12M64 26v12" stroke-width="1.2"/>
+            <path d="M62 14v18M62 32a6 6 0 1 1-6-6"/>
+          </svg>
+        </span>
+        <span class="ec-title">PHIRA 曲库</span>
+        <span class="ec-sub">直接搜索 · 即刻开打</span>
+        <span class="ec-bar"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M7 3l3 3-3 3"/></svg></span>
+      </button>
+
+      <button class="entry-card card-mineradio" data-goto="mineradio" type="button">
+        <span class="ec-icon">
+          <!-- 波形 + 星光 -->
+          <svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 44h6M20 32v24M30 22v44M40 36v16M50 28v32M60 38v12M68 34v20M76 44h2"/>
+            <path d="M64 12l1.6 3.4L69 17l-3.4 1.6L64 22l-1.6-3.4L59 17l3.4-1.6Z" stroke-width="1.2"/>
+          </svg>
+        </span>
+        <span class="ec-title">MINERADIO PLAY</span>
+        <span class="ec-sub">搜索歌曲 · AI 写谱</span>
+        <span class="ec-bar"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M7 3l3 3-3 3"/></svg></span>
+      </button>
+    </div>
+
+    <p class="home-foot">N.I.N.G. BEAT · 横屏模式</p>
+  </section>
+
+  <!-- ============ L2A PHIRA 曲库 ============ -->
+  <section class="scr" id="scr-phira">
+    <header class="topbar">
+      <button class="back-btn" data-back type="button" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+        <input id="phira-search" type="text" placeholder="搜索歌曲、曲师…" autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="diff-chips" id="phira-diff">
+        <button class="active" data-diff="all" type="button">全部</button>
+        <button data-diff="EZ" type="button">EZ</button>
+        <button data-diff="HD" type="button">HD</button>
+        <button data-diff="IN" type="button">IN</button>
+      </div>
+    </header>
+    <div class="phira-status" id="phira-status"></div>
+    <div class="phira-grid" id="phira-grid"></div>
+  </section>
+
+  <!-- ============ L2B MINERADIO（QQ 音乐） ============ -->
+  <section class="scr" id="scr-mineradio">
+    <header class="topbar">
+      <button class="back-btn" data-back type="button" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+        <input id="mineradio-search" type="text" placeholder="搜索歌曲、歌手…" autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="mr-user">
+        <button class="ai-chip" id="btn-ai-write" type="button">AI 写谱</button>
+        <button class="login-chip" id="btn-qq-login" type="button">登录 QQ 音乐</button>
+        <div class="profile" id="mr-profile" style="display:none">
+          <span class="pf-nick" id="mr-nick"></span>
+          <button class="pf-logout" id="btn-qq-logout" type="button">退出</button>
+        </div>
+      </div>
+    </header>
+    <div class="mr-note" id="mr-note"></div>
+    <div class="mr-list" id="mr-list"></div>
+  </section>
+
+  <!-- ============ 极简设置浮层 ============ -->
+  <div class="popover" id="ov-settings">
+    <div class="pop-card">
+      <button class="pop-close" data-close="ov-settings" type="button" aria-label="关闭">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 3l8 8M11 3l-8 8"/></svg>
+      </button>
+      <h3>设置</h3>
+      <div class="pop-row"><span>版本</span><b>v0.1.0 测试版</b></div>
+      <div class="pop-row"><span>横屏提示</span><em>请保持设备横屏游玩</em></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/particles.js"></script>
+  <script src="js/qq-api.js"></script>
+  <script src="js/pez-build.js"></script>
+  <script src="js/analysis-core.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

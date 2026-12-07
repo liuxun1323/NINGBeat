@@ -1,0 +1,36 @@
+﻿=== mid + bogus id(mid string) ===
+source=qq-musicu id= mid=0005Zb7r2jTzEe lines=122
+[ti:Whiplash]
+[ar:aespa (에스파)]
+[al:Whiplash - The 5th Mini Album]
+[by:]
+[offset:0]
+[00:00.76]Whiplash - aespa (에스파)
+[00:01.75]词：Leslie (XYXX)
+[00:02.65]曲：Marcus "MarcLo" Lomax/Neil Ormandy/Rosina "Soaky Siren" Russell/Lewis Jankel
+[00:05.59]编曲：Lewis Jankel/Neil Ormandy
+[00:07.79]One look give 'em Whiplash
+=== mid only ===
+source=qq-musicu id= mid=0005Zb7r2jTzEe lines=122
+[ti:Whiplash]
+[ar:aespa (에스파)]
+[al:Whiplash - The 5th Mini Album]
+[by:]
+[offset:0]
+[00:00.76]Whiplash - aespa (에스파)
+[00:01.75]词：Leslie (XYXX)
+[00:02.65]曲：Marcus "MarcLo" Lomax/Neil Ormandy/Rosina "Soaky Siren" Russell/Lewis Jankel
+[00:05.59]编曲：Lewis Jankel/Neil Ormandy
+[00:07.79]One look give 'em Whiplash
+=== mid + numeric id 526191277 ===
+source=qq-musicu id=526191277 mid=0005Zb7r2jTzEe lines=122
+[ti:Whiplash]
+[ar:aespa (에스파)]
+[al:Whiplash - The 5th Mini Album]
+[by:]
+[offset:0]
+[00:00.76]Whiplash - aespa (에스파)
+[00:01.75]词：Leslie (XYXX)
+[00:02.65]曲：Marcus "MarcLo" Lomax/Neil Ormandy/Rosina "Soaky Siren" Russell/Lewis Jankel
+[00:05.59]编曲：Lewis Jankel/Neil Ormandy
+[00:07.79]One look give 'em Whiplash

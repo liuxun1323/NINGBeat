@@ -1,0 +1,16 @@
+﻿stable-x86_64-pc-windows-gnu (active, default)
+nightly-2026-01-01-x86_64-pc-windows-gnu
+
+rustup : info: downloading component rust-std
+所在位置 行:1 字符: 161
++ ... ng); $o += (rustup target add aarch64-linux-android --toolchain night ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (info: downloading component rust-std:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  Installing C:\Users\Administrator\.cargo\bin\cargo-ndk-test.exe
+  Installing C:\Users\Administrator\.cargo\bin\cargo-ndk.exe
+   Installed package `cargo-ndk v4.1.2` (executables `cargo-ndk-env.exe`, `cargo-ndk-runner.exe`, `cargo-ndk-test.exe`,
+ `cargo-ndk.exe`)
+

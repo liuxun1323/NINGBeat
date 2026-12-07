@@ -1,0 +1,10 @@
+name: "NING Glass"
+author: NING Beat
+description: dark glass and mint hairline, same language as the NING Beat shell
+hitFx: [8, 7]
+holdAtlas: [50, 50]
+holdAtlasMH: [130, 130]
+hitFxScale: 0.9
+hitFxTinted: true
+colorPerfect: 0xFF00F5D4
+colorGood: 0xFFFF7AA2

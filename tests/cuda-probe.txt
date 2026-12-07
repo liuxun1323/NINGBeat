@@ -1,0 +1,2 @@
+﻿install: 
+probe: {"ok": true, "python": "C:\\Users\\Administrator\\AppData\\Local\\Doubao\\User Data\\sandbox_runtime\\bases\\fa694f517e5995233c80a9a8db5212c2\\python\\python.exe", "version": "3.13.18", "dll_dirs": 9, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvider"]}

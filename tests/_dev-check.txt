@@ -1,0 +1,4 @@
+List of devices attached
+10AE3M03EZ005KZ	device
+
+apk 59.3 MB

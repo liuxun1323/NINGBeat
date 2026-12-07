@@ -1,0 +1,4 @@
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 11s
+34 actionable tasks: 3 executed, 31 up-to-date

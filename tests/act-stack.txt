@@ -1,0 +1,4 @@
+﻿
+        source=ActivityRecord{231716296 u0 com.ningbeat.beat/.MainActivity t15732 d0} SCREEN_ORIENTATION_PORTRAIT
+
+

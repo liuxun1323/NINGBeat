@@ -1,0 +1,62 @@
+﻿total defined dyn syms=35
+--- Java_ / quad_main exports
+000000000102f744 T Java_moe_mivik_inputbox_InputBox_inputCallback
+0000000001780d24 T Java_quad_1native_QuadNative_activityOnCreate
+0000000001780dcc T Java_quad_1native_QuadNative_activityOnDestroy
+0000000001780e88 T Java_quad_1native_QuadNative_activityOnPause
+0000000001780f44 T Java_quad_1native_QuadNative_activityOnResume
+0000000000bbe3e4 T Java_quad_1native_QuadNative_hykbFcmCallback
+0000000000bbe584 T Java_quad_1native_QuadNative_hykbLoginCallback
+0000000001781000 T Java_quad_1native_QuadNative_initializeContext
+0000000000bbe918 T Java_quad_1native_QuadNative_initializeEnvironment
+0000000000bbe9a0 T Java_quad_1native_QuadNative_markImport
+0000000000bbeb64 T Java_quad_1native_QuadNative_markImportRespack
+0000000000bbed28 T Java_quad_1native_QuadNative_preprocessInput
+00000000009e31fc T Java_quad_1native_QuadNative_processExportFd
+0000000000bbed2c T Java_quad_1native_QuadNative_prprActivityOnDestroy
+0000000000bbedb4 T Java_quad_1native_QuadNative_prprActivityOnPause
+0000000000bbef00 T Java_quad_1native_QuadNative_prprActivityOnResume
+00000000017811c8 T Java_quad_1native_QuadNative_releaseContext
+0000000000bbf04c T Java_quad_1native_QuadNative_setChosenFile
+0000000000bbf240 T Java_quad_1native_QuadNative_setDataPath
+0000000000bbf444 T Java_quad_1native_QuadNative_setDeepLink
+0000000000bbf4e8 T Java_quad_1native_QuadNative_setDpi
+0000000000bbf4f8 T Java_quad_1native_QuadNative_setInputText
+0000000000bbf6ec T Java_quad_1native_QuadNative_setNingEnv
+0000000000bbf80c T Java_quad_1native_QuadNative_setTempDir
+00000000017811e0 T Java_quad_1native_QuadNative_surfaceOnCharacter
+00000000017812a0 T Java_quad_1native_QuadNative_surfaceOnKeyDown
+000000000178136c T Java_quad_1native_QuadNative_surfaceOnKeyUp
+0000000001781438 T Java_quad_1native_QuadNative_surfaceOnSurfaceChanged
+000000000178156c T Java_quad_1native_QuadNative_surfaceOnSurfaceCreated
+0000000001781690 T Java_quad_1native_QuadNative_surfaceOnSurfaceDestroyed
+000000000178174c T Java_quad_1native_QuadNative_surfaceOnTouch
+0000000000c1588c T quad_main
+--- ELF header
+
+  Class:                             ELF64
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+
+
+
+--- DT_SONAME / NEEDED
+
+  0x0000000000000001 (NEEDED)       Shared library: [libc++_shared.so]
+  0x0000000000000001 (NEEDED)       Shared library: [liblog.so]
+  0x0000000000000001 (NEEDED)       Shared library: [libOpenSLES.so]
+  0x0000000000000001 (NEEDED)       Shared library: [libandroid.so]
+  0x0000000000000001 (NEEDED)       Shared library: [libdl.so]
+  0x0000000000000001 (NEEDED)       Shared library: [libm.so]
+  0x0000000000000001 (NEEDED)       Shared library: [libc.so]
+
+
+
+--- hashes
+built: BBC50E1FD29F94DCCD0D0DC8B58F83EDC7D5E97CCD29ECAA5D4940A69E0C7905
+in-ext: BBC50E1FD29F94DCCD0D0DC8B58F83EDC7D5E97CCD29ECAA5D4940A69E0C7905
+apk entry size=28432760 compressed=28432760
+apk-so-sha256: bbc50e1fd29f94dccd0d0dc8b58f83edc7d5e97ccd29ecaa5d4940a69e0c7905
+--- apk lib entries
+lib/arm64-v8a/libc++_shared.so 1794776
+lib/arm64-v8a/libphira.so 28432760

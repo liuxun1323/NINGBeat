@@ -1,0 +1,15 @@
+== public/game/js analysis related
+app.js                                115,175 B
+analysis-core.js                       58,628 B
+engine.js                              47,004 B
+android-bridge.js                      13,585 B
+chart-import.js                         8,253 B
+api.js                                  7,012 B
+bgfx.js                                 6,100 B
+lrc.js                                  2,316 B
+analysis-worker.js                        852 B
+
+== grep analysis entry points
+analysis-worker.js:4: importScripts('analysis-core.js');
+app.js:482: worker = new Worker('js/analysis-worker.js');
+chart-import.js:3: 输出与 analysis-core.buildChart 相同的谱面结构：

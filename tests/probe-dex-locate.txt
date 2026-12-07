@@ -1,0 +1,5 @@
+classes.dex: PhiraActivity=False DiagActivity=False
+classes2.dex: PhiraActivity=False DiagActivity=False
+classes3.dex: PhiraActivity=True DiagActivity=True
+classes4.dex: PhiraActivity=False DiagActivity=False
+classes5.dex: PhiraActivity=True DiagActivity=False

@@ -1,0 +1,5 @@
+﻿
+    topResumedActivity=ActivityRecord{125725076 u0 org.flos.phira/.MainActivity t15752 d0}
+  ResumedActivity: ActivityRecord{125725076 u0 org.flos.phira/.MainActivity t15752 d0}
+
+

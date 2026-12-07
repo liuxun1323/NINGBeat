@@ -1,0 +1,6 @@
+Compiled from "WebViewAssetLoader.java"
+public final class androidx.webkit.WebViewAssetLoader {
+  public static final java.lang.String DEFAULT_DOMAIN;
+  androidx.webkit.WebViewAssetLoader(java.util.List<androidx.webkit.WebViewAssetLoader$PathMatcher>);
+  public android.webkit.WebResourceResponse shouldInterceptRequest(android.net.Uri);
+}

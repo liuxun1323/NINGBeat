@@ -1,0 +1,3 @@
+﻿t+1s 未安装 GPU 运行库（约 1.6GB，只需一次）：装好后 NVIDIA 显卡分轨从约 1–2 分钟缩短到十几秒；不装则走 CPU
+btn: visible
+info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":null,"queue":[],"cuda":{"ok":false,"ready":true,"python":"","err":"ModuleNotFoundError: No module named 'onnxruntime'","version":"3.13.7","ort":"","device":""}}}

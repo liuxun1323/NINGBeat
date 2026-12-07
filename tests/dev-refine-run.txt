@@ -1,0 +1,25 @@
+﻿CONSOLE-WARNING ["%cElectron Security Warning (Insecure Content-Security-Policy)","font-weight: bold;","This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, cons
+[3.5s] bg mode: custom | custom layer: fx-layer on img=complete=true w=0
+[3.5s] bg name: 🖼 test_bg.png
+SHOT dev-01-bg-image
+CONSOLE-WARNING ["%cElectron Security Warning (Insecure Content-Security-Policy)","font-weight: bold;","This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, cons
+[12.0s] after reload bg mode: custom | video: readyState=0 paused=true t=0.00 w=0x0 err=4
+[14.5s] video playing?: readyState=0 paused=true t=0.00 w=0x0 err=4
+SHOT dev-02-bg-video
+[14.7s] sfx offline render: no stage
+[25.7s] stage ready after 1.0 s; chart: {"notes":905,"refined":false}
+[25.7s] stage bg: stage-bg custom media=video readyState=0 paused=true
+SHOT dev-03-game-video-bg
+[33.6s] ai chip: AI 精修谱面 3% · 约 90s
+[33.6s] refine info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}}
+[34.6s] chip: AI 精修谱面 3% · 约 90s | info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}} | fps~ undefined
+[54.8s] chip: AI 精修谱面 23% · 约 69s | info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}} | fps~ undefined
+[75.1s] chip: AI 精修谱面 48% · 约 48s | info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}} | fps~ undefined
+[95.3s] chip: AI 精修谱面 68% · 约 30s | info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}} | fps~ undefined
+[115.6s] chip: AI 精修谱面 88% · 约 11s | info: {"ok":true,"data":{"path":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\models\\htdemucs_fp16weights.onnx","exists":true,"cores":16,"threads":8,"busy":"netease:2676664123|hard|196.5|v3.2|ai1","queue":[]}} | fps~ undefined
+[124.9s] refined DONE after 90 s
+SHOT dev-04-after-refine
+EVAL-ERR {"exceptionId":1,"text":"Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'toFixed')","lineNumber":3,"columnNumber":118,"scriptId":"51","stackTrace":{"callFrames":[{"functionName":"","scriptId":"51","url":"","lineNumber":2,"columnNumber":117},{"functionName":"","scriptId":"51","url":"","lineNumber":4,"columnNumber":6}]},"exception":{"type":"object","subtype":"error","c
+[125.4s] {}
+[125.4s] post-done info: {"busy":null,"queue":[]}
+ERRORS: 0 

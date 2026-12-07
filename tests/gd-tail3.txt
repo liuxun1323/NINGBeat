@@ -1,0 +1,35 @@
+> Compilation failed; see the compiler output below.
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:342: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("ok", false);
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:343: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("error", safeMsg(e));
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:399: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("ok", false);
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:400: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("data", "");
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:401: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("error", safeMsg(e));
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:424: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("ok", true);
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:425: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              out.put("url", "");
+                     ^
+  E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java:487: 错误: 未报告的异常错误JSONException; 必须对其进行捕获或声明以便抛出
+              lib.put("tracks", new JSONArray());
+                     ^
+  8 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 9s
+15 actionable tasks: 1 executed, 14 up-to-date

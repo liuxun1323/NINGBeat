@@ -1,0 +1,358 @@
+﻿
+[2026-12-01T16:10:41.906Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T16:24:11.458Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T18:18:54.233Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T18:21:21.126Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T20:23:00.481Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T20:23:05.202Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\py
+thon\python.exe 鈫?{"ok": false, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu
+-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxru
+ntime'", "tb": "Traceback (most recent call last):\n  File \"C:\\Users\\Administ
+[2026-12-01T20:23:52.024Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\py
+thon\python.exe 鈫?{"ok": false, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu
+-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxru
+ntime'", "tb": "Traceback (most recent call last):\n  File \"C:\\Users\\Administ
+[2026-12-01T20:24:19.318Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-01T20:24:26.044Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\py
+thon\python.exe 鈫?{"ok": true, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu-
+runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProv
+ider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecuti
+[2026-12-01T20:26:44.768Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\dist\win-unpac
+ked\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-
+01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs
+": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProv
+[2026-12-01T20:28:05.562Z] [cuda] pip install exit code=0 py=C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\
+MRBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe
+[2026-12-01T20:28:06.468Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\dist\win-unpac
+ked\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-
+01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs
+": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProv
+[2026-12-01T22:43:57.245Z] [cuda] probe E:\闊虫父\1.21\resources\gpu-runtime\python\python.exe 鈫?{"ok": false, "python": "
+E:\\\u97f3\u6e38\\1.21\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "Module
+NotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n  File \"E:\\\u97f3\u6e38\\1.
+21\\resources\\app\\desktop-game\\cud
+[2026-12-01T22:47:20.927Z] [cuda] pip install exit code=0 py=E:\闊虫父\1.21\resources\gpu-runtime\python\python.exe
+[2026-12-01T22:47:23.517Z] [cuda] probe E:\闊虫父\1.21\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E
+:\\\u97f3\u6e38\\1.21\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0"
+, "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutio
+nProvider", "CPUExecutionProvider"]}
+[2026-12-01T22:48:44.562Z] [cuda] probe E:\闊虫父\1.21\resources\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E
+:\\\u97f3\u6e38\\1.21\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0"
+, "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutio
+nProvider", "CPUExecutionProvider"]}
+[2026-12-01T23:43:33.547Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\py
+thon\python.exe 鈫?{"ok": true, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu-
+runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProv
+ider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecuti
+[2026-12-01T23:50:48.702Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\dist\win-unpac
+ked\resources\gpu-runtime\python\python.exe 鈫?{"ok": false, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12
+-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dir
+s": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last)
+[2026-12-01T23:53:55.029Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\dist\win-unpac
+ked\resources\gpu-runtime\python\python.exe 鈫?{"ok": false, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12
+-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dir
+s": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last)
+[2026-12-01T23:57:56.007Z] [cuda] probe E:\闊虫父\1.3\NINGBeat-1.3.0-win64\resources\gpu-runtime\python\python.exe 鈫?{"ok"
+: false, "python": "E:\\\u97f3\u6e38\\1.3\\NINGBeat-1.3.0-win64\\resources\\gpu-runtime\\python\\python.exe", "version"
+: "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent c
+all last):\n  File \"E:\\\u97f3\u6e38\\1.3\\NINGBeat-1.3.
+[2026-12-02T01:25:00.364Z] [cuda] probe C:\Users\Administrator\Doubao\chats\2026-12-01\new-chat-1\MRBeat\gpu-runtime\py
+thon\python.exe 鈫?{"ok": true, "python": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\gpu-
+runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProv
+ider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecuti
+[2026-12-02T01:39:15.824Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:39:45.861Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:44:50.671Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:46:26.914Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:46:53.451Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:47:15.596Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:47:43.513Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:48:51.739Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:51:10.967Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:52:08.088Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:53:13.628Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T01:56:08.618Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:11:54.739Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:12:44.295Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:14:52.633Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:18:26.802Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:21:07.199Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T02:22:38.798Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T02:23:27.996Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T02:25:41.382Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T02:29:01.268Z] [cuda] probe E:\闊虫父\1.3\NINGBeat-1.4.0-win64\resources\gpu-runtime\python\python.exe 鈫?{"ok"
+: false, "python": "E:\\\u97f3\u6e38\\1.3\\NINGBeat-1.4.0-win64\\resources\\gpu-runtime\\python\\python.exe", "version"
+: "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent c
+all last):\n  File \"E:\\\u97f3\u6e38\\1.3\\NINGBeat-1.4.
+[2026-12-02T02:40:25.961Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:42:18.010Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:44:24.198Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:45:27.154Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:46:53.413Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:49:49.098Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:53:30.828Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T02:54:14.991Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T03:17:21.266Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T03:19:16.347Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T03:24:50.655Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T03:27:34.956Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.4.1-win64\win-unpacked\resources\gpu-runtime\python
+\python.exe 鈫?{"ok": false, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.4.1-win64\\win-unpacked\\resources\\gpu-runtime\\
+python\\python.exe", "version": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "
+tb": "Traceback (most recent call last):\n  File \"E:\\NINGBeat\\dist\\NINGB
+[2026-12-02T03:55:05.390Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:00:47.838Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:10:26.695Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:15:18.696Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:18:00.522Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:22:34.020Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:28:37.389Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:30:41.578Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:34:41.410Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:35:22.795Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:37:22.308Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:41:07.751Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:43:26.783Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:56:09.333Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:57:40.498Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T04:58:25.060Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T05:02:36.050Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T05:05:51.920Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": false, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.0-win64\\resources\\gpu-runtime\\python\\python.exe", "versi
+on": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recen
+t call last):\n  File \"E:\\NINGBeat\\dist\\NINGBeat-1.5.0-win6
+[2026-12-02T05:07:38.327Z] [cuda] pip install exit code=0 py=E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\gpu-runtim
+e\python\python.exe
+[2026-12-02T05:07:41.166Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.0-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T05:33:10.914Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T05:33:19.221Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T05:35:31.407Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+false, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "
+dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recent call last):\n 
+ File \"E:\\NINGBeat\\dist\\win-unpacked\\resources\\ap
+[2026-12-02T05:43:24.538Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.0-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T07:01:36.754Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.0-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.0-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T07:33:32.562Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T07:34:22.651Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T07:35:50.936Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T08:04:24.759Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T08:37:06.221Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T10:05:25.073Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": false, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "versi
+on": "3.13.7", "dll_dirs": 0, "err": "ModuleNotFoundError: No module named 'onnxruntime'", "tb": "Traceback (most recen
+t call last):\n  File \"E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win6
+[2026-12-02T10:05:52.806Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-02T10:05:52.824Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-02T10:07:24.103Z] [cuda] probe E:\NINGBeat\dist\win-unpacked\resources\gpu-runtime\python\python.exe 鈫?{"ok": 
+true, "python": "E:\\NINGBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "d
+ll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider
+"], "active": ["CUDAExecutionProvider", "CPUExecutionPr
+[2026-12-02T10:07:45.569Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-02T10:13:50.919Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T10:16:58.487Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T10:20:07.497Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T10:22:16.087Z] [cuda] probe E:\NINGBeat\dist\NINGBeat-1.5.1-win64\resources\gpu-runtime\python\python.exe 鈫
+?{"ok": true, "python": "E:\\NINGBeat\\dist\\NINGBeat-1.5.1-win64\\resources\\gpu-runtime\\python\\python.exe", "versio
+n": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecutionProvider", "CUDAExecutionProvider", "CPUE
+xecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExe
+[2026-12-02T10:27:18.772Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T10:29:24.378Z] RENDER GONE {"reason":"crashed","exitCode":-1}
+[2026-12-02T10:29:39.888Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T10:30:37.166Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+[2026-12-02T10:31:58.634Z] [cuda] probe E:\NINGBeat\gpu-runtime\python\python.exe 鈫?{"ok": true, "python": "E:\\NINGBea
+t\\gpu-runtime\\python\\python.exe", "version": "3.13.7", "dll_dirs": 8, "ort": "1.22.0", "providers": ["TensorrtExecut
+ionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"], "active": ["CUDAExecutionProvider", "CPUExecutionProvid
+er"]}
+
+

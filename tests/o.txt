@@ -1,0 +1,20 @@
+
+SHOT 01-home
+[console:warning] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged. 2
+err flag none
+SHOT 02-results
+results: 30
+SHOT 03-sheet
+audio ready: true
+SHOT 04-analysis-or-game
+SHOT 05-game
+SHOT 06-game2
+SHOT 07-pause
+SHOT 08-result

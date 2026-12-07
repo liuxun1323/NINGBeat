@@ -1,0 +1,51 @@
+【全部】谱面数：39
+NPS 均值=6.876 中位=6.01；间隔(秒) 中位=0.115
+类型：click=0.504 hold=0.162 flick=0.065 drag=0.268
+网格：on16=0.871 on8=0.129 on4=0 off(切分)=0
+X：center=0.2 inner=0.297 outer=0.503；fake 中位=0.005
+
+【KPOP】谱面数：21
+NPS 均值=6.893 中位=5.66；间隔(秒) 中位=0.13
+类型：click=0.518 hold=0.171 flick=0.06 drag=0.25
+网格：on16=0.839 on8=0.161 on4=0 off(切分)=0
+X：center=0.21 inner=0.29 outer=0.5；fake 中位=0.002
+
+[K] enchanted love / linear ring | STORY Lv.14 | bpm=95 notes=700 nps=5.4 gap=0.105 | click=0.444 hold=0.176 flick=0.074 drag=0.306 | on16=0.519 on8=0.481 on4=0 off=0 | xC=0.25 xI=0.31 xO=0.44 fake=0
+[K] Super Nova Project / shadow_bling | AT Lv.16 | bpm=172 notes=1172 nps=6.55 gap=0.087 | click=0.741 hold=0.173 flick=0.061 drag=0.025 | on16=0.997 on8=0.003 on4=0 off=0 | xC=0.078 xI=0.374 xO=0.548 fake=0.145
+[ ] α煩悩 / 有形ランペイジ | AP Lv.14 | bpm=120 notes=580 nps=2.97 gap=0.125 | click=0.409 hold=0.172 flick=0.071 drag=0.348 | on16=0.978 on8=0.022 on4=0 off=0 | xC=0.298 xI=0.529 xO=0.172 fake=0.692
+[ ] DAMIDAMI / sihan 、三Z-STUDIO、HOYO-Mix | 14 | bpm=260 notes=657 nps=3.76 gap=0.231 | click=0.247 hold=0.361 flick=0.055 drag=0.338 | on16=1 on8=0 on4=0 off=0 | xC=0.256 xI=0.282 xO=0.463 fake=0.085
+[ ] 希望有羽毛和翅膀 / HOYO-MiX | IN Lv.13 | bpm=127.9 notes=519 nps=3.07 gap=0.235 | click=0.516 hold=0.297 flick=0.089 drag=0.098 | on16=0.973 on8=0.027 on4=0 off=0 | xC=0.131 xI=0.204 xO=0.665 fake=0.019
+[K] SUPERNOVA / AAAA | IN Lv.14 | bpm=153.33 notes=724 nps=5.98 gap=0.13 | click=0.309 hold=0.258 flick=0.035 drag=0.398 | on16=0.492 on8=0.508 on4=0 off=0 | xC=0.16 xI=0.359 xO=0.481 fake=0
+[ ] うっせぇわ / Ado  | IN Lv.14 | bpm=178 notes=851 nps=6.37 gap=0.169 | click=0.645 hold=0.175 flick=0.074 drag=0.106 | on16=0.984 on8=0.016 on4=0 off=0 | xC=0.122 xI=0.268 xO=0.61 fake=0
+[ ] Future Downloader / Kobaryo | IN  Lv.16 | bpm=225 notes=2458 nps=12.07 gap=0.033 | click=0.463 hold=0.11 flick=0.042 drag=0.386 | on16=0.866 on8=0.134 on4=0 off=0 | xC=0.384 xI=0.268 xO=0.347 fake=0
+[K] I Really Want to Stay at Your House / Rosa Walton & Hallie Coggins | IN Lv.13 | bpm=125 notes=1382 nps=5.66 gap=0.08 | click=0.321 hold=0.122 flick=0.083 drag=0.473 | on16=0.844 on8=0.156 on4=0 off=0 | xC=0.355 xI=0.124 xO=0.521 fake=0.126
+[K] One Last Kiss / Utada Hikaru | EVA Lv.14 | bpm=112 notes=905 nps=5.12 gap=0.134 | click=0.665 hold=0.2 flick=0.002 drag=0.133 | on16=0.865 on8=0.135 on4=0 off=0 | xC=0.177 xI=0.231 xO=0.592 fake=0.125
+[K] Phase Distorter / Lchavasse | IN  Lv.15 | bpm=180 notes=1192 nps=8.2 gap=0.1 | click=0.888 hold=0.016 flick=0.064 drag=0.033 | on16=0.979 on8=0.021 on4=0 off=0 | xC=0.112 xI=0.294 xO=0.595 fake=0
+[K] 如果在冬夜，一个旅人 A Traveler on a Winter's Night / HOYO-MiX | IN Lv.13 | bpm=82 notes=702 nps=3.98 gap=0.183 | click=0.422 hold=0.131 flick=0.013 drag=0.434 | on16=0.916 on8=0.084 on4=0 off=0 | xC=0.215 xI=0.323 xO=0.462 fake=0.086
+[K] 烦死了 / ado | IN Lv.15 | bpm=178 notes=1448 nps=7.15 gap=0.042 | click=0.464 hold=0.147 flick=0.084 drag=0.305 | on16=0.874 on8=0.126 on4=0 off=0 | xC=0.061 xI=0.336 xO=0.602 fake=0
+[K] I Really Want to Stay at Your House / Samuel Kim / Lorien | 0 | bpm=125 notes=691 nps=3.92 gap=0.24 | click=0.563 hold=0.223 flick=0.02 drag=0.194 | on16=0.913 on8=0.087 on4=0 off=0 | xC=0.381 xI=0.276 xO=0.343 fake=0.023
+[K] Ditto / NewJeans | IN Lv.12 | bpm=134 notes=674 nps=3.67 gap=0.224 | click=0.289 hold=0.283 flick=0 drag=0.427 | on16=0.034 on8=0.966 on4=0 off=0 | xC=0.074 xI=0.375 xO=0.55 fake=0
+[K] Infinity Heaven / HyuN | AT Lv.17 | bpm=160 notes=1847 nps=12.35 gap=0.094 | click=0.589 hold=0.181 flick=0.03 drag=0.2 | on16=1 on8=0 on4=0 off=0 | xC=0.075 xI=0.416 xO=0.508 fake=0.001
+[K] Sacred Play Secret Place / Matryoshka | IN Lv.14 | bpm=65 notes=999 nps=3.24 gap=0.231 | click=0.511 hold=0.072 flick=0.097 drag=0.32 | on16=0.957 on8=0.043 on4=0 off=0 | xC=0.281 xI=0.271 xO=0.447 fake=0.002
+[K] 惑星ウェブスター(行星网络之星) / Atena | IN Lv.15 | bpm=166 notes=1043 nps=6.45 gap=0.181 | click=0.617 hold=0.208 flick=0.081 drag=0.094 | on16=1 on8=0 on4=0 off=0 | xC=0.095 xI=0.329 xO=0.576 fake=0
+[ ] 覆灭重生 Come Alive / HOYO-MiX/三Z-STUDIO | IN Lv.15+ | bpm=160 notes=3333 nps=13.8 gap=0 | click=0.263 hold=0.052 flick=0.029 drag=0.657 | on16=0.822 on8=0.178 on4=0 off=0 | xC=0.479 xI=0.137 xO=0.384 fake=0.011
+[K] Grin / HyuN | IN Lv.16 | bpm=260 notes=1508 nps=9.33 gap=0.115 | click=0.722 hold=0.088 flick=0.002 drag=0.188 | on16=0.911 on8=0.089 on4=0 off=0 | xC=0.11 xI=0.401 xO=0.489 fake=0.009
+[ ] モンストロ / Ado | HD  Lv.11 | bpm=130 notes=1209 nps=6.45 gap=0.077 | click=0.338 hold=0.058 flick=0.121 drag=0.483 | on16=0.798 on8=0.202 on4=0 off=0 | xC=0.221 xI=0.24 xO=0.539 fake=0.002
+[K] 朧月 / Laur vs i7to | AT Lv.17+ | bpm=175 notes=2525 nps=12.33 gap=0.057 | click=0.763 hold=0.09 flick=0.021 drag=0.126 | on16=0.869 on8=0.131 on4=0 off=0 | xC=0.113 xI=0.32 xO=0.567 fake=0
+[ ] 唱 / Ado × Giga × TeddyLoid × TOPHAMHAT-KYO(FAKE TYPE.) | IN Lv.14 | bpm=132 notes=1336 nps=7.03 gap=0.057 | click=0.409 hold=0.132 flick=0.134 drag=0.326 | on16=0.857 on8=0.143 on4=0 off=0 | xC=0.163 xI=0.368 xO=0.469 fake=0
+[ ] Silent Echochamber (feat. balxervant & Kobaryo) / Srezcat / blaxervant / Kobaryo | IN  Lv.16 | bpm=180 notes=1405 nps=7.98 gap=0.083 | click=0.712 hold=0.089 flick=0.036 drag=0.164 | on16=0.991 on8=0.009 on4=0 off=0 | xC=0.116 xI=0.339 xO=0.545 fake=0.005
+[ ] Billy Mode / 三Z-STUDIO、HOYO-MiX | IN Lv.14.7 | bpm=123 notes=1134 nps=6.01 gap=0.122 | click=0.437 hold=0.168 flick=0.073 drag=0.322 | on16=0.948 on8=0.052 on4=0 off=0 | xC=0.197 xI=0.321 xO=0.482 fake=0.034
+[ ] 下一站 / HOYO-MiX、小林初郁 | IN  Lv.15 | bpm=186 notes=2026 nps=8.89 gap=0.054 | click=0.411 hold=0.099 flick=0.046 drag=0.444 | on16=0.718 on8=0.282 on4=0 off=0 | xC=0.067 xI=0.298 xO=0.635 fake=0.006
+[ ] Night Drawmers / onoken | IN Lv.14 | bpm=164 notes=879 nps=6.28 gap=0.091 | click=0.294 hold=0.163 flick=0.011 drag=0.532 | on16=0.86 on8=0.14 on4=0 off=0 | xC=0.216 xI=0.262 xO=0.522 fake=0.016
+[ ] 何罪之有 / HOYO-MiX | MV Lv.15 | bpm=190 notes=611 nps=4.87 gap=0.158 | click=0.73 hold=0.183 flick=0.087 drag=0 | on16=0.998 on8=0.002 on4=0 off=0 | xC=0.054 xI=0.273 xO=0.673 fake=0.005
+[K] BANG BANG / IVE | IN  Lv.13 | bpm=152 notes=1267 nps=11.28 gap=0 | click=0.069 hold=0.068 flick=0.032 drag=0.831 | on16=0.754 on8=0.246 on4=0 off=0 | xC=0.805 xI=0.066 xO=0.129 fake=0.028
+[K] Do you wanna kiss angel? / Redux / xTOx / 龟娘 | SP Lv.I am | bpm=118 notes=673 nps=3.6 gap=0.254 | click=0.447 hold=0.389 flick=0.128 drag=0.036 | on16=0.984 on8=0.016 on4=0 off=0 | xC=0.187 xI=0.16 xO=0.652 fake=0.003
+[K] KiLL∀ DEA7H / KrystallizeD | AT Lv.18 | bpm=234.57 notes=3121 nps=17.95 gap=0.032 | click=0.349 hold=0.124 flick=0.105 drag=0.421 | on16=0.82 on8=0.18 on4=0 off=0 | xC=0.222 xI=0.23 xO=0.548 fake=0
+[ ] 不眠之夜 / 张杰/HOYO-MiX | IN Lv.14 | bpm=120 notes=676 nps=4.92 gap=0.125 | click=0.654 hold=0.143 flick=0.068 drag=0.135 | on16=0.95 on8=0.05 on4=0 off=0 | xC=0.164 xI=0.25 xO=0.586 fake=0
+[K] 食通万物 修心修身 / HOYO-MiX | 0 | bpm=144 notes=868 nps=4.27 gap=0.208 | click=0.685 hold=0.101 flick=0.051 drag=0.162 | on16=0.921 on8=0.079 on4=0 off=0 | xC=0.15 xI=0.313 xO=0.537 fake=0
+[ ] ルル（rule） / Ado/MARETU | IN Lv.14 | bpm=132 notes=619 nps=5.98 gap=0.114 | click=0.64 hold=0.131 flick=0.118 drag=0.111 | on16=0.934 on8=0.066 on4=0 off=0 | xC=0.145 xI=0.365 xO=0.489 fake=0
+[K] 终焉拨奏曲 / GOC-西蒙Leonardo | FM  Lv.13 | bpm=175 notes=1000 nps=4.88 gap=0.171 | click=0.569 hold=0.174 flick=0.125 drag=0.132 | on16=0.999 on8=0.001 on4=0 off=0 | xC=0.295 xI=0.254 xO=0.451 fake=0.423
+[K] Do you wanna kiss angel / 何方、xTOx feat.东山奈央 | IN Lv.13 | bpm=118 notes=322 nps=3.45 gap=0.254 | click=0.46 hold=0.376 flick=0.152 drag=0.012 | on16=0.981 on8=0.019 on4=0 off=0 | xC=0.208 xI=0.332 xO=0.46 fake=0.006
+[ ] 踊 / Ado | IN Lv.14 | bpm=128 notes=1402 nps=6.77 gap=0.117 | click=0.56 hold=0.092 flick=0.057 drag=0.291 | on16=0.83 on8=0.17 on4=0 off=0 | xC=0.141 xI=0.3 xO=0.559 fake=0.012
+[ ] Future Downloader / Kobaryo | AT Lv.17 | bpm=225 notes=2130 nps=10.46 gap=0.067 | click=0.64 hold=0.11 flick=0.054 drag=0.195 | on16=0.901 on8=0.099 on4=0 off=0 | xC=0.081 xI=0.354 xO=0.565 fake=0.063
+[ ] Emergence Failure / Kobaryo & Matatabi Sound System + DJ NECOJITA + Shinonome I/F + blaxervant | IN Lv.14 | bpm=140 notes=1229 nps=5.74 gap=0.107 | click=0.417 hold=0.183 flick=0.115 drag=0.285 | on16=0.915 on8=0.085 on4=0 off=0 | xC=0.16 xI=0.441 xO=0.399 fake=0

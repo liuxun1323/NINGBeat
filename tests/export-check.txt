@@ -1,0 +1,8 @@
+notes 80 types 1,4,3,2
+rotateEvents 30 contiguous=true first=[0,0,10000] lastEnd=[9999999,0,10000] vals=0,5,-5
+moveYEvents 30 contiguous=true first=[0,0,10000] lastEnd=[9999999,0,10000] vals=-270,-230
+moveXEvents 1 contiguous=true first=[0,0,10000] lastEnd=[202,0,10000] vals=0
+alphaEvents 1 contiguous=true first=[0,0,10000] lastEnd=[9999999,0,10000] vals=255
+speedEvents 1 contiguous=true first=[0,0,10000] lastEnd=[9999999,0,10000] vals=10
+{"above":1,"alpha":255,"endTime":[2,0,10000],"isFake":0,"positionX":-526,"size":1,"speed":1,"startTime":[2,0,10000],"type":1,"visibleTime":999999,"yOffset":0}
+alphaControl [{"alpha":1,"easing":1,"x":0},{"alpha":1,"easing":1,"x":9999999}]

@@ -1,0 +1,6 @@
+Compiled from "WebViewAssetLoader.java"
+public final class androidx.webkit.WebViewAssetLoader$AssetsPathHandler implements androidx.webkit.WebViewAssetLoader$PathHandler {
+  public androidx.webkit.WebViewAssetLoader$AssetsPathHandler(android.content.Context);
+  androidx.webkit.WebViewAssetLoader$AssetsPathHandler(androidx.webkit.internal.AssetHelper);
+  public android.webkit.WebResourceResponse handle(java.lang.String);
+}

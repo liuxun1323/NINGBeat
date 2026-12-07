@@ -1,0 +1,26 @@
+--------- beginning of crash
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: FATAL EXCEPTION: main
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: Process: org.flos.phira, PID: 22982
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: java.lang.RuntimeException: Unable to get provider androidx.startup.InitializationProvider: android.content.res.Resources$NotFoundException: String resource ID #0x7f0f001b
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9942)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:9432)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:9037)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3078)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:114)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:266)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:361)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:10406)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:675)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1002)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: String resource ID #0x7f0f001b
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.content.res.Resources.getText(Resources.java:533)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.content.res.Resources.getString(Resources.java:626)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.content.Context.getString(Context.java:1001)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at e1.a.a(r8-map-id-23f754eb30049d5327ba303f75ac1e110e0e4741564cb3f5d00dfa1de5cbef84:6)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at androidx.startup.InitializationProvider.onCreate(r8-map-id-23f754eb30049d5327ba303f75ac1e110e0e4741564cb3f5d00dfa1de5cbef84:51)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2772)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2741)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9937)
+12-02 15:33:01.553 22982 22982 E AndroidRuntime: 	... 11 more

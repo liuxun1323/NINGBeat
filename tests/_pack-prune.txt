@@ -1,0 +1,16 @@
+--- android 目录内容 ---
+build-android.ps1	0.0 MB
+CONTRACT.md	0.0 MB
+ningbeat-debug.keystore	0.0 MB
+NINGBeat-Phira-android-arm64-debug.apk	57.7 MB
+NINGBeat-Phira-android-arm64-debug.apk.idsig	0.5 MB
+Phira-ningbeat-arm64-aligned.apk	57.6 MB
+Phira-ningbeat-arm64-unsigned.apk	57.6 MB
+--- 删除中间产物 apk（保留 dist 里的两个成品）---
+removed Phira-ningbeat-arm64-aligned.apk
+removed Phira-ningbeat-arm64-unsigned.apk
+removed NINGBeat-Phira-android-arm64-debug.apk.idsig
+keep build-android.ps1	0.0 MB
+keep CONTRACT.md	0.0 MB
+keep ningbeat-debug.keystore	0.0 MB
+keep NINGBeat-Phira-android-arm64-debug.apk	57.7 MB

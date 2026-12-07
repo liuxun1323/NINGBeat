@@ -1,0 +1,3 @@
+test-chart mirrored to E:\NINGBeat\android-app\app\src\main\assets\test-chart
+assets copied to E:\NINGBeat\android-app\app\src\main\assets
+www files: 9, total bytes: 430577

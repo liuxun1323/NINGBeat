@@ -1,0 +1,2 @@
+assets copied to E:\NINGBeat\android-app\app\src\main\assets
+www files: 14, total bytes: 724852

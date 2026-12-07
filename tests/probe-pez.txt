@@ -1,0 +1,24 @@
+== tests dirs with pez
+E:\NINGBeat\tests\remote-sample.pez	5919561
+E:\NINGBeat\tests\whiplash.pez	25322485
+E:\NINGBeat\tests\chart-sample\pez\32916.pez	5760028
+E:\NINGBeat\tests\phira-export-out\test-normal.pez	93112
+== phira-whiplash tree
+7509410307467324.json	5473190
+7509410307467324.mp3	7481280
+7509410307467324.png	1743789
+extra.json	5915
+info.txt	276
+info.yml	720
+kaleidoscope_pr.glsl	917
+neon_pr.glsl	1763
+olg.png	35359
+pla.png	289228
+unlock.mp4	15160901
+whi.png	776125
+whiw.png	30646
+== out-chart tree
+7509410307467324.mp3	7481280
+7509410307467324.png	1743789
+chart.json	28024
+info.yml	497

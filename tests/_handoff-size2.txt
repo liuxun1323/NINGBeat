@@ -1,0 +1,23 @@
+E:\NINGBeat\android	308.2 MB	148
+E:\NINGBeat\android\apk-base	106.1 MB	139
+E:\NINGBeat\android-app	348.3 MB	673
+E:\NINGBeat\tests\shots	157.1 MB	202
+E:\NINGBeat\tests	1,757.8 MB	2626
+E:\NINGBeat\.phira-ref	3,796.1 MB	11160
+E:\NINGBeat\.phira-ref\phira-main	3,594.2 MB	10959
+E:\NINGBeat\.phira-ref\phira-main\target	3,579.7 MB	10270
+E:\NINGBeat\.phira-ref\phira-main\assets	2.8 MB	75
+E:\NINGBeat\public	7.7 MB	134
+E:\NINGBeat\dist	22,756.0 MB	32423
+E:\NINGBeat\mobile-www	0.4 MB	9
+--- 7z ---
+
+--- tests by ext ---
+.dll	718.1 MB	12
+.png	176.0 MB	406
+.wav	138.8 MB	7
+.apk	117.7 MB	2
+.so	111.9 MB	6
+.txt	81.3 MB	341
+.dylib	68.7 MB	2
+.bin	57.1 MB	2

@@ -1,0 +1,6 @@
+﻿[0.0s] cuda: {"ok":true,"ready":true,"python":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe","err":"","version":"3.13.7","ort":"1.22.0","device":"NVIDIA GeForce RTX 4060 Ti"}
+[0.0s] build: 1
+[0.1s] start: {"ok":true,"data":{"queued":true}}
+[6.1s] ev: []
+[13.2s] done in 13.2s {"ok":true}
+[13.2s] info: {"ok":true,"ready":true,"python":"C:\\Users\\Administrator\\Doubao\\chats\\2026-12-01\\new-chat-1\\MRBeat\\dist\\win-unpacked\\resources\\gpu-runtime\\python\\python.exe","err":"","version":"3.13.7","ort":"1.22.0","device":"NVIDIA GeForce RTX 4060 Ti"}

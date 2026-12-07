@@ -1,0 +1,6 @@
+﻿{
+  "home": "E:\\NINGBeat\\tests\\shots\\notice-home.png 1440x900",
+  "open": "shown",
+  "sheet": "E:\\NINGBeat\\tests\\shots\\notice-sheet.png 1440x900",
+  "text": "{\"h\":434,\"w\":520,\"text\":\"公告 v1.5.0 测试版 · 更新日期 2026-12-02 开源基础与致谢 判定 / 谱面 / 渲染内核：Phira（GPL-3.0） 音源引擎：Mineradio（GPL-3.0）；人声分轨：Demucs 二创作者：LIUXUN 音块皮肤「霞」：星鹿ELEC；打击音效：小赵同学 告示 歌词系统目前仅支持 QQ 音乐。 谱面 AI 分析逻辑逐步优化中。 测试版本不代表最终品质。 爱发电主页： afdian.com/a/NINGame\"}"
+}

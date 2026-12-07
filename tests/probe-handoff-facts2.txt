@@ -1,0 +1,33 @@
+===== .toolchain 顶层 =====
+DIR  mingw64                       
+FILE rustup-init.exe               
+FILE winlibs.zip                   
+
+===== 找 cargo/rustc =====
+C:\Users\Administrator\.cargo\bin\cargo.exe                  True
+C:\Users\Administrator\.cargo\bin\rustc.exe                  True
+C:\Users\Administrator\AppData\Local\.rustup                 False
+E:\rust                                                      False
+E:\rustup                                                    False
+E:\NINGBeat\.toolchain\rust                                  False
+E:\NINGBeat\.toolchain\cargo                                 False
+
+===== 模拟器安装进度 =====
+E:\NINGBeat\.android-sdk\emulator\emulator.exe                                         True
+E:\NINGBeat\.android-sdk\system-images\android-35                                      True
+E:\NINGBeat\.android-sdk\extras\google\Android_Emulator_Hypervisor_Driver              True
+   system-images\android-35
+   system-images\android-35\google_apis
+   system-images\android-35\google_apis\x86_64
+   system-images\android-35\google_apis\x86_64\data
+
+===== build-x86_64 =====
+exists = False
+
+===== 各 state 文件 =====
+state-粒子.md  6188 B  2026/12/3 16:38:09
+
+===== adb devices =====
+List of devices attached
+emulator-5554	device
+

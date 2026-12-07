@@ -1,0 +1,4 @@
+﻿APK: E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk
+device detected, installing...
+Performing Streamed Install
+Success

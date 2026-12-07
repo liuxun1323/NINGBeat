@@ -1,0 +1,12 @@
+﻿assets
+kotlin
+lib
+META-INF
+res
+AndroidManifest.xml
+classes.dex
+DebugProbesKt.bin
+kotlin-tooling-metadata.json
+--- lib
+libc++_shared.so 1794776
+libphira.so 29087936

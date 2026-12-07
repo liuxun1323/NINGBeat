@@ -1,0 +1,20 @@
+--------- beginning of main
+12-02 15:51:09.558  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: starting new physical stream
+12-02 15:51:09.558  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: selected vorbis mapper for stream with serial=0x9ca3423
+12-02 15:51:09.571  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: starting new physical stream
+12-02 15:51:09.571  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: selected vorbis mapper for stream with serial=0xffbff097
+12-02 15:51:09.572  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: starting new physical stream
+12-02 15:51:09.572  7113  7170 I SAPP    : symphonia_format_ogg::demuxer: selected vorbis mapper for stream with serial=0x35c139c6
+12-02 15:51:10.175  7113  7235 I SAPP    : phira::page::home: downloading new bold font
+12-02 15:51:10.539  7113  7170 I SAPP    : phira::page::home{cksum=337c7d745ac774995c7ffcba72c532a602a5fb4bbd045fe137cbb42263c04fef}: new bold font
+12-02 15:51:10.673  7113  7170 I SAPP    : phira: FPS 996 (capped at 85)
+12-02 15:51:11.673  7113  7170 I SAPP    : phira: FPS 556 (capped at 60)
+12-02 15:51:12.678  7113  7170 I SAPP    : phira: FPS 227 (capped at 59)
+12-02 15:51:13.675  7113  7170 I SAPP    : phira: FPS 197 (capped at 60)
+12-02 15:51:14.672  7113  7170 I SAPP    : phira: FPS 210 (capped at 60)
+12-02 15:51:15.669  7113  7170 I SAPP    : phira: FPS 216 (capped at 60)
+12-02 15:51:16.668  7113  7170 I SAPP    : phira: FPS 210 (capped at 60)
+12-02 15:51:17.684  7113  7170 I SAPP    : phira: FPS 152 (capped at 60)
+12-02 15:51:18.682  7113  7170 I SAPP    : phira: FPS 177 (capped at 60)
+12-02 15:51:19.678  7113  7170 I SAPP    : phira: FPS 177 (capped at 60)
+12-02 15:51:20.669  7113  7170 I SAPP    : phira: FPS 353 (capped at 60)

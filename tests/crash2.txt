@@ -1,0 +1,28 @@
+﻿
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: Process: com.ningbeat.beat, PID: 19453
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: java.lang.RuntimeException: Unable to get provider androidx.startup.In
+itializationProvider: androidx.startup.StartupException: java.lang.NoClassDefFoundError: Failed resolution of: Lkotlin/
+collections/CollectionsKt;
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: Caused by: androidx.startup.StartupException: java.lang.NoClassDefFoun
+dError: Failed resolution of: Lkotlin/collections/CollectionsKt;
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at androidx.startup.AppInitializer.doInitialize(AppInitializer.java:1
+87)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at androidx.startup.AppInitializer.discoverAndInitialize(AppInitializ
+er.java:238)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at androidx.startup.AppInitializer.discoverAndInitialize(AppInitializ
+er.java:206)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at androidx.startup.InitializationProvider.onCreate(InitializationPro
+vider.java:45)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: Caused by: java.lang.NoClassDefFoundError: Failed resolution of: Lkotl
+in/collections/CollectionsKt;
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at moe.mivik.inputbox.InputBoxInitializer.dependencies(InputBoxInitia
+lizer.kt:14)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: 	at androidx.startup.AppInitializer.doInitialize(AppInitializer.java:1
+68)
+12-02 16:54:57.488 19453 19453 E AndroidRuntime: Caused by: java.lang.ClassNotFoundException: Didn't find class "kotlin
+.collections.CollectionsKt" on path: DexPathList[[zip file "/data/app/~~tdIjbcL1DL0yX91uTfdZ-w==/com.ningbeat.beat-dp8L
+VIarj_q7YAPfYHpuCw==/base.apk"],nativeLibraryDirectories=[/data/app/~~tdIjbcL1DL0yX91uTfdZ-w==/com.ningbeat.beat-dp8LVI
+arj_q7YAPfYHpuCw==/lib/arm64, /data/app/~~tdIjbcL1DL0yX91uTfdZ-w==/com.ningbeat.beat-dp8LVIarj_q7YAPfYHpuCw==/base.apk!
+/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+
+

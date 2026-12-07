@@ -1,0 +1,30 @@
+﻿electron 13368 alive=False
+handoff size=18193 mtime=12/02/2026 18:37:41
+section line=100
+## 暂停时的状态（2026-12-02 18:3x，UTC+8）
+
+### 一、手机上当前安装的包
+- 宿主包名：`com.ningbeat.beat`；对局 Activity：`com.ningbeat.phira.PhiraActivity`。
+- 设备侧 lastUpdateTime：2026-12-02 18:23:14；flags 含 DEBUGGABLE；codePath `/data/app/~~EbZldr1b_iRhzdqODDBGbg==/com.ningbeat.beat-HZcfqLnBWP6N1r64qcSRKA==`。
+- 本机装机包：`E:\NINGBeat\android-app\app\build\outputs\apk\debug\NINGBeat-android-debug.apk`；大小 62,916,900 B；LastWriteTime 2026-12-02 18:21:12；SHA256 `A0ADD6F3B1622DC36BEAB44525ACF5E95D409E3AA5D11297DD0C68DAA19EC176`。
+- 构建链：`E:\NINGBeat\android-app\build.ps1`（copy-libs.ps1 / copy-assets.ps1 → gradle assembleDebug --no-daemon → 复制 app-debug.apk）；libphira.so 与官方参考包 SHA256 一致（BBC50E1F…0C7905，此前核验）。
+- 未卸载任何应用、未 `pm clear`/清数据；桌面 Electron 实例 pid 13368 未被触碰（按约束保持存活，CDP 9355；手机 WebView 调试转发 9334）；未起第二个桌面实例；未改 `.phira-ref` 与 A 线包目录。
+
+### 二、本轮已改文件清单（改动以磁盘为准）
+1. `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\phira\PhiraActivity.java`
+   - 新增设备端文件追踪：`trace(String)` / `traceThrowable(Throwable)`，追加写 `files/nb-trace.log`（绕开被系统过滤的 logcat）。
+   - `onCreate`：逐段 try/catch 包裹 setDataPath / setTempDir / setDpi / initializeContext / setNingEnv(CHART/AUTOPLAY/LYRICS/RESULT/SKIN)，每段记录成功或 Throwable 类名+消息+栈；记录 dataPath/tempDir/chartDir/autoplay/lyricsLen；校验谱面目录关键文件与 entries；`activityOnCreate` 返回后遍历 filesDir 落盘，并尝试回读原生 `data/logs` 目录内容。
+   - `logTree(File,String)` 改为写追踪文件（原为 Log.i）。
+   - `QuadSurface.onTouch`：前置 `preprocessInput(event,x,y,false,false)`，`surfaceOnTouch` 传入 `event.getEventTime()`，phase 映射对齐参考（DOWN→2 / UP→1 / MOVE→0 / POINTER_UP→1 / POINTER_DOWN→2 / CANCEL→3）。
+   - onResume/onPause/onDestroy 原生回调顺序：releaseContext → activityOnDestroy → prprActivityOnDestroy。
+2. `E:\NINGBeat\android-app\app\src\main\java\com\ningbeat\beat\NbBridge.java`
+   - 新增 `trace(String)` 写 `files/nb-bridge.log`；`launch()` 在下载字节数、chartDir、startActivityForResult dispatched、异常分支打点。
+3. `E:\NINGBeat\android-app\app\src\main\java\quad_native\QuadNative.java`（上一轮改动，已含在当前装机包内）
+   - `<clinit>`：loadLibrary("phira") 后立即 `initializeEnvironment()`；`initializeContext` 参数为 `Context`；`surfaceOnTouch` 五参（加 long time）；`preprocessInput(MotionEvent,float,float,boolean,boolean)`。
+4. 诊断用源码副本：`E:\NINGBeat\tests\so-dbg\`（从 `.phira-ref\phira-main` 复制，已排除 target/.git/node_modules/*.so；**尚未打补丁、尚未编译**）。
+
+### 三、当前轮根因判断与已取证据
+**现象复核（与"the_main() 早期 Err 返回 → cleanup_audio"判断吻合）**：进程不崩溃、PhiraActivity 很快回 MainActivity；音频流刚打开即停；全程无 Surface 回调；`files/ningbeat-result.json` 不存在；WebView 收到 `__nbPhiraEnded`（code -1/RESULT_OK，result null），toast「本局结束 · 未获取到 Phira 成绩」。
+
+设备文件追踪（本轮 1796207401xxx 时间戳，`run-as com.ningbeat.beat cat files/nb-trace.log` / `nb-bridge.log`）：
+- bridge：pez 下载 5,906,663 B → 解压到 `files/charts/d66433553478d314` → startActivityForResult dispatched。
