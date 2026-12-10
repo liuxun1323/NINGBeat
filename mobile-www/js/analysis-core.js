@@ -1332,7 +1332,7 @@
      *   安静：人声「重音归位」（强音节外侧轨、弱音节内侧轨），伴奏固定内侧轨、每小节最多 1~3 块
      *   普通：人声两轨交替，伴奏两轨交替，每小节最多 3~6 块，困难档最强重音可双押
      *   密集：同普通，但放宽到每小节 6~10 块、每秒上限更高、同轨最小间隔更短
-     *   （v3.14 起「左轨 / 右轨」指同侧内的内外轨；音符落在左半还是右半由全局左右计数决定，尽量持平）
+     *   （v3.15 起「左轨 / 右轨」指同侧内的内外轨；音符落点由全局左右计数 + 各轨实际音符数共同决定，四轨尽量持平）
      *   bgmBar / nps / hps = [普通, 困难]：每小节伴奏块上限、每秒音符上限、半秒音符上限；gap = 同一个轨道两个块的最短间隔 */
     var PATS = [
       { name: '安静', vocal: 'anchor',    bgmBar: [1, 3],  nps: [3, 4],  hps: [2, 3], gap: 0.30 },
@@ -1380,9 +1380,10 @@
 
     /* ---- 人声轨排轨 ---- */
     // pickPeaks 已保证相邻音节 ≥0.11s（≈9 音节/秒以内）
-    // v3.14 左右平衡：不再固定「人声左 / 伴奏右」，每个音符实时去当前音符数较少的一侧
-    //（两侧计数持平），同侧内沿用原有交替 / 归位规则；sideCnt 记录左右两侧已放音符数
-    var sideCnt = [0, 0], vSub = 1, bSub = 1;
+    // v3.15 四轨均衡：左右两侧按全局计数持平（v3.14）；同侧内改为按两条轨各自的实际音符数选轨
+    //（v3.14 的 vSub ? 1 : 0 是锁存不是交替，导致人声锁死一条轨、伴奏锁死另一条，四轨 42/7/42/7）
+    // 安静段保留「强音节外侧轨、弱音节内侧轨」；停顿 ≥0.6s 且两轨计数接近时回内侧轨
+    var sideCnt = [0, 0], laneCnt = [0, 0, 0, 0];
     var vLane = 0, vLast = -9;
     for (var vi = 0; vi < syl.length; vi++) {
       var p = syl[vi];
@@ -1397,14 +1398,26 @@
         if (sl >= 0.40) holdDur = Math.min(sl, cap);
       }
       var pat = patAt(ts), strong = nearBeat(ts) || p.s >= sStrong;
-      // 选侧：去当前较少的一侧（持平）；同侧内选轨：安静段 = 强音节归外侧轨、弱音节归内侧轨；
-      // 其它段 = 两轨交替，停顿 ≥0.6s 后回到内侧轨；这条轨被长条占着就换同侧另一条
+      // 选侧：去当前音符较少的一侧（持平）
       var side = sideCnt[0] <= sideCnt[1] ? 0 : 1;
-      var sub = pat.vocal === 'anchor' ? (strong ? (side === 0 ? 0 : 1) : (side === 0 ? 1 : 0))
-                                       : (ts - vLast > 0.60 ? 0 : (vSub ? 1 : 0));
+      // 同侧内选轨：默认去音符较少的那条轨；安静段强音节归外侧轨、弱音节归内侧轨；
+      // 停顿 ≥0.6s 且同侧两轨计数接近时回内侧轨
+      var sub;
+      if (pat.vocal === 'anchor') {
+        sub = strong ? side : (1 - side);
+      } else if (ts - vLast > 0.60 && Math.abs(laneCnt[side * 2] - laneCnt[side * 2 + 1]) <= 2) {
+        sub = 1 - side;
+      } else {
+        sub = laneCnt[side * 2] <= laneCnt[side * 2 + 1] ? 0 : 1;
+      }
       var pref = side * 2 + sub;
-      vSub = sub;
       var lane = busy[pref] <= ts ? pref : (busy[pref ^ 1] <= ts ? (pref ^ 1) : -1);
+      if (lane < 0) {
+        // 同侧两条轨都被长条占着 → 跨侧兜底（另一侧去音符较少的那条），避免人声被长条挤没
+        var ob = (1 - side) * 2;
+        var alt = ob + (laneCnt[ob] <= laneCnt[ob + 1] ? 0 : 1);
+        lane = busy[alt] <= ts ? alt : (busy[alt ^ 1] <= ts ? (alt ^ 1) : -1);
+      }
       if (lane < 0) continue;
       if (holdDur >= 0.40) {
         notes.push({ t: ts, lane: lane, x: LANES_X[lane], type: 'hold', dur: Math.round(holdDur * 1000) / 1000, src: 'vocal', p: 4 });
@@ -1414,9 +1427,25 @@
         busy[lane] = ts + pat.gap;
       }
       sideCnt[lane >> 1]++;
+      laneCnt[lane]++;
       vLane = lane; vLast = ts;
       // 长条覆盖到的音节跳过
       if (holdDur >= 0.40) { while (vi + 1 < syl.length && syl[vi + 1].t < p.t + holdDur + 0.05) vi++; }
+    }
+
+    /* ---- 伴奏轨占轨查询：notes 尚未排序，但人声/伴奏各自按时间序入列，
+       同一轨内时间升序 → 倒序扫描，遇到早于窗口的即可判定空闲。
+       不能用 busy[] 静态数组：人声循环结束后残留曲末长条到期时间，伴奏循环会全程误判被占 ---- */
+    function laneFree(lane, t, dur) {
+      for (var fi = notes.length - 1; fi >= 0; fi--) {
+        var fn = notes[fi];
+        if (fn.lane !== lane) continue;
+        var fEnd = fn.t + (fn.type === 'hold' ? fn.dur : 0.25);
+        if (fEnd <= t) return true;
+        if (fn.t >= t + dur + rel) continue;
+        return false;
+      }
+      return true;
     }
 
     /* ---- 伴奏轨：延音（不看有没有鼓，只要乐器能量在持续就出长条；到乐器下一次重新发声为止，≥0.5s 才算）
@@ -1442,30 +1471,41 @@
       var pat2 = patAt(t2);
       // 最强重音双押（普通难度不出；放到当前人少的一侧，该侧两条轨都没被长条占着才出，否则当单块）
       var ds = sideCnt[0] <= sideCnt[1] ? 0 : 1;
-      if (q3.strong && !q3.dur && !easy && busy[ds * 2] <= t2 && busy[ds * 2 + 1] <= t2) {
+      if (q3.strong && !q3.dur && !easy && laneFree(ds * 2, t2, 0) && laneFree(ds * 2 + 1, t2, 0)) {
         notes.push({ t: t2, lane: ds * 2, x: LANES_X[ds * 2], type: 'click', src: 'bgm', a: 1, p: 1.5 });
         notes.push({ t: t2, lane: ds * 2 + 1, x: LANES_X[ds * 2 + 1], type: 'click', src: 'bgm', a: 1, p: 1.5 });
         busy[ds * 2] = busy[ds * 2 + 1] = t2 + pat2.gap;
         sideCnt[ds] += 2;
-        bSub = 0; bLast = t2;
+        laneCnt[ds * 2]++; laneCnt[ds * 2 + 1]++;
+        bLast = t2;
         continue;
       }
-      // 选侧：同样去当前较少的一侧（持平）；同侧内选轨：安静段固定内侧轨；
-      // 其它段停顿 ≥0.6s 回到内侧轨，否则两轨交替
+      // 选侧：去当前较少的一侧（持平）；同侧内选轨同样按各轨实际音符数（四轨均衡）；
+      // 停顿 ≥0.6s 或安静段：计数接近时回内侧轨，否则仍去较少的那条
       var side2 = sideCnt[1] <= sideCnt[0] ? 1 : 0;
-      var sub2 = (t2 - bLast > 0.60 || pat2.vocal === 'anchor') ? 0 : (bSub ? 1 : 0);
+      var sub2;
+      if ((t2 - bLast > 0.60 || pat2.vocal === 'anchor') && Math.abs(laneCnt[side2 * 2] - laneCnt[side2 * 2 + 1]) <= 2) {
+        sub2 = 1 - side2;
+      } else {
+        sub2 = laneCnt[side2 * 2] <= laneCnt[side2 * 2 + 1] ? 0 : 1;
+      }
       var pref2 = side2 * 2 + sub2;
-      bSub = sub2;
-      var lane2 = busy[pref2] <= t2 ? pref2 : (busy[pref2 ^ 1] <= t2 ? (pref2 ^ 1) : -1);
+      // 同侧两条轨都被占 → 跨侧兜底：人声已均匀铺满四轨，伴奏按「较少轨优先」在四轨里找空闲
+      var qDur = q3.dur >= 0.50 ? q3.dur : 0;
+      var lane2 = laneFree(pref2, t2, qDur) ? pref2 : (laneFree(pref2 ^ 1, t2, qDur) ? (pref2 ^ 1) : -1);
+      if (lane2 < 0) {
+        var ob2 = (1 - side2) * 2;
+        var alt2 = ob2 + (laneCnt[ob2] <= laneCnt[ob2 + 1] ? 0 : 1);
+        lane2 = laneFree(alt2, t2, qDur) ? alt2 : (laneFree(alt2 ^ 1, t2, qDur) ? (alt2 ^ 1) : -1);
+      }
       if (lane2 < 0) continue;
       if (q3.dur >= 0.50) {
         notes.push({ t: t2, lane: lane2, x: LANES_X[lane2], type: 'hold', dur: Math.round(q3.dur * 1000) / 1000, src: 'bgm', p: 4 });
-        busy[lane2] = t2 + q3.dur + rel;
       } else {
         notes.push({ t: t2, lane: lane2, x: LANES_X[lane2], type: 'click', src: 'bgm', a: 1, p: q3.strong ? 1.5 : 1 });
-        busy[lane2] = t2 + pat2.gap;
       }
       sideCnt[lane2 >> 1]++;
+      laneCnt[lane2]++;
       bLane = lane2; bLast = t2;
     }
 
@@ -1522,7 +1562,7 @@
     for (var b2 = 1; b2 < beats.length; b2++) intervals.push(beats[b2] - beats[b2 - 1]);
     var meanBeat = intervals.length ? intervals.reduce(function (x, y) { return x + y; }, 0) / intervals.length : period;
     return {
-      version: 3.11,
+      version: 3.15,
       lanes: 4,
       bpm: bpm,
       bpmRaw: bpm0,
@@ -1564,7 +1604,7 @@
   }
 
   var API = {
-    VERSION: 3.14,
+    VERSION: 3.15,
     TARGET_SR: TARGET_SR,
     ONSET_LAT: ONSET_LAT,
     toMono: toMono,
